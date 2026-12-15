@@ -163,25 +163,27 @@ Cómo pasar una mesa en uso a otra mesa del salón, con sus productos y su compr
 
 Dirección: https://help.tabbi.tech/vender/cobrar
 Ruta en Tabbi: Vender y cobrar › Cobrar una venta
-Duración: 0:37
+Duración: 0:55
 
-Cómo cobrar en el POS: revisar lo consumido, aplicar descuentos o recargos, elegir medios de pago y emitir el comprobante.
+Cómo cobrar una venta en el POS: Finalizar operación, medios de pago (efectivo en varias monedas, tarjeta o cuenta corriente) y el comprobante en Actividad.
 
 ## Capítulos
 - 0:00 Presentación
-- 0:05 Resumen de la mesa
-- 0:08 Descuento y recargo
-- 0:14 Medios de pago
-- 0:22 Finalizar comprobante
-- 0:28 Cierre
+- 0:07 Resumen y total
+- 0:12 Finalizar operación
+- 0:23 Medios de pago
+- 0:35 Finalizar comprobante
+- 0:39 Actividad · Comprobantes
+- 0:46 Cierre
 
 ## Transcripción
-[0:00] Hola, soy Lucía. Te muestro cómo cobrar una mesa en pocos pasos.
-[0:05] Toca la mesa y revisa el resumen de lo consumido.
-[0:08] Si corresponde, aplica un descuento o un recargo, por porcentaje o monto fijo.
-[0:14] Elige el medio de pago: efectivo, tarjeta o cuenta corriente. Puedes combinar varios en el mismo cobro.
-[0:22] Confirma y Tabbi emite el comprobante. La mesa queda libre para los próximos clientes.
-[0:28] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+[0:00] Hola, soy Lucía. Te muestro cómo cobrar una venta en el POS, desde Facturar hasta el comprobante.
+[0:07] Con los productos cargados, revisa el resumen y el total, y toca Facturar.
+[0:12] Se abre Finalizar operación: a la izquierda, los productos a facturar; a la derecha, el total a cobrar y lo que falta pagar. Toca Agregar pago.
+[0:23] Elige el medio de pago: efectivo, tarjeta o cuenta corriente. En efectivo puedes elegir la moneda: pesos, dólares, reales o euros. Toca Agregar.
+[0:35] Cuando Falta pagar queda en cero, toca Finalizar comprobante.
+[0:39] La venta queda registrada, y el comprobante aparece primero en Actividad, Comprobantes.
+[0:46] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
 
 ---
 

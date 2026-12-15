@@ -59,9 +59,9 @@
 <url><loc>https://help.tabbi.tech/vender/cobrar</loc><lastmod>2026-12-15</lastmod><video:video>
   <video:thumbnail_loc>https://help.tabbi.tech/v/pos-cobrar.jpg</video:thumbnail_loc>
   <video:title>Cobrar una venta</video:title>
-  <video:description>Cómo cobrar en el POS: revisar lo consumido, aplicar descuentos o recargos, elegir medios de pago y emitir el comprobante.</video:description>
+  <video:description>Cómo cobrar una venta en el POS: Finalizar operación, medios de pago (efectivo en varias monedas, tarjeta o cuenta corriente) y el comprobante en Actividad.</video:description>
   <video:content_loc>https://help.tabbi.tech/v/pos-cobrar.mp4</video:content_loc>
-  <video:duration>37</video:duration>
+  <video:duration>55</video:duration>
   <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
 </video:video></url>
 <url><loc>https://help.tabbi.tech/vender/cobro-parcial</loc><lastmod>2026-12-15</lastmod><video:video>

@@ -620,13 +620,13 @@
       "slug": "cobrar",
       "section": "vender",
       "title": "Cobrar una venta",
-      "description": "Cómo cobrar en el POS: revisar lo consumido, aplicar descuentos o recargos, elegir medios de pago y emitir el comprobante.",
+      "description": "Cómo cobrar una venta en el POS: Finalizar operación, medios de pago (efectivo en varias monedas, tarjeta o cuenta corriente) y el comprobante en Actividad.",
       "path": [
         "Vender y cobrar",
         "Cobrar una venta"
       ],
       "file": "pos-cobrar",
-      "duration": 37,
+      "duration": 55,
       "published": "2026-12-15",
       "screens": [],
       "example": false,
@@ -636,49 +636,57 @@
           "title": "Presentación"
         },
         {
-          "t": 5,
-          "title": "Resumen de la mesa"
+          "t": 7,
+          "title": "Resumen y total"
         },
         {
-          "t": 8,
-          "title": "Descuento y recargo"
+          "t": 12,
+          "title": "Finalizar operación"
         },
         {
-          "t": 14,
+          "t": 23,
           "title": "Medios de pago"
         },
         {
-          "t": 22,
+          "t": 35,
           "title": "Finalizar comprobante"
         },
         {
-          "t": 28,
+          "t": 39,
+          "title": "Actividad · Comprobantes"
+        },
+        {
+          "t": 46,
           "title": "Cierre"
         }
       ],
       "transcript": [
         {
           "t": 0,
-          "text": "Hola, soy Lucía. Te muestro cómo cobrar una mesa en pocos pasos."
+          "text": "Hola, soy Lucía. Te muestro cómo cobrar una venta en el POS, desde Facturar hasta el comprobante."
         },
         {
-          "t": 5,
-          "text": "Toca la mesa y revisa el resumen de lo consumido."
+          "t": 7,
+          "text": "Con los productos cargados, revisa el resumen y el total, y toca Facturar."
         },
         {
-          "t": 8,
-          "text": "Si corresponde, aplica un descuento o un recargo, por porcentaje o monto fijo."
+          "t": 12,
+          "text": "Se abre Finalizar operación: a la izquierda, los productos a facturar; a la derecha, el total a cobrar y lo que falta pagar. Toca Agregar pago."
         },
         {
-          "t": 14,
-          "text": "Elige el medio de pago: efectivo, tarjeta o cuenta corriente. Puedes combinar varios en el mismo cobro."
+          "t": 23,
+          "text": "Elige el medio de pago: efectivo, tarjeta o cuenta corriente. En efectivo puedes elegir la moneda: pesos, dólares, reales o euros. Toca Agregar."
         },
         {
-          "t": 22,
-          "text": "Confirma y Tabbi emite el comprobante. La mesa queda libre para los próximos clientes."
+          "t": 35,
+          "text": "Cuando Falta pagar queda en cero, toca Finalizar comprobante."
         },
         {
-          "t": 28,
+          "t": 39,
+          "text": "La venta queda registrada, y el comprobante aparece primero en Actividad, Comprobantes."
+        },
+        {
+          "t": 46,
           "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
         }
       ]

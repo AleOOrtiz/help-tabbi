@@ -24,7 +24,7 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 ## Vender y cobrar
 
 - [Comentarios y modificadores](https://help.tabbi.tech/vender/comentarios-y-modificadores): Cómo editar un producto del pedido: cantidad, precio, comentarios para la cocina y modificadores obligatorios u opcionales.
-- [Cobrar una venta](https://help.tabbi.tech/vender/cobrar): Cómo cobrar en el POS: revisar lo consumido, aplicar descuentos o recargos, elegir medios de pago y emitir el comprobante.
+- [Cobrar una venta](https://help.tabbi.tech/vender/cobrar): Cómo cobrar una venta en el POS: Finalizar operación, medios de pago (efectivo en varias monedas, tarjeta o cuenta corriente) y el comprobante en Actividad.
 - [Cobrar una parte de la cuenta](https://help.tabbi.tech/vender/cobro-parcial): Cómo dividir la cuenta por productos: cobrar una parte, dejar el resto pendiente y cobrarlo después.
 - [Descuentos y recargos](https://help.tabbi.tech/vender/descuentos-y-recargos): Cómo aplicar un descuento o recargo por monto o porcentaje al cobrar, con autorización por código.
 - [Venta en mostrador y take away](https://help.tabbi.tech/vender/venta-mostrador): Cómo hacer una venta rápida en mostrador o para llevar desde Takeaway, sin abrir una mesa.
