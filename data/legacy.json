@@ -24,6 +24,8 @@
     "/ajustes/idioma": "/ajustes",
     "/ajustes/integraciones": "/ajustes",
     "/blog/2025/03/31/hola-mundo": "/",
-    "/blog/category/sin-categoria": "/"
+    "/blog/category/sin-categoria": "/",
+    "/backoffice": "/panel-de-gestion",
+    "/backoffice/recorrido": "/panel-de-gestion/recorrido"
   }
 }

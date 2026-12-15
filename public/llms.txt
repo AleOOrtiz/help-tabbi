@@ -1,6 +1,6 @@
 # Ayuda Tabbi
 
-> Videos cortos para aprender a usar Tabbi, el sistema de gestión para restaurantes: backoffice, POS y pedidos.
+> Videos cortos para aprender a usar Tabbi, el sistema de gestión para restaurantes: panel de gestión, POS y pedidos.
 
 Cada video dura dos minutos o menos y tiene página propia con transcripción completa y capítulos. Para abrir un video en un minuto exacto, agrega ?t=SEGUNDOS a su dirección.
 
@@ -9,4 +9,4 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 
 ## Recorrido e Inicio
 
-- [Recorrido por el backoffice](https://help.tabbi.tech/backoffice/recorrido): Qué hay en cada sección del backoffice de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.
+- [Recorrido por el panel de gestión](https://help.tabbi.tech/panel-de-gestion/recorrido): Qué hay en cada sección del panel de gestión de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.

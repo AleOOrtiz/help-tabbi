@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url><loc>https://help.tabbi.tech/</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://help.tabbi.tech/backoffice</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/panel-de-gestion</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/puesto/encargado</loc></url>
-<url><loc>https://help.tabbi.tech/backoffice/recorrido</loc><lastmod>2026-12-15</lastmod><video:video>
-  <video:thumbnail_loc>https://help.tabbi.tech/v/backoffice-recorrido.jpg</video:thumbnail_loc>
-  <video:title>Recorrido por el backoffice</video:title>
-  <video:description>Qué hay en cada sección del backoffice de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.</video:description>
-  <video:content_loc>https://help.tabbi.tech/v/backoffice-recorrido.mp4</video:content_loc>
+<url><loc>https://help.tabbi.tech/panel-de-gestion/recorrido</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/panel-recorrido.jpg</video:thumbnail_loc>
+  <video:title>Recorrido por el panel de gestión</video:title>
+  <video:description>Qué hay en cada sección del panel de gestión de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/panel-recorrido.mp4</video:content_loc>
   <video:duration>77</video:duration>
   <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
 </video:video></url>
