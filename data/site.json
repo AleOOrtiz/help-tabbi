@@ -4,7 +4,7 @@
   "baseUrl": "https://help.tabbi.tech",
   "lang": "es",
   "locale": "es_419",
-  "description": "Videos cortos para aprender a usar Tabbi, el sistema de gestión para restaurantes: mesas, ventas, caja, cocina, productos e informes.",
+  "description": "Videos cortos para aprender a usar Tabbi, el sistema de gestión para restaurantes: backoffice, POS y pedidos.",
   "tagline": "Aprende a usar Tabbi en videos de menos de dos minutos.",
   "closingLine": "Tabbi. Tu negocio, más simple.",
   "brand": {

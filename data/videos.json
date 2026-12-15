@@ -37,23 +37,44 @@
       ]
     },
     {
-      "id": "tabbi",
-      "title": "Tabbi",
+      "id": "backoffice",
+      "title": "Backoffice",
       "collapsible": true,
       "collapsed": false,
       "sections": [
         "backoffice",
-        "mesas",
-        "vender",
-        "actividad",
-        "informes",
         "productos",
         "inventario",
         "clientes",
         "planos",
-        "agentes",
-        "ajustes",
-        "admin-web"
+        "informes",
+        "marketing",
+        "ajustes"
+      ]
+    },
+    {
+      "id": "pos",
+      "title": "POS",
+      "collapsible": true,
+      "collapsed": false,
+      "sections": [
+        "pos",
+        "mesas",
+        "vender",
+        "actividad",
+        "cocina",
+        "operaciones"
+      ]
+    },
+    {
+      "id": "pedidos",
+      "title": "Pedidos",
+      "collapsible": true,
+      "collapsed": false,
+      "sections": [
+        "pedidos-qr",
+        "delivery",
+        "reservas"
       ]
     },
     {
@@ -72,38 +93,18 @@
     },
     {
       "id": "backoffice",
-      "title": "Backoffice",
-      "description": "La administración web de Tabbi: agente de gestión, comprobantes, catálogo, accesos, clientes, planos y ajustes."
-    },
-    {
-      "id": "mesas",
-      "title": "Mesas",
-      "description": "Abrir, mover, unir y cerrar mesas del salón."
-    },
-    {
-      "id": "vender",
-      "title": "Vender",
-      "description": "Salón, takeaway y delivery: pedidos, comandas, descuentos y cobros."
-    },
-    {
-      "id": "actividad",
-      "title": "Actividad",
-      "description": "Caja y turnos, comprobantes, movimientos de fondo, notas de crédito y gift cards."
-    },
-    {
-      "id": "informes",
-      "title": "Informes",
-      "description": "Cierres de caja, informe de ventas e informe de caja."
+      "title": "Recorrido e Inicio",
+      "description": "La administración web de Tabbi: el menú, la búsqueda rápida y el Agente de Gestión en Inicio."
     },
     {
       "id": "productos",
-      "title": "Productos",
-      "description": "La carta: productos, categorías, precios y modificadores."
+      "title": "Productos y carta",
+      "description": "Catálogo: categorías, productos, precios, recetas, ingredientes y grupos modificadores."
     },
     {
       "id": "inventario",
       "title": "Inventario",
-      "description": "Stock sincronizado con las ventas."
+      "description": "Stock en tiempo real, descuento automático de ingredientes y alertas de faltantes."
     },
     {
       "id": "clientes",
@@ -116,19 +117,64 @@
       "description": "El plano del salón y la ubicación de las mesas."
     },
     {
+      "id": "informes",
+      "title": "Informes",
+      "description": "Cierres de caja, informe de ventas e informe de caja."
+    },
+    {
+      "id": "marketing",
+      "title": "Marketing y fidelización",
+      "description": "Agente de Marketing: puntos, descuentos, canjes y promociones."
+    },
+    {
       "id": "ajustes",
-      "title": "Ajustes",
-      "description": "Opciones del negocio, dispositivos, idioma e integraciones."
+      "title": "Ajustes y accesos",
+      "description": "Empresa, sucursales, cajas, impresoras, integraciones, usuarios y permisos."
     },
     {
-      "id": "agentes",
-      "title": "Agentes inteligentes",
-      "description": "Agentes de Pedidos, Operaciones, Reservas, Gestión y Marketing, y el asistente ABI."
+      "id": "pos",
+      "title": "Recorrido del POS",
+      "description": "La pantalla de venta de Tabbi en el local, en cualquier dispositivo."
     },
     {
-      "id": "admin-web",
-      "title": "Admin Web",
-      "description": "La administración de Tabbi desde el navegador."
+      "id": "mesas",
+      "title": "Mesas",
+      "description": "Plano de mesas en tiempo real: abrir, mover, unir, transferir consumos y cerrar."
+    },
+    {
+      "id": "vender",
+      "title": "Vender y cobrar",
+      "description": "Pedidos de salón, descuentos, división de cuenta y cobros con varios medios de pago y QR."
+    },
+    {
+      "id": "actividad",
+      "title": "Caja y turnos",
+      "description": "Apertura y cierre de turnos, arqueos, comprobantes, movimientos de fondo, notas de crédito y gift cards."
+    },
+    {
+      "id": "cocina",
+      "title": "Cocina (KDS)",
+      "description": "Comandas digitales y pantallas de cocina y barra."
+    },
+    {
+      "id": "operaciones",
+      "title": "Agente de Operaciones",
+      "description": "Consultas sobre mesas, pedidos, stock y ventas, y alertas para el equipo."
+    },
+    {
+      "id": "pedidos-qr",
+      "title": "Pedidos por QR",
+      "description": "El Agente de Pedidos: el cliente pide desde su celular escaneando el QR."
+    },
+    {
+      "id": "delivery",
+      "title": "Delivery y takeaway",
+      "description": "Pedidos para llevar y de delivery integrados en Tabbi."
+    },
+    {
+      "id": "reservas",
+      "title": "Reservas",
+      "description": "El Agente de Reservas: solicitudes, disponibilidad y confirmaciones."
     },
     {
       "id": "zeus-erp",
@@ -232,6 +278,10 @@
   ],
   "plan": [
     {
+      "section": "pos",
+      "title": "Recorrido por el POS"
+    },
+    {
       "section": "mesas",
       "title": "Abrir una mesa y tomar el primer pedido"
     },
@@ -260,11 +310,11 @@
       "title": "Cobrar con pago combinado y QR"
     },
     {
-      "section": "vender",
+      "section": "cocina",
       "title": "Comandas y pantalla de cocina (KDS)"
     },
     {
-      "section": "vender",
+      "section": "delivery",
       "title": "Pedidos de delivery integrados"
     },
     {
@@ -292,23 +342,23 @@
       "title": "Stock en tiempo real y alertas de faltantes"
     },
     {
-      "section": "agentes",
+      "section": "pedidos-qr",
       "title": "Agente de Pedidos: pedidos por QR"
     },
     {
-      "section": "agentes",
+      "section": "operaciones",
       "title": "Agente de Operaciones: consultas y alertas"
     },
     {
-      "section": "agentes",
+      "section": "backoffice",
       "title": "Agente de Gestión: indicadores en una conversación"
     },
     {
-      "section": "agentes",
+      "section": "reservas",
       "title": "Agente de Reservas"
     },
     {
-      "section": "agentes",
+      "section": "marketing",
       "title": "Agente de Marketing: puntos, descuentos y recompensas"
     },
     {
@@ -316,11 +366,11 @@
       "title": "Usuarios y permisos"
     },
     {
-      "section": "ajustes",
+      "section": "delivery",
       "title": "Conectar una integración de delivery"
     },
     {
-      "section": "admin-web",
+      "section": "ajustes",
       "title": "Gestión multisucursal"
     },
     {

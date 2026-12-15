@@ -280,8 +280,8 @@ function homePage() {
 <div class="tb-roles-grid">${db.roles.map((r) => `<a class="tb-role" href="/puesto/${r.id}"><strong>${esc(r.title)}</strong><span>${esc(r.description)}</span><small>${nVideos(r.videos.length)}</small></a>`).join('')}</div>
 <h2>Últimos videos</h2>
 <div class="tb-grid">${latest.map(card).join('')}</div>
-<h2>Todos los cursos</h2>
-<div class="tb-roles-grid">${sectionOrder.map((sid) => { const s = sections.get(sid); return `<a class="tb-role" href="/${sid}"><strong>${esc(s.title)}</strong><span>${esc(s.description)}</span><small>${nVideos(videosBySection.get(sid).length)}</small></a>`; }).join('')}</div>`;
+${db.groups.map((g) => `<h2>${esc(g.id === 'presentacion' ? 'Empieza aquí' : g.title)}</h2>
+<div class="tb-roles-grid">${g.sections.map((sid) => { const s = sections.get(sid); return `<a class="tb-role" href="/${sid}"><strong>${esc(s.title)}</strong><span>${esc(s.description)}</span><small>${nVideos(videosBySection.get(sid).length)}</small></a>`; }).join('')}</div>`).join('\n')}`;
   return shell(h, null, main);
 }
 
