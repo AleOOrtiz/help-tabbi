@@ -150,7 +150,7 @@
         "Recorrido por el backoffice"
       ],
       "file": "backoffice-recorrido",
-      "duration": 77,
+      "duration": 76,
       "published": "2026-12-15",
       "screens": [
         "backoffice.inicio"
@@ -166,27 +166,27 @@
           "title": "El menú"
         },
         {
-          "t": 18,
+          "t": 17,
           "title": "Agente de Gestión"
         },
         {
-          "t": 29,
+          "t": 28,
           "title": "Búsqueda rápida"
         },
         {
-          "t": 36,
+          "t": 35,
           "title": "Comprobantes y Productos"
         },
         {
-          "t": 50,
+          "t": 49,
           "title": "Accesos, Cliente y Planos"
         },
         {
-          "t": 60,
+          "t": 59,
           "title": "Ajustes"
         },
         {
-          "t": 67,
+          "t": 66,
           "title": "Cierre"
         }
       ],
@@ -200,31 +200,31 @@
           "text": "A la izquierda tienes el menú: Inicio, Comprobantes, Productos, Accesos, Cliente, Planos y Ajustes."
         },
         {
-          "t": 18,
+          "t": 17,
           "text": "En Inicio te recibe el Agente de Gestión. Pregúntale lo que necesites sobre ventas, cierres de caja o medios de pago, o toca una sugerencia, como «¿Cómo vamos esta semana?»."
         },
         {
-          "t": 29,
+          "t": 28,
           "text": "Para ir rápido a cualquier pantalla, abre la búsqueda con Control más N y escribe lo que buscas."
         },
         {
-          "t": 36,
+          "t": 35,
           "text": "En Comprobantes están todas tus ventas, con filtros para encontrar cualquiera."
         },
         {
-          "t": 42,
+          "t": 41,
           "text": "En Productos armas tu carta: categorías, productos, recetas, ingredientes, modificadores y stock."
         },
         {
-          "t": 50,
+          "t": 49,
           "text": "En Accesos defines quién entra y con qué permisos. En Cliente, la ficha de cada cliente. En Planos, el salón de cada sucursal."
         },
         {
-          "t": 60,
+          "t": 59,
           "text": "Y en Ajustes, los datos de tu empresa, sucursales, cajas, impresoras e integraciones."
         },
         {
-          "t": 67,
+          "t": 66,
           "text": "Ese es el backoffice. En los próximos videos vemos cada sección paso a paso. Tabbi. Tu negocio, más simple."
         }
       ]

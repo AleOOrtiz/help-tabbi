@@ -2,27 +2,27 @@
 
 Dirección: https://help.tabbi.tech/backoffice/recorrido
 Ruta en Tabbi: Backoffice › Recorrido por el backoffice
-Duración: 1:17
+Duración: 1:16
 
 Qué hay en cada sección del backoffice de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.
 
 ## Capítulos
 - 0:00 Presentación
 - 0:09 El menú
-- 0:18 Agente de Gestión
-- 0:29 Búsqueda rápida
-- 0:36 Comprobantes y Productos
-- 0:50 Accesos, Cliente y Planos
-- 1:00 Ajustes
-- 1:07 Cierre
+- 0:17 Agente de Gestión
+- 0:28 Búsqueda rápida
+- 0:35 Comprobantes y Productos
+- 0:49 Accesos, Cliente y Planos
+- 0:59 Ajustes
+- 1:06 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía, y te acompaño en la ayuda de Tabbi. Empezamos por el backoffice: el lugar desde donde administras tu negocio.
 [0:09] A la izquierda tienes el menú: Inicio, Comprobantes, Productos, Accesos, Cliente, Planos y Ajustes.
-[0:18] En Inicio te recibe el Agente de Gestión. Pregúntale lo que necesites sobre ventas, cierres de caja o medios de pago, o toca una sugerencia, como «¿Cómo vamos esta semana?».
-[0:29] Para ir rápido a cualquier pantalla, abre la búsqueda con Control más N y escribe lo que buscas.
-[0:36] En Comprobantes están todas tus ventas, con filtros para encontrar cualquiera.
-[0:42] En Productos armas tu carta: categorías, productos, recetas, ingredientes, modificadores y stock.
-[0:50] En Accesos defines quién entra y con qué permisos. En Cliente, la ficha de cada cliente. En Planos, el salón de cada sucursal.
-[1:00] Y en Ajustes, los datos de tu empresa, sucursales, cajas, impresoras e integraciones.
-[1:07] Ese es el backoffice. En los próximos videos vemos cada sección paso a paso. Tabbi. Tu negocio, más simple.
+[0:17] En Inicio te recibe el Agente de Gestión. Pregúntale lo que necesites sobre ventas, cierres de caja o medios de pago, o toca una sugerencia, como «¿Cómo vamos esta semana?».
+[0:28] Para ir rápido a cualquier pantalla, abre la búsqueda con Control más N y escribe lo que buscas.
+[0:35] En Comprobantes están todas tus ventas, con filtros para encontrar cualquiera.
+[0:41] En Productos armas tu carta: categorías, productos, recetas, ingredientes, modificadores y stock.
+[0:49] En Accesos defines quién entra y con qué permisos. En Cliente, la ficha de cada cliente. En Planos, el salón de cada sucursal.
+[0:59] Y en Ajustes, los datos de tu empresa, sucursales, cajas, impresoras e integraciones.
+[1:06] Ese es el backoffice. En los próximos videos vemos cada sección paso a paso. Tabbi. Tu negocio, más simple.
