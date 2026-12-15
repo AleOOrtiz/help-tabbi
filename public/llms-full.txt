@@ -38,12 +38,12 @@ Duración: 0:52
 Qué muestra el POS de Tabbi: el estado del local en Inicio, las acciones rápidas, el menú y el indicador de conexión.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:06 Inicio · Estado operativo
-- 0:16 Acciones rápidas
-- 0:24 Menú
-- 0:35 Conexión
-- 0:42 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Ahora vamos al POS: la pantalla con la que atiendes el local todos los días.
@@ -64,12 +64,12 @@ Duración: 0:35
 Cómo abrir la caja del POS: fondo inicial, moneda y vendedor que abre el turno.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:05 Caja sin abrir
-- 0:10 Fondo inicial y moneda
-- 0:16 Vendedor
-- 0:18 Turno abierto
-- 0:25 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Antes de vender, abre la caja. Te muestro cómo.
@@ -90,13 +90,13 @@ Duración: 0:47
 Cómo elegir el sector del salón, leer el estado de las mesas, abrir una mesa, cargar el pedido y enviar la comanda.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:05 Salón · Sectores y vistas
-- 0:13 Estado de las mesas
-- 0:21 Mesa 45 · Resumen
-- 0:28 Productos
-- 0:32 Enviar comanda
-- 0:38 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Vamos a abrir una mesa y tomar el primer pedido.
@@ -118,12 +118,12 @@ Duración: 0:44
 Cómo editar un producto del pedido: cantidad, precio, comentarios para la cocina y modificadores obligatorios u opcionales.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:06 Editar producto
-- 0:14 Comentarios rápidos
-- 0:20 Modificadores
-- 0:28 Resumen del pedido
-- 0:35 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Te muestro cómo dejar cada producto como lo pidió el cliente.
@@ -144,11 +144,11 @@ Duración: 0:38
 Cómo pasar una mesa en uso a otra mesa del salón, con sus productos y su comprobante.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:07 Mesa en uso
-- 0:12 Trasladar mesa
-- 0:20 Mesa 55
-- 0:28 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Si los clientes se cambian de lugar, puedes llevar su mesa a otra sin perder nada.
@@ -168,13 +168,13 @@ Duración: 0:55
 Cómo cobrar una venta en el POS: Finalizar operación, medios de pago (efectivo en varias monedas, tarjeta o cuenta corriente) y el comprobante en Actividad.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:07 Resumen y total
-- 0:12 Finalizar operación
-- 0:23 Medios de pago
-- 0:35 Finalizar comprobante
-- 0:39 Actividad · Comprobantes
-- 0:46 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Te muestro cómo cobrar una venta en el POS, desde Facturar hasta el comprobante.
@@ -196,12 +196,12 @@ Duración: 0:40
 Cómo dividir la cuenta por productos: cobrar una parte, dejar el resto pendiente y cobrarlo después.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:06 Productos a facturar
-- 0:14 Pago y comprobante
-- 0:19 Cobro parcial
-- 0:25 Lo que falta
-- 0:31 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Cuando cada uno paga lo suyo, puedes cobrar la cuenta por partes.
@@ -222,12 +222,12 @@ Duración: 0:37
 Cómo aplicar un descuento o recargo por monto o porcentaje al cobrar, con autorización por código.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:06 Descuento y recargo
-- 0:10 Tipo de ajuste
-- 0:16 10 % de descuento
-- 0:22 Autorización
-- 0:28 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Te muestro cómo aplicar un descuento o un recargo al cobrar.
@@ -248,12 +248,12 @@ Duración: 0:40
 Cómo hacer una venta rápida en mostrador o para llevar desde Takeaway, sin abrir una mesa.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:07 Takeaway · Ventas en curso
-- 0:12 Nueva operación
-- 0:19 Productos y total
-- 0:25 Facturar
-- 0:31 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Para un café para llevar o una venta en mostrador, no hace falta abrir una mesa.
@@ -274,12 +274,12 @@ Duración: 0:47
 El tablero de delivery por estados, el detalle de cada pedido y cómo avanzar su estado.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:05 Delivery · Tablero
-- 0:16 Pedidos
-- 0:24 Detalle del pedido
-- 0:32 Avanzar estado
-- 0:37 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Te muestro dónde llegan los pedidos de delivery.
@@ -300,12 +300,12 @@ Duración: 0:42
 Cómo registrar ingresos y egresos de efectivo en la caja con concepto, importe y comentario.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:08 Caja
-- 0:14 Tipo y concepto
-- 0:21 Importe y comentario
-- 0:25 Movimientos recientes
-- 0:32 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Cuando entra o sale efectivo de la caja sin ser una venta, regístralo como movimiento de fondo.
@@ -326,12 +326,12 @@ Duración: 0:38
 Cómo cerrar el turno de un cajero con su arqueo, sin cerrar el día, y revisarlo en el Informe de Caja.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:06 Cerrar turno
-- 0:08 Arqueo del turno
-- 0:15 Revisar y confirmar
-- 0:22 Informe de Caja
-- 0:29 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Cuando cambia el cajero, cierra su turno sin cerrar el día.
@@ -352,12 +352,12 @@ Duración: 0:45
 La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo, confirmar el cierre y revisarlo en Cierres de Caja.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:06 Cerrar turno · Cerrar día
-- 0:13 Arqueo
-- 0:20 Revisar y confirmar
-- 0:28 Actividad · Cierres de Caja
-- 0:36 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Al terminar, cierra la caja. Te explico las dos opciones.
@@ -378,12 +378,12 @@ Duración: 0:40
 Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con una nota de crédito.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:07 Comprobantes
-- 0:16 Detalle del comprobante
-- 0:20 Generar nota de crédito
-- 0:25 Nota de crédito
-- 0:31 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Vamos a buscar una venta y, si hace falta, anularla con una nota de crédito.
@@ -404,12 +404,12 @@ Duración: 0:45
 Historial de operaciones con filtros, Informe de Ventas, Informe de Caja y Cierres de Caja.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:05 Historial y filtros
-- 0:16 Informe de Ventas
-- 0:24 Informe de Caja
-- 0:30 Cierres de Caja
-- 0:35 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. En Actividad tienes todo lo que pasó en el local.
@@ -430,12 +430,12 @@ Duración: 0:41
 Ajustes del POS: tema, sonido de pedidos de delivery e impresoras de tickets y comandas.
 
 ## Capítulos
-- 0:00 Presentación
-- 0:04 Preferencias
-- 0:11 Sonido de pedidos
-- 0:18 Impresoras
-- 0:25 Agregar impresora
-- 0:32 Cierre
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Te muestro qué puedes configurar desde el POS.
