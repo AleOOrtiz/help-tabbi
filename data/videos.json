@@ -1,0 +1,396 @@
+{
+  "lastReviewed": null,
+  "roles": [
+    {
+      "id": "mozo",
+      "title": "Mozo",
+      "description": "Abrir mesas, tomar pedidos y pedir la cuenta.",
+      "videos": []
+    },
+    {
+      "id": "cajero",
+      "title": "Cajero",
+      "description": "Cobrar, emitir comprobantes y cerrar la caja.",
+      "videos": []
+    },
+    {
+      "id": "encargado",
+      "title": "Encargado",
+      "description": "Salón, caja, informes y ajustes del negocio.",
+      "videos": [
+        "backoffice-recorrido"
+      ]
+    },
+    {
+      "id": "cocina",
+      "title": "Cocina",
+      "description": "Recibir y despachar comandas en la pantalla de cocina (KDS).",
+      "videos": []
+    }
+  ],
+  "groups": [
+    {
+      "id": "presentacion",
+      "title": "Presentación",
+      "sections": [
+        "primeros-pasos"
+      ]
+    },
+    {
+      "id": "tabbi",
+      "title": "Tabbi",
+      "collapsible": true,
+      "collapsed": false,
+      "sections": [
+        "backoffice",
+        "mesas",
+        "vender",
+        "actividad",
+        "informes",
+        "productos",
+        "inventario",
+        "clientes",
+        "planos",
+        "agentes",
+        "ajustes",
+        "admin-web"
+      ]
+    },
+    {
+      "id": "familia",
+      "title": "Otros productos",
+      "sections": [
+        "zeus-erp"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "primeros-pasos",
+      "title": "Primeros pasos",
+      "description": "Qué es Tabbi y cómo empezar."
+    },
+    {
+      "id": "backoffice",
+      "title": "Backoffice",
+      "description": "La administración web de Tabbi: agente de gestión, comprobantes, catálogo, accesos, clientes, planos y ajustes."
+    },
+    {
+      "id": "mesas",
+      "title": "Mesas",
+      "description": "Abrir, mover, unir y cerrar mesas del salón."
+    },
+    {
+      "id": "vender",
+      "title": "Vender",
+      "description": "Salón, takeaway y delivery: pedidos, comandas, descuentos y cobros."
+    },
+    {
+      "id": "actividad",
+      "title": "Actividad",
+      "description": "Caja y turnos, comprobantes, movimientos de fondo, notas de crédito y gift cards."
+    },
+    {
+      "id": "informes",
+      "title": "Informes",
+      "description": "Cierres de caja, informe de ventas e informe de caja."
+    },
+    {
+      "id": "productos",
+      "title": "Productos",
+      "description": "La carta: productos, categorías, precios y modificadores."
+    },
+    {
+      "id": "inventario",
+      "title": "Inventario",
+      "description": "Stock sincronizado con las ventas."
+    },
+    {
+      "id": "clientes",
+      "title": "Clientes",
+      "description": "Fichas de clientes y su historial."
+    },
+    {
+      "id": "planos",
+      "title": "Planos",
+      "description": "El plano del salón y la ubicación de las mesas."
+    },
+    {
+      "id": "ajustes",
+      "title": "Ajustes",
+      "description": "Opciones del negocio, dispositivos, idioma e integraciones."
+    },
+    {
+      "id": "agentes",
+      "title": "Agentes inteligentes",
+      "description": "Agentes de Pedidos, Operaciones, Reservas, Gestión y Marketing, y el asistente ABI."
+    },
+    {
+      "id": "admin-web",
+      "title": "Admin Web",
+      "description": "La administración de Tabbi desde el navegador."
+    },
+    {
+      "id": "zeus-erp",
+      "title": "Zeus ERP",
+      "kind": "product",
+      "logo": "",
+      "description": "La suite de gestión de Infosis (ERP, CRM, WMS, BI y promociones) que se integra con Tabbi en el plan para cadenas."
+    }
+  ],
+  "videos": [
+    {
+      "id": "backoffice-recorrido",
+      "slug": "recorrido",
+      "section": "backoffice",
+      "title": "Recorrido por el backoffice",
+      "description": "Qué hay en cada sección del backoffice de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.",
+      "path": [
+        "Backoffice",
+        "Recorrido por el backoffice"
+      ],
+      "file": "backoffice-recorrido",
+      "duration": 77,
+      "published": "2026-12-15",
+      "screens": [
+        "backoffice.inicio"
+      ],
+      "example": false,
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Presentación"
+        },
+        {
+          "t": 9,
+          "title": "El menú"
+        },
+        {
+          "t": 18,
+          "title": "Agente de Gestión"
+        },
+        {
+          "t": 29,
+          "title": "Búsqueda rápida"
+        },
+        {
+          "t": 36,
+          "title": "Comprobantes y Productos"
+        },
+        {
+          "t": 50,
+          "title": "Accesos, Cliente y Planos"
+        },
+        {
+          "t": 60,
+          "title": "Ajustes"
+        },
+        {
+          "t": 67,
+          "title": "Cierre"
+        }
+      ],
+      "transcript": [
+        {
+          "t": 0,
+          "text": "Hola, soy Lucía, y te acompaño en la ayuda de Tabbi. Empezamos por el backoffice: el lugar desde donde administras tu negocio."
+        },
+        {
+          "t": 9,
+          "text": "A la izquierda tienes el menú: Inicio, Comprobantes, Productos, Accesos, Cliente, Planos y Ajustes."
+        },
+        {
+          "t": 18,
+          "text": "En Inicio te recibe el Agente de Gestión. Pregúntale lo que necesites sobre ventas, cierres de caja o medios de pago, o toca una sugerencia, como «¿Cómo vamos esta semana?»."
+        },
+        {
+          "t": 29,
+          "text": "Para ir rápido a cualquier pantalla, abre la búsqueda con Control más N y escribe lo que buscas."
+        },
+        {
+          "t": 36,
+          "text": "En Comprobantes están todas tus ventas, con filtros para encontrar cualquiera."
+        },
+        {
+          "t": 42,
+          "text": "En Productos armas tu carta: categorías, productos, recetas, ingredientes, modificadores y stock."
+        },
+        {
+          "t": 50,
+          "text": "En Accesos defines quién entra y con qué permisos. En Cliente, la ficha de cada cliente. En Planos, el salón de cada sucursal."
+        },
+        {
+          "t": 60,
+          "text": "Y en Ajustes, los datos de tu empresa, sucursales, cajas, impresoras e integraciones."
+        },
+        {
+          "t": 67,
+          "text": "Ese es el backoffice. En los próximos videos vemos cada sección paso a paso. Tabbi. Tu negocio, más simple."
+        }
+      ]
+    }
+  ],
+  "plan": [
+    {
+      "section": "mesas",
+      "title": "Abrir una mesa y tomar el primer pedido"
+    },
+    {
+      "section": "actividad",
+      "title": "Cerrar la caja al final del turno"
+    },
+    {
+      "section": "primeros-pasos",
+      "title": "Conoce Tabbi (a partir del video de lanzamiento)"
+    },
+    {
+      "section": "primeros-pasos",
+      "title": "Tabbi para locales y Tabbi para cadenas"
+    },
+    {
+      "section": "mesas",
+      "title": "Transferir consumos entre mesas"
+    },
+    {
+      "section": "vender",
+      "title": "Dividir la cuenta"
+    },
+    {
+      "section": "vender",
+      "title": "Cobrar con pago combinado y QR"
+    },
+    {
+      "section": "vender",
+      "title": "Comandas y pantalla de cocina (KDS)"
+    },
+    {
+      "section": "vender",
+      "title": "Pedidos de delivery integrados"
+    },
+    {
+      "section": "actividad",
+      "title": "Abrir un turno de caja"
+    },
+    {
+      "section": "actividad",
+      "title": "Arqueo de caja"
+    },
+    {
+      "section": "actividad",
+      "title": "Vender y canjear gift cards"
+    },
+    {
+      "section": "informes",
+      "title": "Informe de ventas"
+    },
+    {
+      "section": "productos",
+      "title": "Crear un producto con su receta"
+    },
+    {
+      "section": "inventario",
+      "title": "Stock en tiempo real y alertas de faltantes"
+    },
+    {
+      "section": "agentes",
+      "title": "Agente de Pedidos: pedidos por QR"
+    },
+    {
+      "section": "agentes",
+      "title": "Agente de Operaciones: consultas y alertas"
+    },
+    {
+      "section": "agentes",
+      "title": "Agente de Gestión: indicadores en una conversación"
+    },
+    {
+      "section": "agentes",
+      "title": "Agente de Reservas"
+    },
+    {
+      "section": "agentes",
+      "title": "Agente de Marketing: puntos, descuentos y recompensas"
+    },
+    {
+      "section": "ajustes",
+      "title": "Usuarios y permisos"
+    },
+    {
+      "section": "ajustes",
+      "title": "Conectar una integración de delivery"
+    },
+    {
+      "section": "admin-web",
+      "title": "Gestión multisucursal"
+    },
+    {
+      "section": "zeus-erp",
+      "title": "Qué se sincroniza entre Tabbi y Zeus"
+    },
+    {
+      "section": "backoffice",
+      "title": "Inicio: preguntarle al Agente de Gestión por ventas y cierres de caja",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "backoffice",
+      "title": "Comprobantes: buscar y filtrar",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "productos",
+      "title": "Categorías del catálogo",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "productos",
+      "title": "Ingredientes y recetas",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "productos",
+      "title": "Grupos modificadores",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "inventario",
+      "title": "Stock desde el catálogo",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "ajustes",
+      "title": "Accesos: usuarios, permisos y vendedores",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "clientes",
+      "title": "Crear y editar un cliente",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "planos",
+      "title": "Editar el plano de una sucursal",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "ajustes",
+      "title": "Empresa: identidad, contacto y datos fiscales",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "ajustes",
+      "title": "Sucursales, puntos de venta, cajas y depósitos",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "ajustes",
+      "title": "Tarjetas, listas de precio y cotización de moneda",
+      "source": "backoffice-testing 10/12"
+    },
+    {
+      "section": "ajustes",
+      "title": "Pantalla secundaria e impresoras",
+      "source": "backoffice-testing 10/12"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Ayuda Tabbi",
+  "product": "Tabbi",
+  "baseUrl": "https://help.tabbi.tech",
+  "lang": "es",
+  "locale": "es_419",
+  "description": "Videos cortos para aprender a usar Tabbi, el sistema de gestión para restaurantes: mesas, ventas, caja, cocina, productos e informes.",
+  "tagline": "Aprende a usar Tabbi en videos de menos de dos minutos.",
+  "closingLine": "Tabbi. Tu negocio, más simple.",
+  "brand": {
+    "accent": "#FF6A13",
+    "accentInk": "#1A0F08",
+    "logo": "/img/logo-tabbi.svg",
+    "font": "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+  },
+  "links": {
+    "novedades": "",
+    "ayudaEscrita": "",
+    "soporte": "https://support.tabbi.tech",
+    "sitioProducto": "https://tabbi.tech",
+    "youtube": ""
+  },
+  "publisher": {
+    "name": "Tabbi",
+    "url": "https://tabbi.tech",
+    "logo": "https://help.tabbi.tech/logo.png"
+  },
+  "mediaBase": "/v",
+  "newDays": 30,
+  "presenter": "Lucía"
+}

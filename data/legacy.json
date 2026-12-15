@@ -1,0 +1,29 @@
+{
+  "_nota": "Direcciones de la ayuda escrita anterior (WordPress en help.tabbi.tech). El build crea una redirección solo si la dirección no está ocupada por una página nueva. Cuando un tema tenga video, apuntar su dirección vieja al video.",
+  "redirects": {
+    "/ayuda": "/",
+    "/ayuda/como-editar-el-precio-de-un-producto-o-servicio-antes-de-facturar-en-tabbi": "/vender",
+    "/ayuda/como-reabro-una-mesa-que-ya-tiene-consumos-cargados": "/mesas",
+    "/ayuda/como-realizar-un-descuento-por-producto-individual": "/vender",
+    "/ayuda/como-realizar-un-descuento-o-recargo-al-total-de-una-mesa": "/vender",
+    "/ayuda/como-se-configuran-los-planos-de-salon-y-las-mesas-en-tabbi": "/planos",
+    "/ayuda/como-tomar-un-pedido-desde-una-mesa-en-tabbi": "/mesas",
+    "/ayuda/puedo-cambiar-la-mesa-completa-de-un-numero-a-otro": "/mesas",
+    "/ayuda/puedo-imprimir-el-comprobante-desde-un-celular-o-tablet": "/ajustes",
+    "/ayuda/puedo-tener-varios-salones-o-sectores-salon-terraza-barra-en-el-mismo-local": "/planos",
+    "/ayuda/que-diferencia-hay-entre-un-cierre-parcial-de-caja-y-un-cierre-total": "/actividad",
+    "/informes/cierres-de-caja": "/informes",
+    "/informes/informe-de-ventas": "/informes",
+    "/informes/informe-de-cajas": "/informes",
+    "/actividad/caja": "/actividad",
+    "/actividad/comprobantes": "/actividad",
+    "/actividad/movimientos-de-fondo": "/actividad",
+    "/actividad/nota-de-credito": "/actividad",
+    "/ajustes/opciones-de-tu-negocio": "/ajustes",
+    "/ajustes/dispositivos": "/ajustes",
+    "/ajustes/idioma": "/ajustes",
+    "/ajustes/integraciones": "/ajustes",
+    "/blog/2025/03/31/hola-mundo": "/",
+    "/blog/category/sin-categoria": "/"
+  }
+}

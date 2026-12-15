@@ -1,0 +1,12 @@
+# Ayuda Tabbi
+
+> Videos cortos para aprender a usar Tabbi, el sistema de gestión para restaurantes: mesas, ventas, caja, cocina, productos e informes.
+
+Cada video dura dos minutos o menos y tiene página propia con transcripción completa y capítulos. Para abrir un video en un minuto exacto, agrega ?t=SEGUNDOS a su dirección.
+
+- Mesa de ayuda: https://support.tabbi.tech
+- Transcripciones completas: https://help.tabbi.tech/llms-full.txt
+
+## Backoffice
+
+- [Recorrido por el backoffice](https://help.tabbi.tech/backoffice/recorrido): Qué hay en cada sección del backoffice de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.
