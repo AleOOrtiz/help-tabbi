@@ -344,6 +344,74 @@
       ]
     },
     {
+      "id": "pos-abrir-caja",
+      "slug": "abrir-caja",
+      "section": "actividad",
+      "title": "Abrir la caja",
+      "description": "Cómo abrir la caja del POS: fondo inicial, moneda y vendedor que abre el turno.",
+      "path": [
+        "Caja y turnos",
+        "Abrir la caja"
+      ],
+      "file": "pos-abrir-caja",
+      "duration": 35,
+      "published": "2026-12-15",
+      "screens": [],
+      "example": false,
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Presentación"
+        },
+        {
+          "t": 5,
+          "title": "Caja sin abrir"
+        },
+        {
+          "t": 10,
+          "title": "Fondo inicial y moneda"
+        },
+        {
+          "t": 16,
+          "title": "Vendedor"
+        },
+        {
+          "t": 18,
+          "title": "Turno abierto"
+        },
+        {
+          "t": 25,
+          "title": "Cierre"
+        }
+      ],
+      "transcript": [
+        {
+          "t": 0,
+          "text": "Hola, soy Lucía. Antes de vender, abre la caja. Te muestro cómo."
+        },
+        {
+          "t": 5,
+          "text": "Entra en Caja. Si todavía no se abrió, vas a ver el botón Abrir caja."
+        },
+        {
+          "t": 10,
+          "text": "Carga el fondo inicial: el efectivo con el que arranca la caja, y revisa la moneda."
+        },
+        {
+          "t": 16,
+          "text": "Elige el vendedor que abre el turno."
+        },
+        {
+          "t": 18,
+          "text": "Toca Confirmar apertura. Desde ahí ves el turno, el cajero y todos los movimientos del día."
+        },
+        {
+          "t": 25,
+          "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+        }
+      ]
+    },
+    {
       "id": "pos-abrir-mesa",
       "slug": "abrir-mesa",
       "section": "mesas",
@@ -696,13 +764,13 @@
       "slug": "cerrar-caja",
       "section": "actividad",
       "title": "Cerrar el turno y el día",
-      "description": "La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo y revisar el cierre antes de confirmarlo.",
+      "description": "La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo, confirmar el cierre y revisarlo en Cierres de Caja.",
       "path": [
         "Caja y turnos",
         "Cerrar el turno y el día"
       ],
       "file": "pos-cerrar-caja",
-      "duration": 41,
+      "duration": 45,
       "published": "2026-12-15",
       "screens": [],
       "example": false,
@@ -721,14 +789,14 @@
         },
         {
           "t": 20,
-          "title": "Revisar cierre"
+          "title": "Revisar y confirmar"
         },
         {
-          "t": 25,
+          "t": 28,
           "title": "Actividad · Cierres de Caja"
         },
         {
-          "t": 31,
+          "t": 36,
           "title": "Cierre"
         }
       ],
@@ -743,18 +811,18 @@
         },
         {
           "t": 13,
-          "text": "Cuenta lo que hay en la caja y carga el arqueo por medio de pago. Tabbi lo compara con lo que registró el sistema."
+          "text": "Cuenta lo que hay en la caja y carga el arqueo por medio de pago: efectivo, tarjetas y cuenta corriente."
         },
         {
           "t": 20,
-          "text": "Toca Revisar cierre: ves el total declarado y la diferencia, si la hay."
+          "text": "Toca Revisar cierre para confirmar los montos declarados. Al confirmar, el día se cierra y no se puede deshacer."
         },
         {
-          "t": 25,
-          "text": "Confirma. El cierre no se puede deshacer, y lo encuentras después en Ver cierres."
+          "t": 28,
+          "text": "Después, en Actividad, Cierres de Caja, ves cada cierre con lo que registró el sistema, tu arqueo y la diferencia."
         },
         {
-          "t": 31,
+          "t": 36,
           "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
         }
       ]
@@ -856,10 +924,6 @@
     {
       "section": "actividad",
       "title": "Abrir un turno de caja"
-    },
-    {
-      "section": "actividad",
-      "title": "Arqueo de caja"
     },
     {
       "section": "actividad",

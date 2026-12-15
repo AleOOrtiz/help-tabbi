@@ -26,8 +26,9 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 
 ## Caja y turnos
 
+- [Abrir la caja](https://help.tabbi.tech/actividad/abrir-caja): Cómo abrir la caja del POS: fondo inicial, moneda y vendedor que abre el turno.
 - [Ingresos y retiros de efectivo](https://help.tabbi.tech/actividad/movimientos-de-fondo): Cómo registrar ingresos y egresos de efectivo en la caja con concepto, importe y comentario.
-- [Cerrar el turno y el día](https://help.tabbi.tech/actividad/cerrar-caja): La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo y revisar el cierre antes de confirmarlo.
+- [Cerrar el turno y el día](https://help.tabbi.tech/actividad/cerrar-caja): La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo, confirmar el cierre y revisarlo en Cierres de Caja.
 - [Comprobantes y notas de crédito](https://help.tabbi.tech/actividad/comprobantes-y-notas-de-credito): Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con una nota de crédito.
 
 ## Delivery y takeaway

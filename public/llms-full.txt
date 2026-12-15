@@ -55,6 +55,32 @@ Qué muestra el POS de Tabbi: el estado del local en Inicio, las acciones rápid
 
 ---
 
+# Abrir la caja
+
+Dirección: https://help.tabbi.tech/actividad/abrir-caja
+Ruta en Tabbi: Caja y turnos › Abrir la caja
+Duración: 0:35
+
+Cómo abrir la caja del POS: fondo inicial, moneda y vendedor que abre el turno.
+
+## Capítulos
+- 0:00 Presentación
+- 0:05 Caja sin abrir
+- 0:10 Fondo inicial y moneda
+- 0:16 Vendedor
+- 0:18 Turno abierto
+- 0:25 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Antes de vender, abre la caja. Te muestro cómo.
+[0:05] Entra en Caja. Si todavía no se abrió, vas a ver el botón Abrir caja.
+[0:10] Carga el fondo inicial: el efectivo con el que arranca la caja, y revisa la moneda.
+[0:16] Elige el vendedor que abre el turno.
+[0:18] Toca Confirmar apertura. Desde ahí ves el turno, el cajero y todos los movimientos del día.
+[0:25] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
 # Abrir una mesa y tomar el pedido
 
 Dirección: https://help.tabbi.tech/mesas/abrir-mesa
@@ -191,25 +217,25 @@ Cómo registrar ingresos y egresos de efectivo en la caja con concepto, importe 
 
 Dirección: https://help.tabbi.tech/actividad/cerrar-caja
 Ruta en Tabbi: Caja y turnos › Cerrar el turno y el día
-Duración: 0:41
+Duración: 0:45
 
-La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo y revisar el cierre antes de confirmarlo.
+La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo, confirmar el cierre y revisarlo en Cierres de Caja.
 
 ## Capítulos
 - 0:00 Presentación
 - 0:06 Cerrar turno · Cerrar día
 - 0:13 Arqueo
-- 0:20 Revisar cierre
-- 0:25 Actividad · Cierres de Caja
-- 0:31 Cierre
+- 0:20 Revisar y confirmar
+- 0:28 Actividad · Cierres de Caja
+- 0:36 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Al terminar, cierra la caja. Te explico las dos opciones.
 [0:06] En Caja tienes Cerrar turno, para cambiar de cajero, y Cerrar día, para cerrar la caja por completo.
-[0:13] Cuenta lo que hay en la caja y carga el arqueo por medio de pago. Tabbi lo compara con lo que registró el sistema.
-[0:20] Toca Revisar cierre: ves el total declarado y la diferencia, si la hay.
-[0:25] Confirma. El cierre no se puede deshacer, y lo encuentras después en Ver cierres.
-[0:31] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+[0:13] Cuenta lo que hay en la caja y carga el arqueo por medio de pago: efectivo, tarjetas y cuenta corriente.
+[0:20] Toca Revisar cierre para confirmar los montos declarados. Al confirmar, el día se cierra y no se puede deshacer.
+[0:28] Después, en Actividad, Cierres de Caja, ves cada cierre con lo que registró el sistema, tu arqueo y la diferencia.
+[0:36] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
 
 ---
 

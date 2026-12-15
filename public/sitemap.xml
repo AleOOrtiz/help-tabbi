@@ -24,6 +24,14 @@
   <video:duration>52</video:duration>
   <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
 </video:video></url>
+<url><loc>https://help.tabbi.tech/actividad/abrir-caja</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-abrir-caja.jpg</video:thumbnail_loc>
+  <video:title>Abrir la caja</video:title>
+  <video:description>Cómo abrir la caja del POS: fondo inicial, moneda y vendedor que abre el turno.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-abrir-caja.mp4</video:content_loc>
+  <video:duration>35</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
 <url><loc>https://help.tabbi.tech/mesas/abrir-mesa</loc><lastmod>2026-12-15</lastmod><video:video>
   <video:thumbnail_loc>https://help.tabbi.tech/v/pos-abrir-mesa.jpg</video:thumbnail_loc>
   <video:title>Abrir una mesa y tomar el pedido</video:title>
@@ -67,9 +75,9 @@
 <url><loc>https://help.tabbi.tech/actividad/cerrar-caja</loc><lastmod>2026-12-15</lastmod><video:video>
   <video:thumbnail_loc>https://help.tabbi.tech/v/pos-cerrar-caja.jpg</video:thumbnail_loc>
   <video:title>Cerrar el turno y el día</video:title>
-  <video:description>La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo y revisar el cierre antes de confirmarlo.</video:description>
+  <video:description>La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo, confirmar el cierre y revisarlo en Cierres de Caja.</video:description>
   <video:content_loc>https://help.tabbi.tech/v/pos-cerrar-caja.mp4</video:content_loc>
-  <video:duration>41</video:duration>
+  <video:duration>45</video:duration>
   <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
 </video:video></url>
 <url><loc>https://help.tabbi.tech/actividad/comprobantes-y-notas-de-credito</loc><lastmod>2026-12-15</lastmod><video:video>
