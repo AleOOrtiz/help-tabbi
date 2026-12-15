@@ -26,3 +26,213 @@ Qué hay en cada sección del panel de gestión de Tabbi: el Agente de Gestión,
 [0:50] En Accesos defines quién entra y con qué permisos. En Cliente, la ficha de cada cliente. En Planos, el salón de cada sucursal.
 [0:59] Y en Ajustes, los datos de tu empresa, sucursales, cajas, impresoras e integraciones.
 [1:06] Ese es el panel de gestión. En los próximos videos vemos cada sección paso a paso. Tabbi. Tu negocio, más simple.
+
+---
+
+# Recorrido por el POS
+
+Dirección: https://help.tabbi.tech/pos/recorrido
+Ruta en Tabbi: Recorrido del POS › Recorrido por el POS
+Duración: 0:52
+
+Qué muestra el POS de Tabbi: el estado del local en Inicio, las acciones rápidas, el menú y el indicador de conexión.
+
+## Capítulos
+- 0:00 Presentación
+- 0:06 Inicio · Estado operativo
+- 0:16 Acciones rápidas
+- 0:24 Menú
+- 0:35 Conexión
+- 0:42 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Ahora vamos al POS: la pantalla con la que atiendes el local todos los días.
+[0:06] En Inicio ves el estado del local de un vistazo: mesas disponibles, en uso y para cobrar, órdenes de mostrador y pedidos de delivery.
+[0:16] Debajo están las acciones rápidas: nueva venta, cobrar mesa, abrir caja y registrar un ajuste de efectivo.
+[0:24] En el menú de la izquierda tienes Gestión del local, con el salón, el take away y el delivery; y también Caja, Actividad, Clientes, Productos y Ajustes.
+[0:35] Arriba, el ícono de conexión te avisa si estás en línea. Si se corta internet, puedes seguir trabajando en las mesas.
+[0:42] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Abrir una mesa y tomar el pedido
+
+Dirección: https://help.tabbi.tech/mesas/abrir-mesa
+Ruta en Tabbi: Mesas › Abrir una mesa y tomar el pedido
+Duración: 0:47
+
+Cómo elegir el sector del salón, leer el estado de las mesas, abrir una mesa, cargar el pedido y enviar la comanda.
+
+## Capítulos
+- 0:00 Presentación
+- 0:05 Salón · Sectores y vistas
+- 0:13 Estado de las mesas
+- 0:21 Mesa 45 · Resumen
+- 0:28 Productos
+- 0:32 Enviar comanda
+- 0:38 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Vamos a abrir una mesa y tomar el primer pedido.
+[0:05] En Gestión del local, entra en Salón. Arriba eliges el sector, y a la derecha cambias entre la vista de plano y la lineal.
+[0:13] Las mesas verdes están libres, las azules están en uso y las rojas esperan el cobro. Toca una mesa libre.
+[0:21] Se abre la mesa. A la derecha, en el resumen, ves el cliente, los comensales y el mozo.
+[0:28] Busca los productos por nombre o por categoría y súmalos al pedido.
+[0:32] Toca Enviar: la comanda sale a la cocina o a la barra, y la mesa queda en uso.
+[0:38] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Cobrar una venta
+
+Dirección: https://help.tabbi.tech/vender/cobrar
+Ruta en Tabbi: Vender y cobrar › Cobrar una venta
+Duración: 0:37
+
+Cómo cobrar en el POS: revisar lo consumido, aplicar descuentos o recargos, elegir medios de pago y emitir el comprobante.
+
+## Capítulos
+- 0:00 Presentación
+- 0:05 Resumen de la mesa
+- 0:08 Descuento y recargo
+- 0:14 Medios de pago
+- 0:22 Finalizar comprobante
+- 0:28 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Te muestro cómo cobrar una mesa en pocos pasos.
+[0:05] Toca la mesa y revisa el resumen de lo consumido.
+[0:08] Si corresponde, aplica un descuento o un recargo, por porcentaje o monto fijo.
+[0:14] Elige el medio de pago: efectivo, tarjeta o cuenta corriente. Puedes combinar varios en el mismo cobro.
+[0:22] Confirma y Tabbi emite el comprobante. La mesa queda libre para los próximos clientes.
+[0:28] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Venta en mostrador y take away
+
+Dirección: https://help.tabbi.tech/vender/venta-mostrador
+Ruta en Tabbi: Vender y cobrar › Venta en mostrador y take away
+Duración: 0:40
+
+Cómo hacer una venta rápida en mostrador o para llevar desde Takeaway, sin abrir una mesa.
+
+## Capítulos
+- 0:00 Presentación
+- 0:07 Takeaway · Ventas en curso
+- 0:12 Nueva operación
+- 0:19 Productos y total
+- 0:25 Facturar
+- 0:31 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Para un café para llevar o una venta en mostrador, no hace falta abrir una mesa.
+[0:07] En Gestión del local, entra en Takeaway. Ahí ves las ventas en curso.
+[0:12] Toca Nueva operación. La venta arranca a nombre de consumidor final; si quieres, elige otro cliente.
+[0:19] Busca los productos y súmalos. A la derecha ves el resumen y el total.
+[0:25] Toca Facturar, elige el medio de pago y listo: la venta queda registrada en la caja.
+[0:31] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Pedidos de delivery
+
+Dirección: https://help.tabbi.tech/delivery/pedidos-delivery
+Ruta en Tabbi: Delivery y takeaway › Pedidos de delivery
+Duración: 0:47
+
+El tablero de delivery por estados, el detalle de cada pedido y cómo avanzar su estado.
+
+## Capítulos
+- 0:00 Presentación
+- 0:05 Delivery · Tablero
+- 0:16 Pedidos
+- 0:24 Detalle del pedido
+- 0:32 Avanzar estado
+- 0:37 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Te muestro dónde llegan los pedidos de delivery.
+[0:05] En Gestión del local, entra en Delivery. Los pedidos se ordenan en un tablero por estado: pendiente, aceptado, en preparación, listo para retiro y completado.
+[0:16] Cada tarjeta muestra el canal, el cliente, la hora y el total. Arriba puedes buscar por código o cliente y filtrar por fecha.
+[0:24] Toca un pedido para ver el detalle: el estado, si está pago, el tiempo de preparación y los productos.
+[0:32] Cuando esté listo, avanza el estado con el botón de abajo, por ejemplo: Marcar a retirar.
+[0:37] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Ingresos y retiros de efectivo
+
+Dirección: https://help.tabbi.tech/actividad/movimientos-de-fondo
+Ruta en Tabbi: Caja y turnos › Ingresos y retiros de efectivo
+Duración: 0:42
+
+Cómo registrar ingresos y egresos de efectivo en la caja con concepto, importe y comentario.
+
+## Capítulos
+- 0:00 Presentación
+- 0:08 Caja
+- 0:14 Tipo y concepto
+- 0:21 Importe y comentario
+- 0:25 Movimientos recientes
+- 0:32 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Cuando entra o sale efectivo de la caja sin ser una venta, regístralo como movimiento de fondo.
+[0:08] En Caja, toca Movimientos de fondo. Se abre la ventana Nuevo movimiento.
+[0:14] Elige si es un ingreso o un egreso, y selecciona el concepto: por ejemplo, Realizar pago.
+[0:21] Carga el importe y un comentario, como: pago al proveedor de pan.
+[0:25] Toca Guardar movimiento. Aparece en los movimientos recientes de la caja y se tiene en cuenta en el cierre.
+[0:32] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Cerrar el turno y el día
+
+Dirección: https://help.tabbi.tech/actividad/cerrar-caja
+Ruta en Tabbi: Caja y turnos › Cerrar el turno y el día
+Duración: 0:41
+
+La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo y revisar el cierre antes de confirmarlo.
+
+## Capítulos
+- 0:00 Presentación
+- 0:06 Cerrar turno · Cerrar día
+- 0:13 Arqueo
+- 0:20 Revisar cierre
+- 0:25 Actividad · Cierres de Caja
+- 0:31 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Al terminar, cierra la caja. Te explico las dos opciones.
+[0:06] En Caja tienes Cerrar turno, para cambiar de cajero, y Cerrar día, para cerrar la caja por completo.
+[0:13] Cuenta lo que hay en la caja y carga el arqueo por medio de pago. Tabbi lo compara con lo que registró el sistema.
+[0:20] Toca Revisar cierre: ves el total declarado y la diferencia, si la hay.
+[0:25] Confirma. El cierre no se puede deshacer, y lo encuentras después en Ver cierres.
+[0:31] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Comprobantes y notas de crédito
+
+Dirección: https://help.tabbi.tech/actividad/comprobantes-y-notas-de-credito
+Ruta en Tabbi: Caja y turnos › Comprobantes y notas de crédito
+Duración: 0:40
+
+Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con una nota de crédito.
+
+## Capítulos
+- 0:00 Presentación
+- 0:07 Comprobantes
+- 0:16 Detalle del comprobante
+- 0:20 Generar nota de crédito
+- 0:25 Nota de crédito
+- 0:31 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Vamos a buscar una venta y, si hace falta, anularla con una nota de crédito.
+[0:07] Entra en Actividad. En Comprobantes ves todas las ventas, con filtros por fecha, mesa, vendedor y tipo de operación.
+[0:16] Abre un comprobante para ver su detalle, los productos y su estado.
+[0:20] Para anular la venta, toca Generar nota de crédito y confirma.
+[0:25] La nota de crédito queda relacionada con la factura original, y la caja se ajusta sola.
+[0:31] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.

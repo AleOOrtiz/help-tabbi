@@ -2,6 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url><loc>https://help.tabbi.tech/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/panel-de-gestion</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/pos</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/mesas</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/vender</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/actividad</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/delivery</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/puesto/encargado</loc></url>
 <url><loc>https://help.tabbi.tech/panel-de-gestion/recorrido</loc><lastmod>2026-12-15</lastmod><video:video>
   <video:thumbnail_loc>https://help.tabbi.tech/v/panel-recorrido.jpg</video:thumbnail_loc>
@@ -9,6 +14,70 @@
   <video:description>Qué hay en cada sección del panel de gestión de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.</video:description>
   <video:content_loc>https://help.tabbi.tech/v/panel-recorrido.mp4</video:content_loc>
   <video:duration>77</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/pos/recorrido</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-recorrido.jpg</video:thumbnail_loc>
+  <video:title>Recorrido por el POS</video:title>
+  <video:description>Qué muestra el POS de Tabbi: el estado del local en Inicio, las acciones rápidas, el menú y el indicador de conexión.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-recorrido.mp4</video:content_loc>
+  <video:duration>52</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/mesas/abrir-mesa</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-abrir-mesa.jpg</video:thumbnail_loc>
+  <video:title>Abrir una mesa y tomar el pedido</video:title>
+  <video:description>Cómo elegir el sector del salón, leer el estado de las mesas, abrir una mesa, cargar el pedido y enviar la comanda.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-abrir-mesa.mp4</video:content_loc>
+  <video:duration>47</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/vender/cobrar</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-cobrar.jpg</video:thumbnail_loc>
+  <video:title>Cobrar una venta</video:title>
+  <video:description>Cómo cobrar en el POS: revisar lo consumido, aplicar descuentos o recargos, elegir medios de pago y emitir el comprobante.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-cobrar.mp4</video:content_loc>
+  <video:duration>37</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/vender/venta-mostrador</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-venta-mostrador.jpg</video:thumbnail_loc>
+  <video:title>Venta en mostrador y take away</video:title>
+  <video:description>Cómo hacer una venta rápida en mostrador o para llevar desde Takeaway, sin abrir una mesa.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-venta-mostrador.mp4</video:content_loc>
+  <video:duration>40</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/delivery/pedidos-delivery</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-delivery.jpg</video:thumbnail_loc>
+  <video:title>Pedidos de delivery</video:title>
+  <video:description>El tablero de delivery por estados, el detalle de cada pedido y cómo avanzar su estado.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-delivery.mp4</video:content_loc>
+  <video:duration>47</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/actividad/movimientos-de-fondo</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-movimientos.jpg</video:thumbnail_loc>
+  <video:title>Ingresos y retiros de efectivo</video:title>
+  <video:description>Cómo registrar ingresos y egresos de efectivo en la caja con concepto, importe y comentario.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-movimientos.mp4</video:content_loc>
+  <video:duration>42</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/actividad/cerrar-caja</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-cerrar-caja.jpg</video:thumbnail_loc>
+  <video:title>Cerrar el turno y el día</video:title>
+  <video:description>La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo y revisar el cierre antes de confirmarlo.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-cerrar-caja.mp4</video:content_loc>
+  <video:duration>41</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/actividad/comprobantes-y-notas-de-credito</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-comprobantes.jpg</video:thumbnail_loc>
+  <video:title>Comprobantes y notas de crédito</video:title>
+  <video:description>Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con una nota de crédito.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-comprobantes.mp4</video:content_loc>
+  <video:duration>40</video:duration>
   <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
 </video:video></url>
 </urlset>

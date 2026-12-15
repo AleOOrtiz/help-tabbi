@@ -10,3 +10,26 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 ## Recorrido e Inicio
 
 - [Recorrido por el panel de gestión](https://help.tabbi.tech/panel-de-gestion/recorrido): Qué hay en cada sección del panel de gestión de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.
+
+## Recorrido del POS
+
+- [Recorrido por el POS](https://help.tabbi.tech/pos/recorrido): Qué muestra el POS de Tabbi: el estado del local en Inicio, las acciones rápidas, el menú y el indicador de conexión.
+
+## Mesas
+
+- [Abrir una mesa y tomar el pedido](https://help.tabbi.tech/mesas/abrir-mesa): Cómo elegir el sector del salón, leer el estado de las mesas, abrir una mesa, cargar el pedido y enviar la comanda.
+
+## Vender y cobrar
+
+- [Cobrar una venta](https://help.tabbi.tech/vender/cobrar): Cómo cobrar en el POS: revisar lo consumido, aplicar descuentos o recargos, elegir medios de pago y emitir el comprobante.
+- [Venta en mostrador y take away](https://help.tabbi.tech/vender/venta-mostrador): Cómo hacer una venta rápida en mostrador o para llevar desde Takeaway, sin abrir una mesa.
+
+## Caja y turnos
+
+- [Ingresos y retiros de efectivo](https://help.tabbi.tech/actividad/movimientos-de-fondo): Cómo registrar ingresos y egresos de efectivo en la caja con concepto, importe y comentario.
+- [Cerrar el turno y el día](https://help.tabbi.tech/actividad/cerrar-caja): La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo y revisar el cierre antes de confirmarlo.
+- [Comprobantes y notas de crédito](https://help.tabbi.tech/actividad/comprobantes-y-notas-de-credito): Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con una nota de crédito.
+
+## Delivery y takeaway
+
+- [Pedidos de delivery](https://help.tabbi.tech/delivery/pedidos-delivery): El tablero de delivery por estados, el detalle de cada pedido y cómo avanzar su estado.
