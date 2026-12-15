@@ -196,7 +196,7 @@
         "Recorrido por el backoffice"
       ],
       "file": "backoffice-recorrido",
-      "duration": 76,
+      "duration": 77,
       "published": "2026-12-15",
       "screens": [
         "backoffice.inicio"
@@ -208,7 +208,7 @@
           "title": "Presentación"
         },
         {
-          "t": 9,
+          "t": 8,
           "title": "El menú"
         },
         {
@@ -216,11 +216,11 @@
           "title": "Agente de Gestión"
         },
         {
-          "t": 28,
+          "t": 29,
           "title": "Búsqueda rápida"
         },
         {
-          "t": 35,
+          "t": 36,
           "title": "Comprobantes y Productos"
         },
         {
@@ -242,7 +242,7 @@
           "text": "Hola, soy Lucía, y te acompaño en la ayuda de Tabbi. Empezamos por el backoffice: el lugar desde donde administras tu negocio."
         },
         {
-          "t": 9,
+          "t": 8,
           "text": "A la izquierda tienes el menú: Inicio, Comprobantes, Productos, Accesos, Cliente, Planos y Ajustes."
         },
         {
@@ -250,11 +250,11 @@
           "text": "En Inicio te recibe el Agente de Gestión. Pregúntale lo que necesites sobre ventas, cierres de caja o medios de pago, o toca una sugerencia, como «¿Cómo vamos esta semana?»."
         },
         {
-          "t": 28,
+          "t": 29,
           "text": "Para ir rápido a cualquier pantalla, abre la búsqueda con Control más N y escribe lo que buscas."
         },
         {
-          "t": 35,
+          "t": 36,
           "text": "En Comprobantes están todas tus ventas, con filtros para encontrar cualquiera."
         },
         {
