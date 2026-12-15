@@ -14,22 +14,29 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 ## Recorrido del POS
 
 - [Recorrido por el POS](https://help.tabbi.tech/pos/recorrido): Qué muestra el POS de Tabbi: el estado del local en Inicio, las acciones rápidas, el menú y el indicador de conexión.
+- [Ajustes del POS](https://help.tabbi.tech/pos/ajustes): Ajustes del POS: tema, sonido de pedidos de delivery e impresoras de tickets y comandas.
 
 ## Mesas
 
 - [Abrir una mesa y tomar el pedido](https://help.tabbi.tech/mesas/abrir-mesa): Cómo elegir el sector del salón, leer el estado de las mesas, abrir una mesa, cargar el pedido y enviar la comanda.
+- [Trasladar una mesa](https://help.tabbi.tech/mesas/trasladar-mesa): Cómo pasar una mesa en uso a otra mesa del salón, con sus productos y su comprobante.
 
 ## Vender y cobrar
 
+- [Comentarios y modificadores](https://help.tabbi.tech/vender/comentarios-y-modificadores): Cómo editar un producto del pedido: cantidad, precio, comentarios para la cocina y modificadores obligatorios u opcionales.
 - [Cobrar una venta](https://help.tabbi.tech/vender/cobrar): Cómo cobrar en el POS: revisar lo consumido, aplicar descuentos o recargos, elegir medios de pago y emitir el comprobante.
+- [Cobrar una parte de la cuenta](https://help.tabbi.tech/vender/cobro-parcial): Cómo dividir la cuenta por productos: cobrar una parte, dejar el resto pendiente y cobrarlo después.
+- [Descuentos y recargos](https://help.tabbi.tech/vender/descuentos-y-recargos): Cómo aplicar un descuento o recargo por monto o porcentaje al cobrar, con autorización por código.
 - [Venta en mostrador y take away](https://help.tabbi.tech/vender/venta-mostrador): Cómo hacer una venta rápida en mostrador o para llevar desde Takeaway, sin abrir una mesa.
 
 ## Caja y turnos
 
 - [Abrir la caja](https://help.tabbi.tech/actividad/abrir-caja): Cómo abrir la caja del POS: fondo inicial, moneda y vendedor que abre el turno.
 - [Ingresos y retiros de efectivo](https://help.tabbi.tech/actividad/movimientos-de-fondo): Cómo registrar ingresos y egresos de efectivo en la caja con concepto, importe y comentario.
+- [Cerrar el turno](https://help.tabbi.tech/actividad/cerrar-turno): Cómo cerrar el turno de un cajero con su arqueo, sin cerrar el día, y revisarlo en el Informe de Caja.
 - [Cerrar el turno y el día](https://help.tabbi.tech/actividad/cerrar-caja): La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo, confirmar el cierre y revisarlo en Cierres de Caja.
 - [Comprobantes y notas de crédito](https://help.tabbi.tech/actividad/comprobantes-y-notas-de-credito): Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con una nota de crédito.
+- [Historial e informes](https://help.tabbi.tech/actividad/informes): Historial de operaciones con filtros, Informe de Ventas, Informe de Caja y Cierres de Caja.
 
 ## Delivery y takeaway
 

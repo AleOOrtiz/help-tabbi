@@ -40,11 +40,43 @@
   <video:duration>47</video:duration>
   <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
 </video:video></url>
+<url><loc>https://help.tabbi.tech/vender/comentarios-y-modificadores</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-comentarios-modificadores.jpg</video:thumbnail_loc>
+  <video:title>Comentarios y modificadores</video:title>
+  <video:description>Cómo editar un producto del pedido: cantidad, precio, comentarios para la cocina y modificadores obligatorios u opcionales.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-comentarios-modificadores.mp4</video:content_loc>
+  <video:duration>44</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/mesas/trasladar-mesa</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-trasladar-mesa.jpg</video:thumbnail_loc>
+  <video:title>Trasladar una mesa</video:title>
+  <video:description>Cómo pasar una mesa en uso a otra mesa del salón, con sus productos y su comprobante.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-trasladar-mesa.mp4</video:content_loc>
+  <video:duration>38</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
 <url><loc>https://help.tabbi.tech/vender/cobrar</loc><lastmod>2026-12-15</lastmod><video:video>
   <video:thumbnail_loc>https://help.tabbi.tech/v/pos-cobrar.jpg</video:thumbnail_loc>
   <video:title>Cobrar una venta</video:title>
   <video:description>Cómo cobrar en el POS: revisar lo consumido, aplicar descuentos o recargos, elegir medios de pago y emitir el comprobante.</video:description>
   <video:content_loc>https://help.tabbi.tech/v/pos-cobrar.mp4</video:content_loc>
+  <video:duration>37</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/vender/cobro-parcial</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-cobro-parcial.jpg</video:thumbnail_loc>
+  <video:title>Cobrar una parte de la cuenta</video:title>
+  <video:description>Cómo dividir la cuenta por productos: cobrar una parte, dejar el resto pendiente y cobrarlo después.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-cobro-parcial.mp4</video:content_loc>
+  <video:duration>40</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/vender/descuentos-y-recargos</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-descuentos.jpg</video:thumbnail_loc>
+  <video:title>Descuentos y recargos</video:title>
+  <video:description>Cómo aplicar un descuento o recargo por monto o porcentaje al cobrar, con autorización por código.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-descuentos.mp4</video:content_loc>
   <video:duration>37</video:duration>
   <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
 </video:video></url>
@@ -72,6 +104,14 @@
   <video:duration>42</video:duration>
   <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
 </video:video></url>
+<url><loc>https://help.tabbi.tech/actividad/cerrar-turno</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-cerrar-turno.jpg</video:thumbnail_loc>
+  <video:title>Cerrar el turno</video:title>
+  <video:description>Cómo cerrar el turno de un cajero con su arqueo, sin cerrar el día, y revisarlo en el Informe de Caja.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-cerrar-turno.mp4</video:content_loc>
+  <video:duration>38</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
 <url><loc>https://help.tabbi.tech/actividad/cerrar-caja</loc><lastmod>2026-12-15</lastmod><video:video>
   <video:thumbnail_loc>https://help.tabbi.tech/v/pos-cerrar-caja.jpg</video:thumbnail_loc>
   <video:title>Cerrar el turno y el día</video:title>
@@ -86,6 +126,22 @@
   <video:description>Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con una nota de crédito.</video:description>
   <video:content_loc>https://help.tabbi.tech/v/pos-comprobantes.mp4</video:content_loc>
   <video:duration>40</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/actividad/informes</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-informes.jpg</video:thumbnail_loc>
+  <video:title>Historial e informes</video:title>
+  <video:description>Historial de operaciones con filtros, Informe de Ventas, Informe de Caja y Cierres de Caja.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-informes.mp4</video:content_loc>
+  <video:duration>45</video:duration>
+  <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/pos/ajustes</loc><lastmod>2026-12-15</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/pos-ajustes.jpg</video:thumbnail_loc>
+  <video:title>Ajustes del POS</video:title>
+  <video:description>Ajustes del POS: tema, sonido de pedidos de delivery e impresoras de tickets y comandas.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/pos-ajustes.mp4</video:content_loc>
+  <video:duration>41</video:duration>
   <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
 </video:video></url>
 </urlset>

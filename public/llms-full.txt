@@ -109,6 +109,56 @@ Cómo elegir el sector del salón, leer el estado de las mesas, abrir una mesa, 
 
 ---
 
+# Comentarios y modificadores
+
+Dirección: https://help.tabbi.tech/vender/comentarios-y-modificadores
+Ruta en Tabbi: Vender y cobrar › Comentarios y modificadores
+Duración: 0:44
+
+Cómo editar un producto del pedido: cantidad, precio, comentarios para la cocina y modificadores obligatorios u opcionales.
+
+## Capítulos
+- 0:00 Presentación
+- 0:06 Editar producto
+- 0:14 Comentarios rápidos
+- 0:20 Modificadores
+- 0:28 Resumen del pedido
+- 0:35 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Te muestro cómo dejar cada producto como lo pidió el cliente.
+[0:06] Toca un producto del pedido para editarlo: cambia la cantidad, el precio o un descuento de la línea, y escribe un comentario para la cocina.
+[0:14] Los comentarios frecuentes aparecen como atajos, por ejemplo: caliente o frío.
+[0:20] Si el producto tiene modificadores, Tabbi te los pide al agregarlo: agregados opcionales con su precio y opciones obligatorias.
+[0:28] En el resumen ves cada producto con sus modificadores, y un ícono cuando tiene comentario.
+[0:35] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Trasladar una mesa
+
+Dirección: https://help.tabbi.tech/mesas/trasladar-mesa
+Ruta en Tabbi: Mesas › Trasladar una mesa
+Duración: 0:38
+
+Cómo pasar una mesa en uso a otra mesa del salón, con sus productos y su comprobante.
+
+## Capítulos
+- 0:00 Presentación
+- 0:07 Mesa en uso
+- 0:12 Trasladar mesa
+- 0:20 Mesa 55
+- 0:28 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Si los clientes se cambian de lugar, puedes llevar su mesa a otra sin perder nada.
+[0:07] Abre la mesa en uso y, arriba en el resumen, toca el ícono de trasladar.
+[0:12] Elige la mesa de destino. Puedes filtrar por sector o buscarla por número; ves cuáles están libres y cuáles en uso.
+[0:20] Toca la mesa nueva y listo: la operación, con sus productos y su comprobante, pasa a esa mesa, y la anterior queda libre.
+[0:28] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
 # Cobrar una venta
 
 Dirección: https://help.tabbi.tech/vender/cobrar
@@ -131,6 +181,58 @@ Cómo cobrar en el POS: revisar lo consumido, aplicar descuentos o recargos, ele
 [0:08] Si corresponde, aplica un descuento o un recargo, por porcentaje o monto fijo.
 [0:14] Elige el medio de pago: efectivo, tarjeta o cuenta corriente. Puedes combinar varios en el mismo cobro.
 [0:22] Confirma y Tabbi emite el comprobante. La mesa queda libre para los próximos clientes.
+[0:28] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Cobrar una parte de la cuenta
+
+Dirección: https://help.tabbi.tech/vender/cobro-parcial
+Ruta en Tabbi: Vender y cobrar › Cobrar una parte de la cuenta
+Duración: 0:40
+
+Cómo dividir la cuenta por productos: cobrar una parte, dejar el resto pendiente y cobrarlo después.
+
+## Capítulos
+- 0:00 Presentación
+- 0:06 Productos a facturar
+- 0:14 Pago y comprobante
+- 0:19 Cobro parcial
+- 0:25 Lo que falta
+- 0:31 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Cuando cada uno paga lo suyo, puedes cobrar la cuenta por partes.
+[0:06] Toca Facturar. En Productos a facturar, apaga los productos que no se cobran ahora: el total se actualiza solo.
+[0:14] Agrega el pago y finaliza el comprobante. Se emite solo por los productos elegidos.
+[0:19] Los productos cobrados quedan marcados, y el resto sigue pendiente en la misma operación.
+[0:25] Para cobrar lo que falta, vuelve a tocar Facturar: ya aparece solo lo pendiente.
+[0:31] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Descuentos y recargos
+
+Dirección: https://help.tabbi.tech/vender/descuentos-y-recargos
+Ruta en Tabbi: Vender y cobrar › Descuentos y recargos
+Duración: 0:37
+
+Cómo aplicar un descuento o recargo por monto o porcentaje al cobrar, con autorización por código.
+
+## Capítulos
+- 0:00 Presentación
+- 0:06 Descuento y recargo
+- 0:10 Tipo de ajuste
+- 0:16 10 % de descuento
+- 0:22 Autorización
+- 0:28 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Te muestro cómo aplicar un descuento o un recargo al cobrar.
+[0:06] En la ventana de cobro, toca el botón de porcentaje, al lado del título.
+[0:10] Elige Descuento o Recargo, y si es por monto o por porcentaje.
+[0:16] Escribe el valor: Tabbi te muestra el total actual, el descuento aplicado y el total final.
+[0:22] Toca Aplicar. Un responsable autoriza el ajuste con su código de cuatro dígitos.
 [0:28] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
 
 ---
@@ -213,6 +315,32 @@ Cómo registrar ingresos y egresos de efectivo en la caja con concepto, importe 
 
 ---
 
+# Cerrar el turno
+
+Dirección: https://help.tabbi.tech/actividad/cerrar-turno
+Ruta en Tabbi: Caja y turnos › Cerrar el turno
+Duración: 0:38
+
+Cómo cerrar el turno de un cajero con su arqueo, sin cerrar el día, y revisarlo en el Informe de Caja.
+
+## Capítulos
+- 0:00 Presentación
+- 0:06 Cerrar turno
+- 0:08 Arqueo del turno
+- 0:15 Revisar y confirmar
+- 0:22 Informe de Caja
+- 0:29 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Cuando cambia el cajero, cierra su turno sin cerrar el día.
+[0:06] En Caja, toca Cerrar turno.
+[0:08] Cuenta el dinero y carga el arqueo del turno por medio de pago: efectivo, tarjetas y cuenta corriente.
+[0:15] Toca Revisar cierre y confirma los montos. El cierre del turno no se puede deshacer.
+[0:22] La caja sigue abierta para el próximo turno, y en Informe de Caja ves cada turno con sus movimientos.
+[0:29] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
 # Cerrar el turno y el día
 
 Dirección: https://help.tabbi.tech/actividad/cerrar-caja
@@ -262,3 +390,55 @@ Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con un
 [0:20] Para anular la venta, toca Generar nota de crédito y confirma.
 [0:25] La nota de crédito queda relacionada con la factura original, y la caja se ajusta sola.
 [0:31] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Historial e informes
+
+Dirección: https://help.tabbi.tech/actividad/informes
+Ruta en Tabbi: Caja y turnos › Historial e informes
+Duración: 0:45
+
+Historial de operaciones con filtros, Informe de Ventas, Informe de Caja y Cierres de Caja.
+
+## Capítulos
+- 0:00 Presentación
+- 0:05 Historial y filtros
+- 0:16 Informe de Ventas
+- 0:24 Informe de Caja
+- 0:30 Cierres de Caja
+- 0:35 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. En Actividad tienes todo lo que pasó en el local.
+[0:05] En Historial ves cada operación: ventas de mostrador, mesas y pedidos de delivery. Con Filtros buscas por estado, fecha, vendedor, camarero o mesa.
+[0:16] El Informe de Ventas resume el total vendido, la cantidad de comprobantes y el detalle por medio de pago y por tipo de comprobante.
+[0:24] El Informe de Caja muestra, turno por turno, cada movimiento con su comprobante.
+[0:30] Y en Cierres de Caja comparas lo que registró el sistema con el arqueo de cada cierre.
+[0:35] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Ajustes del POS
+
+Dirección: https://help.tabbi.tech/pos/ajustes
+Ruta en Tabbi: Recorrido del POS › Ajustes del POS
+Duración: 0:41
+
+Ajustes del POS: tema, sonido de pedidos de delivery e impresoras de tickets y comandas.
+
+## Capítulos
+- 0:00 Presentación
+- 0:04 Preferencias
+- 0:11 Sonido de pedidos
+- 0:18 Impresoras
+- 0:25 Agregar impresora
+- 0:32 Cierre
+
+## Transcripción
+[0:00] Hola, soy Lucía. Te muestro qué puedes configurar desde el POS.
+[0:04] En Ajustes, Preferencias, eliges el tema: claro, oscuro o el del sistema.
+[0:11] En Delivery configuras el sonido de los pedidos nuevos, el volumen y si se repite mientras haya pedidos sin atender.
+[0:18] En Dispositivos, Impresoras, ves las impresoras de tickets y comandas, su estado y para qué se usan.
+[0:25] Con Agregar impresora sumas una nueva. Si una impresora no responde, empieza a revisar por acá.
+[0:32] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.

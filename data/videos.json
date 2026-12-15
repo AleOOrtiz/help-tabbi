@@ -488,6 +488,134 @@
       ]
     },
     {
+      "id": "pos-comentarios-modificadores",
+      "slug": "comentarios-y-modificadores",
+      "section": "vender",
+      "title": "Comentarios y modificadores",
+      "description": "Cómo editar un producto del pedido: cantidad, precio, comentarios para la cocina y modificadores obligatorios u opcionales.",
+      "path": [
+        "Vender y cobrar",
+        "Comentarios y modificadores"
+      ],
+      "file": "pos-comentarios-modificadores",
+      "duration": 44,
+      "published": "2026-12-15",
+      "screens": [],
+      "example": false,
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Presentación"
+        },
+        {
+          "t": 6,
+          "title": "Editar producto"
+        },
+        {
+          "t": 14,
+          "title": "Comentarios rápidos"
+        },
+        {
+          "t": 20,
+          "title": "Modificadores"
+        },
+        {
+          "t": 28,
+          "title": "Resumen del pedido"
+        },
+        {
+          "t": 35,
+          "title": "Cierre"
+        }
+      ],
+      "transcript": [
+        {
+          "t": 0,
+          "text": "Hola, soy Lucía. Te muestro cómo dejar cada producto como lo pidió el cliente."
+        },
+        {
+          "t": 6,
+          "text": "Toca un producto del pedido para editarlo: cambia la cantidad, el precio o un descuento de la línea, y escribe un comentario para la cocina."
+        },
+        {
+          "t": 14,
+          "text": "Los comentarios frecuentes aparecen como atajos, por ejemplo: caliente o frío."
+        },
+        {
+          "t": 20,
+          "text": "Si el producto tiene modificadores, Tabbi te los pide al agregarlo: agregados opcionales con su precio y opciones obligatorias."
+        },
+        {
+          "t": 28,
+          "text": "En el resumen ves cada producto con sus modificadores, y un ícono cuando tiene comentario."
+        },
+        {
+          "t": 35,
+          "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+        }
+      ]
+    },
+    {
+      "id": "pos-trasladar-mesa",
+      "slug": "trasladar-mesa",
+      "section": "mesas",
+      "title": "Trasladar una mesa",
+      "description": "Cómo pasar una mesa en uso a otra mesa del salón, con sus productos y su comprobante.",
+      "path": [
+        "Mesas",
+        "Trasladar una mesa"
+      ],
+      "file": "pos-trasladar-mesa",
+      "duration": 38,
+      "published": "2026-12-15",
+      "screens": [],
+      "example": false,
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Presentación"
+        },
+        {
+          "t": 7,
+          "title": "Mesa en uso"
+        },
+        {
+          "t": 12,
+          "title": "Trasladar mesa"
+        },
+        {
+          "t": 20,
+          "title": "Mesa 55"
+        },
+        {
+          "t": 28,
+          "title": "Cierre"
+        }
+      ],
+      "transcript": [
+        {
+          "t": 0,
+          "text": "Hola, soy Lucía. Si los clientes se cambian de lugar, puedes llevar su mesa a otra sin perder nada."
+        },
+        {
+          "t": 7,
+          "text": "Abre la mesa en uso y, arriba en el resumen, toca el ícono de trasladar."
+        },
+        {
+          "t": 12,
+          "text": "Elige la mesa de destino. Puedes filtrar por sector o buscarla por número; ves cuáles están libres y cuáles en uso."
+        },
+        {
+          "t": 20,
+          "text": "Toca la mesa nueva y listo: la operación, con sus productos y su comprobante, pasa a esa mesa, y la anterior queda libre."
+        },
+        {
+          "t": 28,
+          "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+        }
+      ]
+    },
+    {
       "id": "pos-cobrar",
       "slug": "cobrar",
       "section": "vender",
@@ -548,6 +676,142 @@
         {
           "t": 22,
           "text": "Confirma y Tabbi emite el comprobante. La mesa queda libre para los próximos clientes."
+        },
+        {
+          "t": 28,
+          "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+        }
+      ]
+    },
+    {
+      "id": "pos-cobro-parcial",
+      "slug": "cobro-parcial",
+      "section": "vender",
+      "title": "Cobrar una parte de la cuenta",
+      "description": "Cómo dividir la cuenta por productos: cobrar una parte, dejar el resto pendiente y cobrarlo después.",
+      "path": [
+        "Vender y cobrar",
+        "Cobrar una parte de la cuenta"
+      ],
+      "file": "pos-cobro-parcial",
+      "duration": 40,
+      "published": "2026-12-15",
+      "screens": [],
+      "example": false,
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Presentación"
+        },
+        {
+          "t": 6,
+          "title": "Productos a facturar"
+        },
+        {
+          "t": 14,
+          "title": "Pago y comprobante"
+        },
+        {
+          "t": 19,
+          "title": "Cobro parcial"
+        },
+        {
+          "t": 25,
+          "title": "Lo que falta"
+        },
+        {
+          "t": 31,
+          "title": "Cierre"
+        }
+      ],
+      "transcript": [
+        {
+          "t": 0,
+          "text": "Hola, soy Lucía. Cuando cada uno paga lo suyo, puedes cobrar la cuenta por partes."
+        },
+        {
+          "t": 6,
+          "text": "Toca Facturar. En Productos a facturar, apaga los productos que no se cobran ahora: el total se actualiza solo."
+        },
+        {
+          "t": 14,
+          "text": "Agrega el pago y finaliza el comprobante. Se emite solo por los productos elegidos."
+        },
+        {
+          "t": 19,
+          "text": "Los productos cobrados quedan marcados, y el resto sigue pendiente en la misma operación."
+        },
+        {
+          "t": 25,
+          "text": "Para cobrar lo que falta, vuelve a tocar Facturar: ya aparece solo lo pendiente."
+        },
+        {
+          "t": 31,
+          "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+        }
+      ]
+    },
+    {
+      "id": "pos-descuentos",
+      "slug": "descuentos-y-recargos",
+      "section": "vender",
+      "title": "Descuentos y recargos",
+      "description": "Cómo aplicar un descuento o recargo por monto o porcentaje al cobrar, con autorización por código.",
+      "path": [
+        "Vender y cobrar",
+        "Descuentos y recargos"
+      ],
+      "file": "pos-descuentos",
+      "duration": 37,
+      "published": "2026-12-15",
+      "screens": [],
+      "example": false,
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Presentación"
+        },
+        {
+          "t": 6,
+          "title": "Descuento y recargo"
+        },
+        {
+          "t": 10,
+          "title": "Tipo de ajuste"
+        },
+        {
+          "t": 16,
+          "title": "10 % de descuento"
+        },
+        {
+          "t": 22,
+          "title": "Autorización"
+        },
+        {
+          "t": 28,
+          "title": "Cierre"
+        }
+      ],
+      "transcript": [
+        {
+          "t": 0,
+          "text": "Hola, soy Lucía. Te muestro cómo aplicar un descuento o un recargo al cobrar."
+        },
+        {
+          "t": 6,
+          "text": "En la ventana de cobro, toca el botón de porcentaje, al lado del título."
+        },
+        {
+          "t": 10,
+          "text": "Elige Descuento o Recargo, y si es por monto o por porcentaje."
+        },
+        {
+          "t": 16,
+          "text": "Escribe el valor: Tabbi te muestra el total actual, el descuento aplicado y el total final."
+        },
+        {
+          "t": 22,
+          "text": "Toca Aplicar. Un responsable autoriza el ajuste con su código de cuatro dígitos."
         },
         {
           "t": 28,
@@ -760,6 +1024,74 @@
       ]
     },
     {
+      "id": "pos-cerrar-turno",
+      "slug": "cerrar-turno",
+      "section": "actividad",
+      "title": "Cerrar el turno",
+      "description": "Cómo cerrar el turno de un cajero con su arqueo, sin cerrar el día, y revisarlo en el Informe de Caja.",
+      "path": [
+        "Caja y turnos",
+        "Cerrar el turno"
+      ],
+      "file": "pos-cerrar-turno",
+      "duration": 38,
+      "published": "2026-12-15",
+      "screens": [],
+      "example": false,
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Presentación"
+        },
+        {
+          "t": 6,
+          "title": "Cerrar turno"
+        },
+        {
+          "t": 8,
+          "title": "Arqueo del turno"
+        },
+        {
+          "t": 15,
+          "title": "Revisar y confirmar"
+        },
+        {
+          "t": 22,
+          "title": "Informe de Caja"
+        },
+        {
+          "t": 29,
+          "title": "Cierre"
+        }
+      ],
+      "transcript": [
+        {
+          "t": 0,
+          "text": "Hola, soy Lucía. Cuando cambia el cajero, cierra su turno sin cerrar el día."
+        },
+        {
+          "t": 6,
+          "text": "En Caja, toca Cerrar turno."
+        },
+        {
+          "t": 8,
+          "text": "Cuenta el dinero y carga el arqueo del turno por medio de pago: efectivo, tarjetas y cuenta corriente."
+        },
+        {
+          "t": 15,
+          "text": "Toca Revisar cierre y confirma los montos. El cierre del turno no se puede deshacer."
+        },
+        {
+          "t": 22,
+          "text": "La caja sigue abierta para el próximo turno, y en Informe de Caja ves cada turno con sus movimientos."
+        },
+        {
+          "t": 29,
+          "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+        }
+      ]
+    },
+    {
       "id": "pos-cerrar-caja",
       "slug": "cerrar-caja",
       "section": "actividad",
@@ -894,6 +1226,142 @@
           "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
         }
       ]
+    },
+    {
+      "id": "pos-informes",
+      "slug": "informes",
+      "section": "actividad",
+      "title": "Historial e informes",
+      "description": "Historial de operaciones con filtros, Informe de Ventas, Informe de Caja y Cierres de Caja.",
+      "path": [
+        "Caja y turnos",
+        "Historial e informes"
+      ],
+      "file": "pos-informes",
+      "duration": 45,
+      "published": "2026-12-15",
+      "screens": [],
+      "example": false,
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Presentación"
+        },
+        {
+          "t": 5,
+          "title": "Historial y filtros"
+        },
+        {
+          "t": 16,
+          "title": "Informe de Ventas"
+        },
+        {
+          "t": 24,
+          "title": "Informe de Caja"
+        },
+        {
+          "t": 30,
+          "title": "Cierres de Caja"
+        },
+        {
+          "t": 35,
+          "title": "Cierre"
+        }
+      ],
+      "transcript": [
+        {
+          "t": 0,
+          "text": "Hola, soy Lucía. En Actividad tienes todo lo que pasó en el local."
+        },
+        {
+          "t": 5,
+          "text": "En Historial ves cada operación: ventas de mostrador, mesas y pedidos de delivery. Con Filtros buscas por estado, fecha, vendedor, camarero o mesa."
+        },
+        {
+          "t": 16,
+          "text": "El Informe de Ventas resume el total vendido, la cantidad de comprobantes y el detalle por medio de pago y por tipo de comprobante."
+        },
+        {
+          "t": 24,
+          "text": "El Informe de Caja muestra, turno por turno, cada movimiento con su comprobante."
+        },
+        {
+          "t": 30,
+          "text": "Y en Cierres de Caja comparas lo que registró el sistema con el arqueo de cada cierre."
+        },
+        {
+          "t": 35,
+          "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+        }
+      ]
+    },
+    {
+      "id": "pos-ajustes",
+      "slug": "ajustes",
+      "section": "pos",
+      "title": "Ajustes del POS",
+      "description": "Ajustes del POS: tema, sonido de pedidos de delivery e impresoras de tickets y comandas.",
+      "path": [
+        "Recorrido del POS",
+        "Ajustes del POS"
+      ],
+      "file": "pos-ajustes",
+      "duration": 41,
+      "published": "2026-12-15",
+      "screens": [],
+      "example": false,
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Presentación"
+        },
+        {
+          "t": 4,
+          "title": "Preferencias"
+        },
+        {
+          "t": 11,
+          "title": "Sonido de pedidos"
+        },
+        {
+          "t": 18,
+          "title": "Impresoras"
+        },
+        {
+          "t": 25,
+          "title": "Agregar impresora"
+        },
+        {
+          "t": 32,
+          "title": "Cierre"
+        }
+      ],
+      "transcript": [
+        {
+          "t": 0,
+          "text": "Hola, soy Lucía. Te muestro qué puedes configurar desde el POS."
+        },
+        {
+          "t": 4,
+          "text": "En Ajustes, Preferencias, eliges el tema: claro, oscuro o el del sistema."
+        },
+        {
+          "t": 11,
+          "text": "En Delivery configuras el sonido de los pedidos nuevos, el volumen y si se repite mientras haya pedidos sin atender."
+        },
+        {
+          "t": 18,
+          "text": "En Dispositivos, Impresoras, ves las impresoras de tickets y comandas, su estado y para qué se usan."
+        },
+        {
+          "t": 25,
+          "text": "Con Agregar impresora sumas una nueva. Si una impresora no responde, empieza a revisar por acá."
+        },
+        {
+          "t": 32,
+          "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+        }
+      ]
     }
   ],
   "plan": [
@@ -904,14 +1372,6 @@
     {
       "section": "primeros-pasos",
       "title": "Tabbi para locales y Tabbi para cadenas"
-    },
-    {
-      "section": "mesas",
-      "title": "Transferir consumos entre mesas"
-    },
-    {
-      "section": "vender",
-      "title": "Dividir la cuenta"
     },
     {
       "section": "vender",
