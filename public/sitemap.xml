@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-<url><loc>https://help.tabbi.tech/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://help.tabbi.tech/primeros-pasos</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/panel-de-gestion</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/pos</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/mesas</loc><lastmod>2026-12-15</lastmod></url>
@@ -8,6 +9,14 @@
 <url><loc>https://help.tabbi.tech/actividad</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/delivery</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/puesto/encargado</loc></url>
+<url><loc>https://help.tabbi.tech/primeros-pasos/primeros-pasos</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/primeros-pasos.jpg</video:thumbnail_loc>
+  <video:title>Primeros pasos con Tabbi</video:title>
+  <video:description>Qué es Tabbi y por dónde empezar: el panel de gestión en la web y el POS en el local, del primer cobro al cierre de caja.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/primeros-pasos.mp4</video:content_loc>
+  <video:duration>62</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
 <url><loc>https://help.tabbi.tech/panel-de-gestion/recorrido</loc><lastmod>2026-12-15</lastmod><video:video>
   <video:thumbnail_loc>https://help.tabbi.tech/v/panel-recorrido.jpg</video:thumbnail_loc>
   <video:title>Recorrido por el panel de gestión</video:title>

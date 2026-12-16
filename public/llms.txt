@@ -7,6 +7,10 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 - Mesa de ayuda: https://support.tabbi.tech
 - Transcripciones completas: https://help.tabbi.tech/llms-full.txt
 
+## Primeros pasos
+
+- [Primeros pasos con Tabbi](https://help.tabbi.tech/primeros-pasos/primeros-pasos): Qué es Tabbi y por dónde empezar: el panel de gestión en la web y el POS en el local, del primer cobro al cierre de caja.
+
 ## Recorrido e Inicio
 
 - [Recorrido por el panel de gestión](https://help.tabbi.tech/panel-de-gestion/recorrido): Qué hay en cada sección del panel de gestión de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.

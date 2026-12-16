@@ -1,3 +1,37 @@
+# Primeros pasos con Tabbi
+
+Dirección: https://help.tabbi.tech/primeros-pasos/primeros-pasos
+Ruta en Tabbi: Primeros pasos › Primeros pasos con Tabbi
+Duración: 1:02
+
+Qué es Tabbi y por dónde empezar: el panel de gestión en la web y el POS en el local, del primer cobro al cierre de caja.
+
+## Capítulos
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+
+## Transcripción
+[0:00] Hola, soy Lucía. En este video te muestro qué es Tabbi y por dónde empezar.
+[0:06] Tabbi tiene dos partes. La primera es el panel de gestión, en la web: desde ahí administras tu negocio, y en Inicio te recibe el Agente de Gestión.
+[0:16] En Productos armas tu carta: categorías, productos, recetas, ingredientes, modificadores y stock.
+[0:24] Y en Accesos das de alta a tu personal y defines sus permisos.
+[0:28] La segunda parte es el POS: la app de venta que usa tu equipo en el local.
+[0:33] Para empezar el día, abres la caja con el fondo inicial.
+[0:37] Después atiendes las mesas del salón, el take away y el delivery.
+[0:42] Cobras cada venta con el medio de pago que elija el cliente.
+[0:45] Y al terminar el día, cierras la caja con el arqueo. Cada uno de estos pasos tiene su propio video en esta ayuda.
+[0:53] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
 # Recorrido por el panel de gestión
 
 Dirección: https://help.tabbi.tech/panel-de-gestion/recorrido
