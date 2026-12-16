@@ -16,10 +16,11 @@
 <meta property="og:image" content="https://help.tabbi.tech/v/panel-recetas.jpg">
 <meta property="og:video" content="https://help.tabbi.tech/v/panel-recetas.mp4"><meta property="og:video:type" content="video/mp4">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FF6A13">
+<meta name="theme-color" content="#F28B0B">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
-<style>:root{--accent:#FF6A13;--accent-ink:#1A0F08;--font:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif}</style>
+<style>:root{--accent:#F28B0B;--accent-ink:#FFFFFF;--font:'Montserrat', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}</style>
 <script>try{var t=localStorage.getItem('tb-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Recetas, ingredientes y modificadores","description":"Ingredientes, recetas y grupos modificadores: qué lleva cada producto y qué opciones puede elegir el cliente.","thumbnailUrl":["https://help.tabbi.tech/v/panel-recetas.jpg"],"uploadDate":"2026-12-16T09:00:00-03:00","duration":"PT51S","contentUrl":"https://help.tabbi.tech/v/panel-recetas.mp4","embedUrl":"https://help.tabbi.tech/productos/recetas","inLanguage":"es","transcript":"Ahora vemos ingredientes, recetas y grupos modificadores. En Ingredientes das de alta la materia prima, con su unidad de compra y su precio de costo. En Recetas armas la composición de tus productos. Cada receta indica qué ingredientes lleva y en qué cantidad. Los productos con receta muestran su stock disponible según esa receta. En la pestaña Composición del producto le asignas la receta, con Configurar receta. En Grupos modificadores defines las opciones que el cliente puede elegir, como agregados o tipo de leche. Y desde Composición asocias esos grupos al producto. En el POS aparecen al agregarlo al pedido. Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.","publisher":{"@type":"Organization","name":"Tabbi","url":"https://tabbi.tech","logo":{"@type":"ImageObject","url":"https://help.tabbi.tech/logo.png"}},"hasPart":[{"@type":"Clip","name":"Presentación","startOffset":0,"endOffset":4,"url":"https://help.tabbi.tech/productos/recetas?t=0"},{"@type":"Clip","name":"Ingredientes","startOffset":4,"endOffset":10,"url":"https://help.tabbi.tech/productos/recetas?t=4"},{"@type":"Clip","name":"Recetas","startOffset":10,"endOffset":14,"url":"https://help.tabbi.tech/productos/recetas?t=10"},{"@type":"Clip","name":"Receta","startOffset":14,"endOffset":23,"url":"https://help.tabbi.tech/productos/recetas?t=14"},{"@type":"Clip","name":"Composición","startOffset":23,"endOffset":29,"url":"https://help.tabbi.tech/productos/recetas?t=23"},{"@type":"Clip","name":"Grupos modificadores","startOffset":29,"endOffset":35,"url":"https://help.tabbi.tech/productos/recetas?t=29"},{"@type":"Clip","name":"Asociar grupos","startOffset":35,"endOffset":42,"url":"https://help.tabbi.tech/productos/recetas?t=35"},{"@type":"Clip","name":"Cierre","startOffset":42,"endOffset":51,"url":"https://help.tabbi.tech/productos/recetas?t=42"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ayuda Tabbi","item":"https://help.tabbi.tech/"},{"@type":"ListItem","position":2,"name":"Productos y carta","item":"https://help.tabbi.tech/productos"},{"@type":"ListItem","position":3,"name":"Recetas, ingredientes y modificadores","item":"https://help.tabbi.tech/productos/recetas"}]}</script>
@@ -28,7 +29,7 @@
 <a class="tb-skip" href="#main">Ir al contenido</a>
 <header class="tb-top">
   <button class="tb-iconbtn tb-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="tb-nav">☰</button>
-  <a class="tb-brand" href="/"><img src="/img/logo-tabbi.svg" alt="Tabbi" width="88" height="28"><span>Ayuda</span></a>
+  <a class="tb-brand" href="/"><img class="tb-logo-l" src="/img/tabbi-color.svg" alt="Tabbi" width="104" height="39"><img class="tb-logo-d" src="/img/tabbi-blanco.svg" alt="Tabbi" width="104" height="39"><span>Ayuda</span></a>
   <form class="tb-search" role="search" action="/" method="get">
     <input type="search" name="q" id="tb-q" placeholder="Busca un tema o algo que se dice en un video" autocomplete="off" aria-label="Buscar en la ayuda">
     <div class="tb-results" id="tb-results" role="listbox" hidden></div>
@@ -63,14 +64,14 @@
   <p class="tb-meta">Publicado el <time datetime="2026-12-16">16 de diciembre de 2026</time> · 0:51 <button class="tb-btn tb-small" data-seen-toggle aria-pressed="false">Marcar como visto</button></p>
   <p class="tb-desc">Ingredientes, recetas y grupos modificadores: qué lleva cada producto y qué opciones puede elegir el cliente.</p>
   <div class="tb-actions">
-    <button class="tb-btn" data-share>Compartir</button>
+    <button class="tb-btn tb-secondary" data-share>Compartir</button>
     <button class="tb-btn" data-share-time>Copiar enlace en este minuto</button>
     <a class="tb-btn" href="/v/panel-recetas.mp4" download="panel-recetas.mp4">Descargar</a>
     <button class="tb-btn" data-report>Reportar un problema</button>
     <span class="tb-vote" aria-label="¿Te sirvió este video?">
       <span>¿Te sirvió?</span>
-      <button class="tb-iconbtn" data-vote="up" aria-label="Sí, me sirvió">👍</button>
-      <button class="tb-iconbtn" data-vote="down" aria-label="No me sirvió">👎</button>
+      <button class="tb-iconbtn" data-vote="up" aria-label="Sí, me sirvió"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg></button>
+      <button class="tb-iconbtn" data-vote="down" aria-label="No me sirvió"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(180deg)"><path d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg></button>
     </span>
   </div>
   <form class="tb-comment" hidden>

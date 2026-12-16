@@ -16,10 +16,11 @@
 <meta property="og:image" content="https://help.tabbi.tech/v/panel-clientes.jpg">
 <meta property="og:video" content="https://help.tabbi.tech/v/panel-clientes.mp4"><meta property="og:video:type" content="video/mp4">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FF6A13">
+<meta name="theme-color" content="#F28B0B">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
-<style>:root{--accent:#FF6A13;--accent-ink:#1A0F08;--font:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif}</style>
+<style>:root{--accent:#F28B0B;--accent-ink:#FFFFFF;--font:'Montserrat', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}</style>
 <script>try{var t=localStorage.getItem('tb-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Clientes","description":"Cómo dar de alta un cliente con sus datos, contacto y condiciones de facturación.","thumbnailUrl":["https://help.tabbi.tech/v/panel-clientes.jpg"],"uploadDate":"2026-12-16T09:00:00-03:00","duration":"PT39S","contentUrl":"https://help.tabbi.tech/v/panel-clientes.mp4","embedUrl":"https://help.tabbi.tech/clientes/clientes","inLanguage":"es","transcript":"Ahora vemos cómo dar de alta a tus clientes. En Cliente ves la lista con su identificación, correo y teléfono. Con Nuevo cliente cargas el nombre, el tipo y número de identificación y la categoría impositiva. En Contacto, el correo, el teléfono, la dirección y la provincia. Y en Facturación, el vendedor, la lista de precios y un descuento o recargo para ese cliente. Al crearlo, ya puedes encontrarlo con el buscador. Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.","publisher":{"@type":"Organization","name":"Tabbi","url":"https://tabbi.tech","logo":{"@type":"ImageObject","url":"https://help.tabbi.tech/logo.png"}},"hasPart":[{"@type":"Clip","name":"Presentación","startOffset":0,"endOffset":3,"url":"https://help.tabbi.tech/clientes/clientes?t=0"},{"@type":"Clip","name":"Clientes","startOffset":3,"endOffset":8,"url":"https://help.tabbi.tech/clientes/clientes?t=3"},{"@type":"Clip","name":"Nuevo cliente · Datos","startOffset":8,"endOffset":14,"url":"https://help.tabbi.tech/clientes/clientes?t=8"},{"@type":"Clip","name":"Contacto","startOffset":14,"endOffset":20,"url":"https://help.tabbi.tech/clientes/clientes?t=14"},{"@type":"Clip","name":"Facturación","startOffset":20,"endOffset":26,"url":"https://help.tabbi.tech/clientes/clientes?t=20"},{"@type":"Clip","name":"Cliente creado","startOffset":26,"endOffset":30,"url":"https://help.tabbi.tech/clientes/clientes?t=26"},{"@type":"Clip","name":"Cierre","startOffset":30,"endOffset":39,"url":"https://help.tabbi.tech/clientes/clientes?t=30"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ayuda Tabbi","item":"https://help.tabbi.tech/"},{"@type":"ListItem","position":2,"name":"Clientes","item":"https://help.tabbi.tech/clientes"},{"@type":"ListItem","position":3,"name":"Clientes","item":"https://help.tabbi.tech/clientes/clientes"}]}</script>
@@ -28,7 +29,7 @@
 <a class="tb-skip" href="#main">Ir al contenido</a>
 <header class="tb-top">
   <button class="tb-iconbtn tb-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="tb-nav">☰</button>
-  <a class="tb-brand" href="/"><img src="/img/logo-tabbi.svg" alt="Tabbi" width="88" height="28"><span>Ayuda</span></a>
+  <a class="tb-brand" href="/"><img class="tb-logo-l" src="/img/tabbi-color.svg" alt="Tabbi" width="104" height="39"><img class="tb-logo-d" src="/img/tabbi-blanco.svg" alt="Tabbi" width="104" height="39"><span>Ayuda</span></a>
   <form class="tb-search" role="search" action="/" method="get">
     <input type="search" name="q" id="tb-q" placeholder="Busca un tema o algo que se dice en un video" autocomplete="off" aria-label="Buscar en la ayuda">
     <div class="tb-results" id="tb-results" role="listbox" hidden></div>
@@ -63,14 +64,14 @@
   <p class="tb-meta">Publicado el <time datetime="2026-12-16">16 de diciembre de 2026</time> · 0:39 <button class="tb-btn tb-small" data-seen-toggle aria-pressed="false">Marcar como visto</button></p>
   <p class="tb-desc">Cómo dar de alta un cliente con sus datos, contacto y condiciones de facturación.</p>
   <div class="tb-actions">
-    <button class="tb-btn" data-share>Compartir</button>
+    <button class="tb-btn tb-secondary" data-share>Compartir</button>
     <button class="tb-btn" data-share-time>Copiar enlace en este minuto</button>
     <a class="tb-btn" href="/v/panel-clientes.mp4" download="panel-clientes.mp4">Descargar</a>
     <button class="tb-btn" data-report>Reportar un problema</button>
     <span class="tb-vote" aria-label="¿Te sirvió este video?">
       <span>¿Te sirvió?</span>
-      <button class="tb-iconbtn" data-vote="up" aria-label="Sí, me sirvió">👍</button>
-      <button class="tb-iconbtn" data-vote="down" aria-label="No me sirvió">👎</button>
+      <button class="tb-iconbtn" data-vote="up" aria-label="Sí, me sirvió"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg></button>
+      <button class="tb-iconbtn" data-vote="down" aria-label="No me sirvió"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(180deg)"><path d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg></button>
     </span>
   </div>
   <form class="tb-comment" hidden>

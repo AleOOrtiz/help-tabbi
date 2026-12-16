@@ -61,7 +61,7 @@
     });
     $$('[data-prog-card]').forEach((el) => {
       const p = progOf(el.dataset.progCard); if (!p.n) return;
-      el.textContent = p.done === p.n ? 'Completo ✓' : `${p.done} de ${p.n} vistos · quedan ${p.left} min`;
+      el.textContent = p.done === p.n ? 'Completo' : `${p.done} de ${p.n} vistos · quedan ${p.left} min`;
     });
     $$('[data-prog-sec]').forEach((el) => {
       const p = progOf(el.dataset.progSec); if (!p.n) return;
@@ -112,7 +112,7 @@
 
     // visto: automático a partir del 60 % o con el botón
     const seenBtn = $('[data-seen-toggle]');
-    const paintSeen = () => { if (!seenBtn) return; const on = !!seen[id]; seenBtn.setAttribute('aria-pressed', String(on)); seenBtn.textContent = on ? 'Visto ✓' : 'Marcar como visto'; };
+    const paintSeen = () => { if (!seenBtn) return; const on = !!seen[id]; seenBtn.setAttribute('aria-pressed', String(on)); seenBtn.textContent = on ? 'Visto' : 'Marcar como visto'; };
     const setSeen = (on) => { if (on) seen[id] = Date.now(); else delete seen[id]; store.set('tb-seen', seen); paintSeen(); paintProgress(); };
     paintSeen();
     seenBtn?.addEventListener('click', () => setSeen(!seen[id]));
@@ -189,7 +189,7 @@
       const want = b.dataset.vote === 'up';
       current = current === want ? null : want; paint();
       post({ t: 'vote', ok: current });
-      if (current === false) openForm(); else { form.hidden = true; if (current) toast('¡Gracias!'); }
+      if (current === false) openForm(); else { form.hidden = true; if (current) toast('Gracias por tu respuesta'); }
     }));
     const openForm = () => { form.hidden = false; $('#tb-min').value = mmss(video.currentTime || 0); $('#tb-c').focus(); };
     $('[data-report]')?.addEventListener('click', () => { video.pause(); openForm(); });
@@ -211,7 +211,7 @@
       const r = await fetch('/api/feedback?admin=1', { headers: { 'x-admin-key': key } }).catch(() => null);
       if (!r || !r.ok) return;
       const d = await r.json(), v = (d.votes || {})[id] || { si: 0, no: 0 }, reps = (d.reports || []).filter((x) => x.vid === id);
-      $('div', adminBox).innerHTML = `<p>👍 ${v.si} · 👎 ${v.no}</p>` + (reps.length ? `<table><thead><tr><th>Min.</th><th>Tipo</th><th>Comentario</th><th>Fecha</th></tr></thead><tbody>${reps.map((x) => `<tr><td>${x.min ? `<a href="?t=${escHtml(x.min)}" data-jump="${escHtml(x.min)}">${escHtml(x.min)}</a>` : ''}</td><td>${escHtml(x.tipo)}</td><td>${escHtml(x.msg)}</td><td>${new Date(x.at).toLocaleDateString('es')}</td></tr>`).join('')}</tbody></table>` : '<p>Sin comentarios para este video.</p>');
+      $('div', adminBox).innerHTML = `<p>Me sirvió: ${v.si} · No me sirvió: ${v.no}</p>` + (reps.length ? `<table><thead><tr><th>Min.</th><th>Tipo</th><th>Comentario</th><th>Fecha</th></tr></thead><tbody>${reps.map((x) => `<tr><td>${x.min ? `<a href="?t=${escHtml(x.min)}" data-jump="${escHtml(x.min)}">${escHtml(x.min)}</a>` : ''}</td><td>${escHtml(x.tipo)}</td><td>${escHtml(x.msg)}</td><td>${new Date(x.at).toLocaleDateString('es')}</td></tr>`).join('')}</tbody></table>` : '<p>Sin comentarios para este video.</p>');
       $$('[data-jump]', adminBox).forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); const [m, s2] = a.dataset.jump.split(':'); seek(+m * 60 + +s2, true); video.scrollIntoView({ behavior: 'smooth', block: 'center' }); }));
       adminBox.hidden = false;
     };
@@ -281,7 +281,7 @@
       window.tbAdminFb && window.tbAdminFb();
       const d = await r.json();
       const vids = Object.entries(d.votes || {}).sort((a, b) => b[1].no - a[1].no);
-      const votes = vids.length ? `<table><thead><tr><th>Video</th><th>👍</th><th>👎</th></tr></thead><tbody>${vids.map(([v, c]) => `<tr><td>${escHtml(v)}</td><td>${c.si}</td><td>${c.no}</td></tr>`).join('')}</tbody></table>` : '<p>Todavía no hay votos.</p>';
+      const votes = vids.length ? `<table><thead><tr><th>Video</th><th>Me sirvió</th><th>No me sirvió</th></tr></thead><tbody>${vids.map(([v, c]) => `<tr><td>${escHtml(v)}</td><td>${c.si}</td><td>${c.no}</td></tr>`).join('')}</tbody></table>` : '<p>Todavía no hay votos.</p>';
       const reps = (d.reports || []).length ? `<table><thead><tr><th>Video</th><th>Tipo</th><th>Min.</th><th>Comentario</th><th>Fecha</th></tr></thead><tbody>${d.reports.map((x) => `<tr><td>${escHtml(x.title || x.vid)}</td><td>${escHtml(x.tipo)}</td><td>${escHtml(x.min)}</td><td>${escHtml(x.msg)}</td><td>${new Date(x.at).toLocaleDateString('es')}</td></tr>`).join('')}</tbody></table>` : '<p>Todavía no hay comentarios.</p>';
       $('#tb-fb').innerHTML = `<h3>Votos</h3>${votes}<h3>Comentarios</h3>${reps}`;
     });

@@ -8,10 +8,11 @@
   "tagline": "Aprende a usar Tabbi en videos de menos de dos minutos.",
   "closingLine": "Tabbi. Tu negocio, más simple.",
   "brand": {
-    "accent": "#FF6A13",
-    "accentInk": "#1A0F08",
-    "logo": "/img/logo-tabbi.svg",
-    "font": "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+    "accent": "#F28B0B",
+    "accentInk": "#FFFFFF",
+    "logo": "/img/tabbi-color.svg",
+    "font": "'Montserrat', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif",
+    "logoDark": "/img/tabbi-blanco.svg"
   },
   "links": {
     "novedades": "",

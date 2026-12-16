@@ -89,6 +89,7 @@ ${og.video ? `<meta property="og:video" content="${esc(og.video)}"><meta propert
 <meta name="twitter:card" content="${og.image ? 'summary_large_image' : 'summary'}">
 <meta name="theme-color" content="${site.brand.accent}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
 <style>:root{--accent:${site.brand.accent};--accent-ink:${site.brand.accentInk};--font:${site.brand.font}}</style>
 <script>try{var t=localStorage.getItem('tb-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -99,7 +100,7 @@ ${extra}
 function topbar() {
   return `<header class="tb-top">
   <button class="tb-iconbtn tb-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="tb-nav">☰</button>
-  <a class="tb-brand" href="/"><img src="${site.brand.logo}" alt="${esc(site.product)}" width="88" height="28"><span>Ayuda</span></a>
+  <a class="tb-brand" href="/"><img class="tb-logo-l" src="${site.brand.logo}" alt="${esc(site.product)}" width="104" height="39"><img class="tb-logo-d" src="${site.brand.logoDark}" alt="${esc(site.product)}" width="104" height="39"><span>Ayuda</span></a>
   <form class="tb-search" role="search" action="/" method="get">
     <input type="search" name="q" id="tb-q" placeholder="Busca un tema o algo que se dice en un video" autocomplete="off" aria-label="Buscar en la ayuda">
     <div class="tb-results" id="tb-results" role="listbox" hidden></div>
@@ -226,14 +227,14 @@ function videoPage(v) {
   <p class="tb-meta">Publicado el <time datetime="${v.published}">${fecha(v.published)}</time> · ${mmss(v.duration)} <button class="tb-btn tb-small" data-seen-toggle aria-pressed="false">Marcar como visto</button></p>
   <p class="tb-desc">${esc(v.description)}</p>
   <div class="tb-actions">
-    <button class="tb-btn" data-share>Compartir</button>
+    <button class="tb-btn tb-secondary" data-share>Compartir</button>
     <button class="tb-btn" data-share-time>Copiar enlace en este minuto</button>
     <a class="tb-btn" href="${media(v, 'mp4')}" download="${v.file}.mp4">Descargar</a>
     <button class="tb-btn" data-report>Reportar un problema</button>
     <span class="tb-vote" aria-label="¿Te sirvió este video?">
       <span>¿Te sirvió?</span>
-      <button class="tb-iconbtn" data-vote="up" aria-label="Sí, me sirvió">👍</button>
-      <button class="tb-iconbtn" data-vote="down" aria-label="No me sirvió">👎</button>
+      <button class="tb-iconbtn" data-vote="up" aria-label="Sí, me sirvió"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg></button>
+      <button class="tb-iconbtn" data-vote="down" aria-label="No me sirvió"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(180deg)"><path d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg></button>
     </span>
   </div>
   <form class="tb-comment" hidden>

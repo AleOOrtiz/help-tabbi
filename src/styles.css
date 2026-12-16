@@ -1,22 +1,30 @@
-/* Ayuda Tabbi — estilos. Colores de marca en :root desde data/site.json */
+/* Ayuda Tabbi — estilos según el design system de Tabbi (branding-tabbi: 10-marca/14 y 15). */
+@font-face { font-family: 'Montserrat'; font-style: normal; font-display: swap; font-weight: 100 900; src: url(/fonts/montserrat-latin-wght-normal.woff2) format('woff2-variations'), url(/fonts/montserrat-latin-wght-normal.woff2) format('woff2'); }
 :root {
-  --bg: #0d0b0a; --panel: #161311; --panel-2: #1e1a17; --line: #2b2521;
-  --text: #f3eee9; --muted: #a59a91; --soft: #6f655e;
-  --radius: 12px; --nav-w: 300px; --top-h: 60px;
+  /* tokens Dark */
+  --bg: #17181A; --panel: #242629; --panel-2: #1D1F22; --line: #2C2E31;
+  --text: #F5F6F7; --muted: #B8C0C6; --soft: #8D969D;
+  /* marca: iguales en ambos temas */
+  --orange: #F28B0B; --violet: #AC44F1; --violet-hover: #9A2FE0; --violet-pressed: #8722C9;
+  --sec-hover: color-mix(in srgb, #F28B0B 14%, transparent); --sec-pressed: color-mix(in srgb, #F28B0B 24%, transparent);
+  --radius: 12px; --nav-w: 300px; --top-h: 64px;
 }
 [data-theme="light"] {
-  --bg: #faf7f4; --panel: #ffffff; --panel-2: #f3eee9; --line: #e6ded6;
-  --text: #1a1512; --muted: #6a5f57; --soft: #9b9089;
+  /* tokens Light */
+  --bg: #F9FAFB; --panel: #FFFFFF; --panel-2: #F3F4F6; --line: #E6E8EA;
+  --text: #00192F; --muted: #4D5E6D; --soft: #A6AFB6;
+  --sec-hover: #FEF3DC; --sec-pressed: #FDE8B4;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.55 var(--font); }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.55 var(--font); }
 a { color: inherit; }
 img { max-width: 100%; display: block; }
-h1 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); line-height: 1.2; letter-spacing: -0.02em; margin: 0.6rem 0 0.4rem; }
-h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 2rem 0 0.8rem; font-weight: 600; }
-small { color: var(--soft); font-size: 0.78em; }
+h1 { font-size: 48px; font-weight: 700; line-height: 1.15; margin: 0.6rem 0 0.4rem; }
+@media (max-width: 900px) { h1 { font-size: 32px; } h2 { font-size: 18px !important; } }
+h2 { font-size: 20px; font-weight: 700; line-height: 1.3; color: var(--text); margin: 2rem 0 0.8rem; }
+small { color: var(--soft); font-size: 12px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
 .tb-skip { position: absolute; left: -999px; }
 .tb-skip:focus { left: 12px; top: 12px; z-index: 99; background: var(--accent); color: var(--accent-ink); padding: 6px 10px; border-radius: 8px; }
@@ -78,8 +86,15 @@ details[open] > summary::after { transform: rotate(90deg); }
 .tb-desc { color: var(--muted); margin: 0 0 12px; max-width: 70ch; }
 .tb-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .tb-btn { display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: inherit; font-size: .88rem; text-decoration: none; cursor: pointer; }
-.tb-btn:hover { border-color: var(--accent); }
-.tb-primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.tb-btn { border-color: transparent; background: transparent; font-weight: 500; font-size: 14px; }
+.tb-btn:hover { background: var(--panel-2); }
+.tb-secondary { border-color: var(--orange); color: var(--orange); }
+.tb-secondary:hover { background: var(--sec-hover); }
+.tb-secondary:active { background: var(--sec-pressed); }
+.tb-primary { background: var(--violet); color: #FFFFFF; border-color: var(--violet); font-weight: 600; }
+.tb-primary:hover { background: var(--violet-hover); border-color: var(--violet-hover); }
+.tb-primary:active { background: var(--violet-pressed); }
+.tb-btn:disabled { background: var(--panel-2); color: var(--soft); border-color: transparent; cursor: default; }
 .tb-vote { display: inline-flex; align-items: center; gap: 2px; margin-left: auto; color: var(--muted); font-size: .88rem; }
 .tb-vote [aria-pressed="true"] { background: color-mix(in srgb, var(--accent) 22%, transparent); }
 .tb-comment { margin-top: 12px; display: grid; gap: 8px; max-width: 560px; }
@@ -164,3 +179,15 @@ time { font-variant-numeric: tabular-nums; color: var(--accent); font-size: .85r
 .tb-modal-box textarea { width: 100%; box-sizing: border-box; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: inherit; margin-top: 4px; }
 .tb-modal-box label.tb-check { display: flex; align-items: center; gap: 8px; }
 .tb-meta time { color: inherit; }
+
+/* logo: Color sobre fondo claro, Blanco sobre fondo oscuro; mínimo 100 px de ancho */
+.tb-brand img { width: 104px; height: auto; }
+.tb-logo-l { display: none !important; }
+[data-theme="light"] .tb-logo-l { display: block !important; }
+[data-theme="light"] .tb-logo-d { display: none !important; }
+.tb-vote svg { display: block; }
+.tb-nav li a, .tb-nav summary { font-size: 14px; font-weight: 500; }
+.tb-hero h1 + p, .tb-desc { font-size: 16px; }
+.tb-brand { gap: 16px; }
+.tb-nets .tb-btn:not(.tb-primary), .tb-actions .tb-btn:not(.tb-secondary), .tb-small { background: var(--panel-2); }
+.tb-nets .tb-btn:not(.tb-primary):hover, .tb-actions .tb-btn:not(.tb-secondary):hover { background: var(--line); }

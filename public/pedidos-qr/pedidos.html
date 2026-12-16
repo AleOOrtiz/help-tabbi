@@ -16,10 +16,11 @@
 <meta property="og:image" content="https://help.tabbi.tech/v/agente-pedidos.jpg">
 <meta property="og:video" content="https://help.tabbi.tech/v/agente-pedidos.mp4"><meta property="og:video:type" content="video/mp4">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FF6A13">
+<meta name="theme-color" content="#F28B0B">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
-<style>:root{--accent:#FF6A13;--accent-ink:#1A0F08;--font:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif}</style>
+<style>:root{--accent:#F28B0B;--accent-ink:#FFFFFF;--font:'Montserrat', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}</style>
 <script>try{var t=localStorage.getItem('tb-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"El Agente de Pedidos","description":"Cómo pide el cliente desde un QR con el Agente de Pedidos: catálogo, armado del pedido, confirmación y seguimiento.","thumbnailUrl":["https://help.tabbi.tech/v/agente-pedidos.jpg"],"uploadDate":"2026-12-16T09:00:00-03:00","duration":"PT1M10S","contentUrl":"https://help.tabbi.tech/v/agente-pedidos.mp4","embedUrl":"https://help.tabbi.tech/pedidos-qr/pedidos","inLanguage":"es","transcript":"Ahora vemos el Agente de Pedidos: tus clientes piden solos desde un QR. El cliente escanea el QR del local o de la mesa, y el agente se abre en el navegador del celular, sin instalar nada. Conversa con el agente. Por ejemplo, pide algo dulce y recibe opciones del catálogo, con foto y precio. Con Agregar suma productos a su pedido. El agente le muestra el pedido con el total y le pregunta si quiere agregar algo más. Para confirmar, el cliente dice su nombre y si es para consumir en el local o para llevar. Con el QR de mesa no hace falta. Antes de enviarlo, el agente le muestra el resumen y le pide confirmación. El pedido confirmado llega al tablero de pedidos de la caja. Si el cliente pregunta cómo va su pedido, el agente consulta el estado en Tabbi. El cobro y la factura se hacen en la caja. Para usarlo, el equipo de Tabbi habilita el agente en tu sucursal y se generan los QR para imprimir. Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.","publisher":{"@type":"Organization","name":"Tabbi","url":"https://tabbi.tech","logo":{"@type":"ImageObject","url":"https://help.tabbi.tech/logo.png"}},"hasPart":[{"@type":"Clip","name":"Presentación","startOffset":0,"endOffset":5,"url":"https://help.tabbi.tech/pedidos-qr/pedidos?t=0"},{"@type":"Clip","name":"Pedidos en línea","startOffset":5,"endOffset":13,"url":"https://help.tabbi.tech/pedidos-qr/pedidos?t=5"},{"@type":"Clip","name":"Catálogo","startOffset":13,"endOffset":21,"url":"https://help.tabbi.tech/pedidos-qr/pedidos?t=13"},{"@type":"Clip","name":"Agregar","startOffset":21,"endOffset":24,"url":"https://help.tabbi.tech/pedidos-qr/pedidos?t=21"},{"@type":"Clip","name":"Tu pedido","startOffset":24,"endOffset":29,"url":"https://help.tabbi.tech/pedidos-qr/pedidos?t=24"},{"@type":"Clip","name":"Nombre y modalidad","startOffset":29,"endOffset":37,"url":"https://help.tabbi.tech/pedidos-qr/pedidos?t=29"},{"@type":"Clip","name":"Confirmar","startOffset":37,"endOffset":46,"url":"https://help.tabbi.tech/pedidos-qr/pedidos?t=37"},{"@type":"Clip","name":"Seguimiento","startOffset":46,"endOffset":54,"url":"https://help.tabbi.tech/pedidos-qr/pedidos?t=46"},{"@type":"Clip","name":"Activación","startOffset":54,"endOffset":60,"url":"https://help.tabbi.tech/pedidos-qr/pedidos?t=54"},{"@type":"Clip","name":"Cierre","startOffset":60,"endOffset":70,"url":"https://help.tabbi.tech/pedidos-qr/pedidos?t=60"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ayuda Tabbi","item":"https://help.tabbi.tech/"},{"@type":"ListItem","position":2,"name":"Pedidos por QR","item":"https://help.tabbi.tech/pedidos-qr"},{"@type":"ListItem","position":3,"name":"El Agente de Pedidos","item":"https://help.tabbi.tech/pedidos-qr/pedidos"}]}</script>
@@ -28,7 +29,7 @@
 <a class="tb-skip" href="#main">Ir al contenido</a>
 <header class="tb-top">
   <button class="tb-iconbtn tb-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="tb-nav">☰</button>
-  <a class="tb-brand" href="/"><img src="/img/logo-tabbi.svg" alt="Tabbi" width="88" height="28"><span>Ayuda</span></a>
+  <a class="tb-brand" href="/"><img class="tb-logo-l" src="/img/tabbi-color.svg" alt="Tabbi" width="104" height="39"><img class="tb-logo-d" src="/img/tabbi-blanco.svg" alt="Tabbi" width="104" height="39"><span>Ayuda</span></a>
   <form class="tb-search" role="search" action="/" method="get">
     <input type="search" name="q" id="tb-q" placeholder="Busca un tema o algo que se dice en un video" autocomplete="off" aria-label="Buscar en la ayuda">
     <div class="tb-results" id="tb-results" role="listbox" hidden></div>
@@ -63,14 +64,14 @@
   <p class="tb-meta">Publicado el <time datetime="2026-12-16">16 de diciembre de 2026</time> · 1:10 <button class="tb-btn tb-small" data-seen-toggle aria-pressed="false">Marcar como visto</button></p>
   <p class="tb-desc">Cómo pide el cliente desde un QR con el Agente de Pedidos: catálogo, armado del pedido, confirmación y seguimiento.</p>
   <div class="tb-actions">
-    <button class="tb-btn" data-share>Compartir</button>
+    <button class="tb-btn tb-secondary" data-share>Compartir</button>
     <button class="tb-btn" data-share-time>Copiar enlace en este minuto</button>
     <a class="tb-btn" href="/v/agente-pedidos.mp4" download="agente-pedidos.mp4">Descargar</a>
     <button class="tb-btn" data-report>Reportar un problema</button>
     <span class="tb-vote" aria-label="¿Te sirvió este video?">
       <span>¿Te sirvió?</span>
-      <button class="tb-iconbtn" data-vote="up" aria-label="Sí, me sirvió">👍</button>
-      <button class="tb-iconbtn" data-vote="down" aria-label="No me sirvió">👎</button>
+      <button class="tb-iconbtn" data-vote="up" aria-label="Sí, me sirvió"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg></button>
+      <button class="tb-iconbtn" data-vote="down" aria-label="No me sirvió"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(180deg)"><path d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3zm0 0 4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></svg></button>
     </span>
   </div>
   <form class="tb-comment" hidden>
