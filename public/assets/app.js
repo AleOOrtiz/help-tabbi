@@ -39,6 +39,42 @@
     else if (el.dataset.pub && (now - Date.parse(el.dataset.pub)) / 864e5 <= NEW_DAYS) el.classList.add('tb-new');
   });
 
+  // ---------- progreso por curso ----------
+  const courses = {};
+  $$('.tb-nav [data-prog-nav]').forEach((el) => {
+    const sid = el.dataset.progNav;
+    courses[sid] = $$('a[data-vid]', el.closest('details')).map((a) => ({ id: a.dataset.vid, dur: +a.dataset.dur || 0 }));
+  });
+  const progOf = (sid) => {
+    const list = courses[sid] || [];
+    const done = list.filter((x) => seen[x.id]).length;
+    const left = Math.ceil(list.filter((x) => !seen[x.id]).reduce((a, x) => a + x.dur, 0) / 60);
+    return { done, n: list.length, left };
+  };
+  const paintProgress = () => {
+    $$('[data-vid]').forEach((el) => el.classList.toggle('tb-seen', !!seen[el.dataset.vid]));
+    $$('[data-prog-nav]').forEach((el) => {
+      const p = progOf(el.dataset.progNav);
+      el.textContent = p.done ? `${p.done}/${p.n}` : `${p.n}`;
+      el.title = `${p.done} de ${p.n} videos vistos`;
+      el.classList.toggle('tb-done', p.n > 0 && p.done === p.n);
+    });
+    $$('[data-prog-card]').forEach((el) => {
+      const p = progOf(el.dataset.progCard); if (!p.n) return;
+      el.textContent = p.done === p.n ? 'Completo ✓' : `${p.done} de ${p.n} vistos · quedan ${p.left} min`;
+    });
+    $$('[data-prog-sec]').forEach((el) => {
+      const p = progOf(el.dataset.progSec); if (!p.n) return;
+      $('i', el).style.width = `${Math.round((p.done / p.n) * 100)}%`;
+      $('small', el).textContent = p.done === p.n ? (p.n === 1 ? 'Ya viste el video de este curso' : `Completaste los ${p.n} videos de este curso`) : `${p.done} de ${p.n} videos vistos · quedan ${p.left} min`;
+    });
+  };
+  paintProgress();
+
+  // ---------- ventana ----------
+  const modal = $('#tb-modal'), mbody = $('#tb-modal-body');
+  const openModal = (html) => { mbody.innerHTML = html; modal.hidden = false; };
+
   // ---------- reproductor ----------
   const article = $('.tb-video');
   const video = $('#tb-v');
@@ -74,18 +110,67 @@
     const mark = (els, ts, t) => { let i = -1; ts.forEach((x, k) => { if (t >= x) i = k; }); els.forEach((el, k) => el.classList.toggle('tb-on', k === i)); };
     video.addEventListener('timeupdate', () => { mark(chapters, cT, video.currentTime); mark(lines, lT, video.currentTime); });
 
-    // marcar como visto a partir del 60 %
+    // visto: automático a partir del 60 % o con el botón
+    const seenBtn = $('[data-seen-toggle]');
+    const paintSeen = () => { if (!seenBtn) return; const on = !!seen[id]; seenBtn.setAttribute('aria-pressed', String(on)); seenBtn.textContent = on ? 'Visto ✓' : 'Marcar como visto'; };
+    const setSeen = (on) => { if (on) seen[id] = Date.now(); else delete seen[id]; store.set('tb-seen', seen); paintSeen(); paintProgress(); };
+    paintSeen();
+    seenBtn?.addEventListener('click', () => setSeen(!seen[id]));
     video.addEventListener('timeupdate', function onT() {
-      if (video.duration && video.currentTime / video.duration > 0.6) {
-        seen[id] = Date.now(); store.set('tb-seen', seen); video.removeEventListener('timeupdate', onT);
-      }
+      if (video.duration && video.currentTime / video.duration > 0.6) { if (!seen[id]) setSeen(true); video.removeEventListener('timeupdate', onT); }
+    });
+
+    // reproducción continua
+    const auto = $('#tb-auto'), nextA = $('[data-next]'), prevA = $('[data-prev]');
+    if (auto) { auto.checked = store.get('tb-auto', false); auto.addEventListener('change', () => store.set('tb-auto', auto.checked)); }
+    video.addEventListener('ended', () => { if (auto?.checked && nextA) location.href = nextA.href + '?play=1'; });
+    if (new URLSearchParams(location.search).get('play') === '1') video.play().catch(() => {});
+    document.addEventListener('keydown', (e) => {
+      if (e.altKey || e.ctrlKey || e.metaKey || /input|textarea|select/i.test(e.target.tagName) || video === document.activeElement) return;
+      if (e.key === 'ArrowRight' && e.shiftKey && nextA) location.href = nextA.href;
+      if (e.key === 'ArrowLeft' && e.shiftKey && prevA) location.href = prevA.href;
     });
 
     // compartir
     const canonical = $('link[rel=canonical]').href;
-    $('[data-share]')?.addEventListener('click', async () => {
-      if (navigator.share) { try { await navigator.share({ title: article.dataset.title, url: canonical }); return; } catch (e) { if (e.name === 'AbortError') return; } }
-      await navigator.clipboard.writeText(canonical); toast('Enlace copiado');
+    const NETS = [
+      ['WhatsApp', (m, u) => `https://wa.me/?text=${encodeURIComponent(m)}`],
+      ['Telegram', (m, u) => `https://t.me/share/url?url=${encodeURIComponent(u)}&text=${encodeURIComponent(m.replace(u, '').trim())}`],
+      ['Facebook', (m, u) => `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(u)}`],
+      ['X', (m, u) => `https://x.com/intent/post?text=${encodeURIComponent(m)}`],
+      ['LinkedIn', (m, u) => `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(u)}`],
+      ['Email', (m, u) => `mailto:?subject=${encodeURIComponent(article.dataset.title)}&body=${encodeURIComponent(m)}`],
+      ['Reddit', (m, u) => `https://www.reddit.com/submit?url=${encodeURIComponent(u)}&title=${encodeURIComponent(article.dataset.title)}`],
+    ];
+    $('[data-share]')?.addEventListener('click', () => {
+      const t = Math.floor(video.currentTime || 0);
+      openModal(`<h2 id="tb-modal-title">Compartir este video</h2>
+<label class="tb-check"><input type="checkbox" id="tb-sh-t"${t ? '' : ' disabled'}> Empezar en ${mmss(t)}</label>
+<label for="tb-sh-m">Mensaje</label>
+<textarea id="tb-sh-m" rows="3" maxlength="600"></textarea>
+<div class="tb-nets">${NETS.map(([n]) => `<button class="tb-btn" data-net="${n}">${n}</button>`).join('')}</div>
+<div class="tb-nets"><button class="tb-btn tb-primary" data-sh-copy>Copiar mensaje</button><button class="tb-btn" data-sh-file>Enviar el video como archivo</button></div>`);
+      const msgEl = $('#tb-sh-m'), tEl = $('#tb-sh-t');
+      const url = () => (tEl.checked ? `${canonical}?t=${t}` : canonical);
+      let last = canonical;
+      msgEl.value = `Mira este video de la ayuda de Tabbi: ${article.dataset.title}\n${canonical}`;
+      tEl.addEventListener('change', () => { const u = url(); msgEl.value = msgEl.value.includes(last) ? msgEl.value.replace(last, u) : `${msgEl.value.trim()}\n${u}`; last = u; });
+      $$('[data-net]', mbody).forEach((b) => b.addEventListener('click', () => {
+        const u = url(), m = msgEl.value.includes(u) ? msgEl.value : `${msgEl.value.trim()}\n${u}`;
+        const href = NETS.find(([n]) => n === b.dataset.net)[1](m, u);
+        if (href.startsWith('mailto:')) location.href = href; else window.open(href, '_blank', 'noopener,width=640,height=600');
+      }));
+      $('[data-sh-copy]', mbody).addEventListener('click', async () => { await navigator.clipboard.writeText(msgEl.value); toast('Mensaje copiado'); });
+      $('[data-sh-file]', mbody).addEventListener('click', async (e) => {
+        const b = e.currentTarget; b.disabled = true; b.textContent = 'Preparando el video…';
+        try {
+          const blob = await fetch(article.dataset.mp4).then((r) => r.blob());
+          const file = new File([blob], article.dataset.file, { type: 'video/mp4' });
+          if (navigator.canShare && navigator.canShare({ files: [file] })) await navigator.share({ files: [file], title: article.dataset.title, text: msgEl.value });
+          else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = article.dataset.file; a.click(); toast('Este navegador no envía archivos: se descargó el video'); }
+        } catch (err) { if (err.name !== 'AbortError') toast('No se pudo preparar el video'); }
+        b.disabled = false; b.textContent = 'Enviar el video como archivo';
+      });
     });
     $('[data-share-time]')?.addEventListener('click', async () => {
       const t = Math.floor(video.currentTime || 0);
@@ -104,16 +189,34 @@
       const want = b.dataset.vote === 'up';
       current = current === want ? null : want; paint();
       post({ t: 'vote', ok: current });
-      if (current === false) { form.hidden = false; $('#tb-c').focus(); } else { form.hidden = true; if (current) toast('¡Gracias!'); }
+      if (current === false) openForm(); else { form.hidden = true; if (current) toast('¡Gracias!'); }
     }));
+    const openForm = () => { form.hidden = false; $('#tb-min').value = mmss(video.currentTime || 0); $('#tb-c').focus(); };
+    $('[data-report]')?.addEventListener('click', () => { video.pause(); openForm(); });
     form?.addEventListener('submit', async (e) => {
       e.preventDefault();
       const msg = $('#tb-c').value.trim();
       if (!msg) return;
-      const ok = await post({ t: 'report', title: article.dataset.title, tipo: $('#tb-tipo').value, min: mmss(video.currentTime || 0), msg });
+      const ok = await post({ t: 'report', title: article.dataset.title, tipo: $('#tb-tipo').value, min: ($('#tb-min').value.trim() || mmss(video.currentTime || 0)).slice(0, 8), msg });
       form.hidden = true; $('#tb-c').value = '';
       toast(ok ? 'Gracias, lo vamos a revisar' : 'No se pudo enviar. Prueba más tarde.');
+      if (ok) loadAdminFb();
     });
+
+    // feedback de este video, visible para administradores en la misma página
+    const adminBox = $('.tb-admin-fb');
+    const loadAdminFb = async () => {
+      let key = ''; try { key = sessionStorage.getItem('tb-adm') || ''; } catch (e) {}
+      if (!key || !adminBox) return;
+      const r = await fetch('/api/feedback?admin=1', { headers: { 'x-admin-key': key } }).catch(() => null);
+      if (!r || !r.ok) return;
+      const d = await r.json(), v = (d.votes || {})[id] || { si: 0, no: 0 }, reps = (d.reports || []).filter((x) => x.vid === id);
+      $('div', adminBox).innerHTML = `<p>👍 ${v.si} · 👎 ${v.no}</p>` + (reps.length ? `<table><thead><tr><th>Min.</th><th>Tipo</th><th>Comentario</th><th>Fecha</th></tr></thead><tbody>${reps.map((x) => `<tr><td>${x.min ? `<a href="?t=${escHtml(x.min)}" data-jump="${escHtml(x.min)}">${escHtml(x.min)}</a>` : ''}</td><td>${escHtml(x.tipo)}</td><td>${escHtml(x.msg)}</td><td>${new Date(x.at).toLocaleDateString('es')}</td></tr>`).join('')}</tbody></table>` : '<p>Sin comentarios para este video.</p>');
+      $$('[data-jump]', adminBox).forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); const [m, s2] = a.dataset.jump.split(':'); seek(+m * 60 + +s2, true); video.scrollIntoView({ behavior: 'smooth', block: 'center' }); }));
+      adminBox.hidden = false;
+    };
+    loadAdminFb();
+    window.tbAdminFb = loadAdminFb;
   }
 
   // ---------- buscador (títulos, rutas y transcripciones) ----------
@@ -164,8 +267,6 @@
   }
 
   // ---------- herramientas (solo administradores) ----------
-  const modal = $('#tb-modal'), body = $('#tb-modal-body');
-  const openModal = (html) => { body.innerHTML = html; modal.hidden = false; };
   modal?.addEventListener('click', (e) => { if (e.target === modal || e.target.closest('.tb-close')) modal.hidden = true; });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal && !modal.hidden) modal.hidden = true; });
   $('#tb-admin')?.addEventListener('click', () => {
@@ -177,6 +278,7 @@
       const r = await fetch('/api/feedback?admin=1', { headers: { 'x-admin-key': key } }).catch(() => null);
       if (!r || !r.ok) { $('#tb-fb').innerHTML = '<p>Clave incorrecta o base de feedback sin conectar.</p>'; return; }
       try { sessionStorage.setItem('tb-adm', key); } catch (e) {}
+      window.tbAdminFb && window.tbAdminFb();
       const d = await r.json();
       const vids = Object.entries(d.votes || {}).sort((a, b) => b[1].no - a[1].no);
       const votes = vids.length ? `<table><thead><tr><th>Video</th><th>👍</th><th>👎</th></tr></thead><tbody>${vids.map(([v, c]) => `<tr><td>${escHtml(v)}</td><td>${c.si}</td><td>${c.no}</td></tr>`).join('')}</tbody></table>` : '<p>Todavía no hay votos.</p>';

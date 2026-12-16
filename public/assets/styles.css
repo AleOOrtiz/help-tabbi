@@ -141,3 +141,26 @@ time { font-variant-numeric: tabular-nums; color: var(--accent); font-size: .85r
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 .tb-comment select { height: 40px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: inherit; max-width: 320px; }
 .tb-modal h3 { margin: 18px 0 6px; font-size: .95rem; }
+.tb-lesson { display: flex; align-items: center; gap: 8px; margin-top: 10px; color: var(--muted); font-size: .88rem; flex-wrap: wrap; }
+.tb-lesson a.tb-iconbtn { border-color: var(--line); color: var(--text); text-decoration: none; }
+.tb-lesson a.tb-iconbtn:hover { border-color: var(--accent); }
+.tb-auto { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.tb-auto input, .tb-check input { accent-color: var(--accent); }
+.tb-meta { color: var(--muted); font-size: .88rem; margin: -6px 0 8px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.tb-small { height: 28px; padding: 0 10px; font-size: .8rem; }
+.tb-small[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+.tb-comment input { width: 90px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: inherit; }
+.tb-progress { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
+.tb-bar { flex: 0 0 220px; height: 6px; border-radius: 99px; background: var(--panel-2); overflow: hidden; border: 1px solid var(--line); }
+.tb-bar i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .3s; }
+.tb-progress small { color: var(--muted); }
+.tb-nav small.tb-done { color: var(--accent); }
+.tb-admin-fb { margin-top: 16px; padding: 12px 16px; border: 1px dashed var(--accent); border-radius: var(--radius); }
+.tb-admin-fb h2 { margin-top: 0; }
+.tb-admin-fb table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+.tb-admin-fb td, .tb-admin-fb th { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.tb-nets { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.tb-modal-box label { display: block; margin-top: 10px; color: var(--muted); font-size: .85rem; }
+.tb-modal-box textarea { width: 100%; box-sizing: border-box; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: inherit; margin-top: 4px; }
+.tb-modal-box label.tb-check { display: flex; align-items: center; gap: 8px; }
+.tb-meta time { color: inherit; }

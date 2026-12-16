@@ -64,6 +64,8 @@ const abs = (u) => (u.startsWith('http') ? u : BASE + u);
 const byId = new Map(db.videos.map((v) => [v.id, v]));
 const indexable = (v) => !v.example;
 const nextOf = (v) => ordered[ordered.indexOf(v) + 1] || null;
+const prevOf = (v) => ordered[ordered.indexOf(v) - 1] || null;
+const fecha = (d) => new Intl.DateTimeFormat('es', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(d + 'T12:00:00Z'));
 
 // ---------- piezas comunes ----------
 function head({ title, description, canonical, noindex = false, og = {}, extra = '' }) {
@@ -114,10 +116,10 @@ function nav(currentId = null) {
       const s = sections.get(sid);
       const vids = videosBySection.get(sid);
       const planned = db.plan.filter((p) => p.section === sid);
-      const items = vids.map((v) => `<li><a href="${urlOf(v)}" data-vid="${v.id}" data-pub="${v.published}"${currentId === v.id ? ' aria-current="page"' : ''}><span class="tb-dot" aria-hidden="true"></span>${esc(v.title)}<small>${mmss(v.duration)}</small></a></li>`).join('');
+      const items = vids.map((v) => `<li><a href="${urlOf(v)}" data-vid="${v.id}" data-pub="${v.published}" data-dur="${v.duration}"${currentId === v.id ? ' aria-current="page"' : ''}><span class="tb-dot" aria-hidden="true"></span>${esc(v.title)}<small>${mmss(v.duration)}</small></a></li>`).join('');
       const soon = planned.map((p) => `<li class="tb-soon"><span>${esc(p.title)}</span><small>Próximamente</small></li>`).join('');
       const open = currentId && (currentId === 'sec:' + sid || vids.some((v) => v.id === currentId));
-      return `<details class="tb-sec${s.kind === 'product' ? ' tb-prod' : ''}"${open ? ' open' : ''}><summary><a href="/${sid}">${esc(s.title)}</a><small>${vids.length}</small></summary><ul>${items}${soon}</ul></details>`;
+      return `<details class="tb-sec${s.kind === 'product' ? ' tb-prod' : ''}"${open ? ' open' : ''}><summary><a href="/${sid}">${esc(s.title)}</a><small data-prog-nav="${sid}">${vids.length}</small></summary><ul>${items}${soon}</ul></details>`;
     }).join('');
     if (g.collapsible) return `<details class="tb-group"${g.collapsed ? '' : ' open'}><summary>${esc(g.title)}</summary>${secs}</details>`;
     return `<div class="tb-group"><p class="tb-label">${esc(g.title)}</p>${secs}</div>`;
@@ -205,7 +207,8 @@ function videoPage(v) {
   });
   const chapters = v.chapters.map((c) => `<li><a href="?t=${c.t}" data-t="${c.t}"><time>${mmss(c.t)}</time>${esc(c.title)}</a></li>`).join('');
   const transcript = v.transcript.map((l) => `<p><a href="?t=${l.t}" data-t="${l.t}"><time>${mmss(l.t)}</time></a> ${esc(l.text)}</p>`).join('\n');
-  const main = `<article class="tb-video" data-id="${v.id}" data-title="${esc(v.title)}">
+  const secVids = videosBySection.get(v.section), pos = secVids.indexOf(v) + 1, prev = prevOf(v);
+  const main = `<article class="tb-video" data-id="${v.id}" data-title="${esc(v.title)}" data-mp4="${media(v, 'mp4')}" data-file="${v.file}.mp4">
   <p class="tb-path">${v.path.map(esc).join(' › ')}</p>
   ${v.example ? '<p class="tb-example">Datos de ejemplo: este video es una muestra para probar la página.</p>' : ''}
   <div class="tb-player">
@@ -214,13 +217,20 @@ function videoPage(v) {
       <track kind="subtitles" src="${media(v, 'vtt')}" srclang="es" label="Español" default>
     </video>
   </div>
+  <div class="tb-lesson">
+    ${prev ? `<a class="tb-iconbtn" href="${urlOf(prev)}" data-prev aria-label="Video anterior: ${esc(prev.title)}" title="${esc(prev.title)}">←</a>` : '<span class="tb-iconbtn" aria-hidden="true"></span>'}
+    <span>Lección ${pos} de ${secVids.length} · ${esc(sec.title)}</span>
+    ${next ? `<a class="tb-iconbtn" href="${urlOf(next)}" data-next aria-label="Video siguiente: ${esc(next.title)}" title="${esc(next.title)}">→</a>` : '<span class="tb-iconbtn" aria-hidden="true"></span>'}
+    <label class="tb-auto"><input type="checkbox" id="tb-auto"> Reproducción automática</label>
+  </div>
   <h1>${esc(v.title)}</h1>
+  <p class="tb-meta">Publicado el <time datetime="${v.published}">${fecha(v.published)}</time> · ${mmss(v.duration)} <button class="tb-btn tb-small" data-seen-toggle aria-pressed="false">Marcar como visto</button></p>
   <p class="tb-desc">${esc(v.description)}</p>
   <div class="tb-actions">
     <button class="tb-btn" data-share>Compartir</button>
     <button class="tb-btn" data-share-time>Copiar enlace en este minuto</button>
-    <a class="tb-btn" href="https://wa.me/?text=${encodeURIComponent(v.title + ' ' + canonical)}" target="_blank" rel="noopener">WhatsApp</a>
     <a class="tb-btn" href="${media(v, 'mp4')}" download="${v.file}.mp4">Descargar</a>
+    <button class="tb-btn" data-report>Reportar un problema</button>
     <span class="tb-vote" aria-label="¿Te sirvió este video?">
       <span>¿Te sirvió?</span>
       <button class="tb-iconbtn" data-vote="up" aria-label="Sí, me sirvió">👍</button>
@@ -230,10 +240,13 @@ function videoPage(v) {
   <form class="tb-comment" hidden>
     <label for="tb-tipo">¿Qué pasó?</label>
     <select id="tb-tipo"><option>No se entiende</option><option>Falta información</option><option>Está desactualizado</option><option>No coincide con mi pantalla</option><option>Otro</option></select>
+    <label for="tb-min">¿En qué minuto?</label>
+    <input id="tb-min" inputmode="numeric" pattern="\\d{1,2}:\\d{2}" placeholder="0:00" maxlength="5">
     <label for="tb-c">Cuéntanos un poco más</label>
     <textarea id="tb-c" maxlength="1000" rows="3"></textarea>
     <button class="tb-btn tb-primary" type="submit">Enviar</button>
   </form>
+  <section class="tb-admin-fb" hidden><h2>Feedback de este video <small>(solo administradores)</small></h2><div></div></section>
   <div class="tb-cols">
     <section><h2>Capítulos</h2><ol class="tb-chapters">${chapters}</ol></section>
     ${next ? `<section><h2>Video siguiente</h2>${card(next)}</section>` : ''}
@@ -253,7 +266,7 @@ function sectionPage(s) {
     hasPart: vids.filter(indexable).map((v) => ({ '@type': 'VideoObject', name: v.title, url: BASE + urlOf(v) })),
   };
   const h = head({ title: `${s.title} · ${site.name}`, description: s.description, canonical, noindex: !vids.some(indexable), extra: jsonLd(ld) });
-  const main = `<header class="tb-hero"><p class="tb-path">${s.kind === 'product' ? 'Otros productos' : 'Cursos'}</p><h1>${esc(s.title)}</h1><p>${esc(s.description)}</p></header>
+  const main = `<header class="tb-hero"><p class="tb-path">${s.kind === 'product' ? 'Otros productos' : 'Cursos'}</p><h1>${esc(s.title)}</h1><p>${esc(s.description)}</p>${vids.length ? `<div class="tb-progress" data-prog-sec="${s.id}"><span class="tb-bar"><i></i></span><small></small></div>` : ''}</header>
 <div class="tb-grid">${vids.map(card).join('')}</div>
 ${planned.length ? `<h2>Próximamente</h2><ul class="tb-plan">${planned.map((p) => `<li>${esc(p.title)}</li>`).join('')}</ul>` : ''}
 ${!vids.length && !planned.length ? '<p>Todavía no hay videos en esta sección.</p>' : ''}`;
@@ -283,7 +296,7 @@ ${SHOW_ROLES ? `<h2>Aprende según tu puesto</h2>
 ` : ''}<h2>Últimos videos</h2>
 <div class="tb-grid">${latest.map(card).join('')}</div>
 ${db.groups.map((g) => `<h2>${esc(g.id === 'presentacion' ? 'Empieza aquí' : g.title)}</h2>
-<div class="tb-roles-grid">${g.sections.map((sid) => { const s = sections.get(sid); return `<a class="tb-role" href="/${sid}"><strong>${esc(s.title)}</strong><span>${esc(s.description)}</span><small>${nVideos(videosBySection.get(sid).length)}</small></a>`; }).join('')}</div>`).join('\n')}`;
+<div class="tb-roles-grid">${g.sections.map((sid) => { const s = sections.get(sid); return `<a class="tb-role" href="/${sid}"><strong>${esc(s.title)}</strong><span>${esc(s.description)}</span><small data-prog-card="${sid}">${nVideos(videosBySection.get(sid).length)}</small></a>`; }).join('')}</div>`).join('\n')}`;
   return shell(h, null, main);
 }
 
