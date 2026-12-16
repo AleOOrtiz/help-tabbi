@@ -37,6 +37,13 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 
 - [Comprobantes en el panel](https://help.tabbi.tech/informes/comprobantes): Cómo buscar y filtrar los comprobantes emitidos en el panel de gestión y ver su detalle y totales.
 
+## Marketing y fidelización
+
+- [Campañas y automatizaciones](https://help.tabbi.tech/marketing/campanas-y-automatizaciones): Cómo comunicarte con tus clientes desde FeedLoopy, integrado con Tabbi: clientes, campañas por correo y automatizaciones por correo o WhatsApp.
+- [Club de fidelización y juegos](https://help.tabbi.tech/marketing/club-de-fidelizacion-y-juegos): El club de fidelización de FeedLoopy: sellos o puntos por niveles, tarjeta en Apple Wallet y Google Wallet, avisos por cercanía, sorteos y juegos.
+- [Reseñas de Google](https://help.tabbi.tech/marketing/resenas-de-google): Cómo responder tus reseñas de Google con ayuda de IA, pedir valoraciones del personal y premiar a quien deja su reseña con FeedLoopy.
+- [Ventas e inteligencia de mercado](https://help.tabbi.tech/marketing/ventas-e-inteligencia-de-mercado): Qué te muestra FeedLoopy sobre tu marca y tu competencia: dashboard de franquicias, benchmark, mapa de calor, flujo de clientes y reportes semanales.
+
 ## Ajustes y accesos
 
 - [Personal y dispositivos](https://help.tabbi.tech/ajustes/personal): Usuarios, vendedores y dispositivos: quién entra a Tabbi, con qué perfil y desde qué equipo.
@@ -84,3 +91,7 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 ## Delivery y takeaway
 
 - [Pedidos de delivery](https://help.tabbi.tech/delivery/pedidos-delivery): El tablero de delivery por estados, el detalle de cada pedido y cómo avanzar su estado.
+
+## Reservas
+
+- [Reservas con BookLoopy](https://help.tabbi.tech/reservas/reservas-con-bookloopy): BookLoopy, el agente de voz que toma reservas por teléfono: desvío de llamadas, configuración del agente, plano de sala vinculado con Tabbi y reservas.

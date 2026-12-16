@@ -856,3 +856,167 @@ Cómo llegan los pedidos del punto de venta a las pantallas de cocina y barra. V
 [0:43] La idea es que cada comanda avance de pendiente a en preparación y a lista, para que el salón sepa cuándo servir.
 [0:51] Esta pantalla todavía está en desarrollo. Cuando esté disponible, encontrarás aquí el video paso a paso.
 [0:58] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Campañas y automatizaciones
+
+Dirección: https://help.tabbi.tech/marketing/campanas-y-automatizaciones
+Ruta en Tabbi: Marketing y fidelización › Campañas y automatizaciones
+Duración: 1:04
+
+Cómo comunicarte con tus clientes desde FeedLoopy, integrado con Tabbi: clientes, campañas por correo y automatizaciones por correo o WhatsApp.
+
+## Capítulos
+- 0:00 Presentación
+- 0:07 Clientes
+- 0:17 Marketing
+- 0:24 Nueva campaña
+- 0:28 Resultados
+- 0:36 Automáticas
+- 0:42 Automatización propia
+- 0:50 Vista previa
+- 0:54 Cierre
+
+## Transcripción
+[0:00] Ahora vemos cómo comunicarte con tus clientes desde FeedLoopy, la herramienta de marketing que se integra con Tabbi.
+[0:07] En Clientes tienes a las personas que participaron en tu local, con su correo, su teléfono y su última actividad. También puedes importarlas o exportarlas.
+[0:17] En Marketing ves las campañas del mes y cuántos correos enviaste. Con Nueva campaña creas una.
+[0:24] Eliges el canal y una plantilla, o empiezas en blanco.
+[0:28] En Automatizaciones ves todo lo que se envió solo: enviados, abiertos, clics y las tasas de apertura y de clics.
+[0:36] Algunas ya vienen listas, como el recordatorio de un premio que el cliente todavía no canjeó.
+[0:42] También creas las tuyas. Por ejemplo: si un cliente no vuelve en una semana, le llega un correo o un WhatsApp invitándolo a volver.
+[0:50] A la derecha ves cómo le llega el mensaje antes de guardarlo.
+[0:54] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Club de fidelización y juegos
+
+Dirección: https://help.tabbi.tech/marketing/club-de-fidelizacion-y-juegos
+Ruta en Tabbi: Marketing y fidelización › Club de fidelización y juegos
+Duración: 1:04
+
+El club de fidelización de FeedLoopy: sellos o puntos por niveles, tarjeta en Apple Wallet y Google Wallet, avisos por cercanía, sorteos y juegos.
+
+## Capítulos
+- 0:00 Presentación
+- 0:07 Tu programa
+- 0:15 Wallet
+- 0:22 Niveles
+- 0:30 Cercanía
+- 0:38 Sorteo
+- 0:43 Juega y gana
+- 0:50 Canje
+- 0:55 Cierre
+
+## Transcripción
+[0:00] Ahora vemos cómo premiar a tus clientes para que vuelvan, con el club de fidelización y los juegos de FeedLoopy.
+[0:07] En Fidelización armas tu club. Por ejemplo: con diez sellos, una cerveza; con veinte, dos pintas.
+[0:15] Tus clientes guardan la tarjeta en Apple Wallet o Google Wallet, y ves cuántos miembros tienes y cuántos están activos.
+[0:22] Puedes elegir sellos o puntos y sumar niveles con recompensas distintas. A la derecha ves cómo queda la tarjeta.
+[0:30] Con las notificaciones por cercanía, el teléfono del cliente muestra un mensaje cuando pasa cerca del local, en el horario que elijas.
+[0:38] En Sorteo eliges ganadores al azar entre los participantes, cada cierto tiempo.
+[0:43] Con Juega y gana, el cliente prueba suerte al instante con una raspadita o una ruleta de premios.
+[0:50] Y configuras cuándo se puede canjear el premio y en qué sucursal se retira.
+[0:55] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Reseñas de Google
+
+Dirección: https://help.tabbi.tech/marketing/resenas-de-google
+Ruta en Tabbi: Marketing y fidelización › Reseñas de Google
+Duración: 0:55
+
+Cómo responder tus reseñas de Google con ayuda de IA, pedir valoraciones del personal y premiar a quien deja su reseña con FeedLoopy.
+
+## Capítulos
+- 0:00 Presentación
+- 0:04 Resumen
+- 0:11 Google Business
+- 0:15 Generar con IA
+- 0:22 Local Guides
+- 0:28 Feedback y personal
+- 0:35 Premio por reseña
+- 0:40 Redirigir a Google
+- 0:45 Cierre
+
+## Transcripción
+[0:00] Ahora vemos cómo FeedLoopy te ayuda con las reseñas de Google de tu local.
+[0:04] En Reseñas ves tu valoración media, tus reseñas de Google y qué clientes dejaron la suya.
+[0:11] En Google Business aparecen tus reseñas para responderlas desde aquí.
+[0:15] Con Generar con IA, el agente propone una respuesta según lo que dice la reseña. La revisas y la publicas.
+[0:22] También te indica qué parte de tus reseñas viene de Local Guides y cuántas son negativas.
+[0:28] En Configuración pides feedback directo después de cada visita y que el cliente valore al empleado que lo atendió.
+[0:35] Puedes ofrecer un premio por dejar la reseña y elegir en qué momento se la pides.
+[0:40] Y eliges desde cuántas estrellas se invita al cliente a dejar su reseña en Google.
+[0:45] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Ventas e inteligencia de mercado
+
+Dirección: https://help.tabbi.tech/marketing/ventas-e-inteligencia-de-mercado
+Ruta en Tabbi: Marketing y fidelización › Ventas e inteligencia de mercado
+Duración: 1:09
+
+Qué te muestra FeedLoopy sobre tu marca y tu competencia: dashboard de franquicias, benchmark, mapa de calor, flujo de clientes y reportes semanales.
+
+## Capítulos
+- 0:00 Presentación
+- 0:05 Dashboard de marca
+- 0:14 Benchmark
+- 0:22 Huella de rendimiento
+- 0:29 Audiencia objetivo
+- 0:35 Mapa de calor
+- 0:39 Flujo de clientes
+- 0:47 Analítica
+- 0:55 Reportes
+- 1:00 Cierre
+
+## Transcripción
+[0:00] Ahora vemos qué te cuenta FeedLoopy sobre tu local, tu marca y tu competencia.
+[0:05] Si tu marca tiene franquicias, el Dashboard muestra todos tus locales: clientes, participaciones, reseñas y valoración.
+[0:14] En Inteligencia de mercado comparas tu local con los competidores que cargues: valoración, reseñas, actividad y tasa de respuesta.
+[0:22] La huella de rendimiento muestra dónde estás mejor y dónde puedes mejorar, con una acción recomendada.
+[0:29] En Audiencia objetivo ves quiénes reseñan a tu competencia y podrían ser tus próximos clientes.
+[0:35] El mapa de calor ubica tu local y a tus competidores en la zona.
+[0:39] En el panel del local ves cuántos clientes escanearon el QR, cuántos dejaron una reseña y cuántos la publicaron en Google.
+[0:47] En Analítica verás qué productos se venden más, a partir de los tickets. Con Tabbi, esa información llega desde tus ventas.
+[0:55] Y cada semana te llega por correo un reporte con lo que pasó en tu local.
+[1:00] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Reservas con BookLoopy
+
+Dirección: https://help.tabbi.tech/reservas/reservas-con-bookloopy
+Ruta en Tabbi: Reservas › Reservas con BookLoopy
+Duración: 1:15
+
+BookLoopy, el agente de voz que toma reservas por teléfono: desvío de llamadas, configuración del agente, plano de sala vinculado con Tabbi y reservas.
+
+## Capítulos
+- 0:00 Presentación
+- 0:06 Inicio
+- 0:15 Desvío
+- 0:23 El agente
+- 0:31 Guion del agente
+- 0:38 Plano de sala
+- 0:44 Integración con Tabbi
+- 0:51 Reservas
+- 0:59 Clientes
+- 1:06 Cierre
+
+## Transcripción
+[0:00] Ahora vemos BookLoopy, el agente que toma las reservas de tu local por teléfono, también fuera de horario.
+[0:06] En Inicio ves cómo funciona tu línea: llamadas recibidas y atendidas, tiempo en llamadas y cuántas llegaron fuera de horario.
+[0:15] Sigues usando tu número de siempre: desvías las llamadas a BookLoopy y, si nadie atiende tras unos tonos, contesta el agente.
+[0:23] En Agente eliges el idioma, la voz, el tono y el trato, y los idiomas extra en los que puede seguir la llamada.
+[0:31] También le das un nombre, un saludo e instrucciones, como tus especialidades o qué hacer con grupos grandes.
+[0:38] En Plano de sala defines tus mesas y plantas, y qué mesas se pueden unir para grupos más grandes.
+[0:44] Si usas Tabbi, en Integraciones lo vinculas con tu sucursal y BookLoopy toma el plano de mesas de Tabbi.
+[0:51] En Reservas ves cada reserva por día, con su origen y su estado, y marcas si el cliente llegó o no se presentó.
+[0:59] En Clientes quedan las personas que reservaron. El agente usa su nombre para saludar a quien vuelve a llamar.
+[1:06] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.

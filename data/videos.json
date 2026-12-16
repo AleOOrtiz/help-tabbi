@@ -117,7 +117,7 @@
   {
    "id": "marketing",
    "title": "Marketing y fidelización",
-   "description": "Agente de Marketing: puntos, descuentos, canjes y promociones."
+   "description": "Marketing y fidelización con FeedLoopy: campañas, club de fidelización, reseñas de Google e inteligencia de mercado."
   },
   {
    "id": "ajustes",
@@ -167,7 +167,7 @@
   {
    "id": "reservas",
    "title": "Reservas",
-   "description": "El Agente de Reservas: solicitudes, disponibilidad y confirmaciones."
+   "description": "Reservas por teléfono con BookLoopy, el agente de voz conectado con el plano de mesas de Tabbi."
   }
  ],
  "videos": [
@@ -2536,6 +2536,482 @@
      "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
     }
    ]
+  },
+  {
+   "id": "marketing-campanas",
+   "slug": "campanas-y-automatizaciones",
+   "section": "marketing",
+   "title": "Campañas y automatizaciones",
+   "description": "Cómo comunicarte con tus clientes desde FeedLoopy, integrado con Tabbi: clientes, campañas por correo y automatizaciones por correo o WhatsApp.",
+   "path": [
+    "Marketing y fidelización",
+    "Campañas y automatizaciones"
+   ],
+   "file": "marketing-campanas",
+   "duration": 64,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 7,
+     "title": "Clientes"
+    },
+    {
+     "t": 17,
+     "title": "Marketing"
+    },
+    {
+     "t": 24,
+     "title": "Nueva campaña"
+    },
+    {
+     "t": 28,
+     "title": "Resultados"
+    },
+    {
+     "t": 36,
+     "title": "Automáticas"
+    },
+    {
+     "t": 42,
+     "title": "Automatización propia"
+    },
+    {
+     "t": 50,
+     "title": "Vista previa"
+    },
+    {
+     "t": 54,
+     "title": "Cierre"
+    }
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos cómo comunicarte con tus clientes desde FeedLoopy, la herramienta de marketing que se integra con Tabbi."
+    },
+    {
+     "t": 7,
+     "text": "En Clientes tienes a las personas que participaron en tu local, con su correo, su teléfono y su última actividad. También puedes importarlas o exportarlas."
+    },
+    {
+     "t": 17,
+     "text": "En Marketing ves las campañas del mes y cuántos correos enviaste. Con Nueva campaña creas una."
+    },
+    {
+     "t": 24,
+     "text": "Eliges el canal y una plantilla, o empiezas en blanco."
+    },
+    {
+     "t": 28,
+     "text": "En Automatizaciones ves todo lo que se envió solo: enviados, abiertos, clics y las tasas de apertura y de clics."
+    },
+    {
+     "t": 36,
+     "text": "Algunas ya vienen listas, como el recordatorio de un premio que el cliente todavía no canjeó."
+    },
+    {
+     "t": 42,
+     "text": "También creas las tuyas. Por ejemplo: si un cliente no vuelve en una semana, le llega un correo o un WhatsApp invitándolo a volver."
+    },
+    {
+     "t": 50,
+     "text": "A la derecha ves cómo le llega el mensaje antes de guardarlo."
+    },
+    {
+     "t": 54,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "marketing-fidelizacion",
+   "slug": "club-de-fidelizacion-y-juegos",
+   "section": "marketing",
+   "title": "Club de fidelización y juegos",
+   "description": "El club de fidelización de FeedLoopy: sellos o puntos por niveles, tarjeta en Apple Wallet y Google Wallet, avisos por cercanía, sorteos y juegos.",
+   "path": [
+    "Marketing y fidelización",
+    "Club de fidelización y juegos"
+   ],
+   "file": "marketing-fidelizacion",
+   "duration": 64,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 7,
+     "title": "Tu programa"
+    },
+    {
+     "t": 15,
+     "title": "Wallet"
+    },
+    {
+     "t": 22,
+     "title": "Niveles"
+    },
+    {
+     "t": 30,
+     "title": "Cercanía"
+    },
+    {
+     "t": 38,
+     "title": "Sorteo"
+    },
+    {
+     "t": 43,
+     "title": "Juega y gana"
+    },
+    {
+     "t": 50,
+     "title": "Canje"
+    },
+    {
+     "t": 55,
+     "title": "Cierre"
+    }
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos cómo premiar a tus clientes para que vuelvan, con el club de fidelización y los juegos de FeedLoopy."
+    },
+    {
+     "t": 7,
+     "text": "En Fidelización armas tu club. Por ejemplo: con diez sellos, una cerveza; con veinte, dos pintas."
+    },
+    {
+     "t": 15,
+     "text": "Tus clientes guardan la tarjeta en Apple Wallet o Google Wallet, y ves cuántos miembros tienes y cuántos están activos."
+    },
+    {
+     "t": 22,
+     "text": "Puedes elegir sellos o puntos y sumar niveles con recompensas distintas. A la derecha ves cómo queda la tarjeta."
+    },
+    {
+     "t": 30,
+     "text": "Con las notificaciones por cercanía, el teléfono del cliente muestra un mensaje cuando pasa cerca del local, en el horario que elijas."
+    },
+    {
+     "t": 38,
+     "text": "En Sorteo eliges ganadores al azar entre los participantes, cada cierto tiempo."
+    },
+    {
+     "t": 43,
+     "text": "Con Juega y gana, el cliente prueba suerte al instante con una raspadita o una ruleta de premios."
+    },
+    {
+     "t": 50,
+     "text": "Y configuras cuándo se puede canjear el premio y en qué sucursal se retira."
+    },
+    {
+     "t": 55,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "marketing-resenas",
+   "slug": "resenas-de-google",
+   "section": "marketing",
+   "title": "Reseñas de Google",
+   "description": "Cómo responder tus reseñas de Google con ayuda de IA, pedir valoraciones del personal y premiar a quien deja su reseña con FeedLoopy.",
+   "path": [
+    "Marketing y fidelización",
+    "Reseñas de Google"
+   ],
+   "file": "marketing-resenas",
+   "duration": 55,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 4,
+     "title": "Resumen"
+    },
+    {
+     "t": 11,
+     "title": "Google Business"
+    },
+    {
+     "t": 15,
+     "title": "Generar con IA"
+    },
+    {
+     "t": 22,
+     "title": "Local Guides"
+    },
+    {
+     "t": 28,
+     "title": "Feedback y personal"
+    },
+    {
+     "t": 35,
+     "title": "Premio por reseña"
+    },
+    {
+     "t": 40,
+     "title": "Redirigir a Google"
+    },
+    {
+     "t": 45,
+     "title": "Cierre"
+    }
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos cómo FeedLoopy te ayuda con las reseñas de Google de tu local."
+    },
+    {
+     "t": 4,
+     "text": "En Reseñas ves tu valoración media, tus reseñas de Google y qué clientes dejaron la suya."
+    },
+    {
+     "t": 11,
+     "text": "En Google Business aparecen tus reseñas para responderlas desde aquí."
+    },
+    {
+     "t": 15,
+     "text": "Con Generar con IA, el agente propone una respuesta según lo que dice la reseña. La revisas y la publicas."
+    },
+    {
+     "t": 22,
+     "text": "También te indica qué parte de tus reseñas viene de Local Guides y cuántas son negativas."
+    },
+    {
+     "t": 28,
+     "text": "En Configuración pides feedback directo después de cada visita y que el cliente valore al empleado que lo atendió."
+    },
+    {
+     "t": 35,
+     "text": "Puedes ofrecer un premio por dejar la reseña y elegir en qué momento se la pides."
+    },
+    {
+     "t": 40,
+     "text": "Y eliges desde cuántas estrellas se invita al cliente a dejar su reseña en Google."
+    },
+    {
+     "t": 45,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "marketing-inteligencia",
+   "slug": "ventas-e-inteligencia-de-mercado",
+   "section": "marketing",
+   "title": "Ventas e inteligencia de mercado",
+   "description": "Qué te muestra FeedLoopy sobre tu marca y tu competencia: dashboard de franquicias, benchmark, mapa de calor, flujo de clientes y reportes semanales.",
+   "path": [
+    "Marketing y fidelización",
+    "Ventas e inteligencia de mercado"
+   ],
+   "file": "marketing-inteligencia",
+   "duration": 69,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Dashboard de marca"
+    },
+    {
+     "t": 14,
+     "title": "Benchmark"
+    },
+    {
+     "t": 22,
+     "title": "Huella de rendimiento"
+    },
+    {
+     "t": 29,
+     "title": "Audiencia objetivo"
+    },
+    {
+     "t": 35,
+     "title": "Mapa de calor"
+    },
+    {
+     "t": 39,
+     "title": "Flujo de clientes"
+    },
+    {
+     "t": 47,
+     "title": "Analítica"
+    },
+    {
+     "t": 55,
+     "title": "Reportes"
+    },
+    {
+     "t": 60,
+     "title": "Cierre"
+    }
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos qué te cuenta FeedLoopy sobre tu local, tu marca y tu competencia."
+    },
+    {
+     "t": 5,
+     "text": "Si tu marca tiene franquicias, el Dashboard muestra todos tus locales: clientes, participaciones, reseñas y valoración."
+    },
+    {
+     "t": 14,
+     "text": "En Inteligencia de mercado comparas tu local con los competidores que cargues: valoración, reseñas, actividad y tasa de respuesta."
+    },
+    {
+     "t": 22,
+     "text": "La huella de rendimiento muestra dónde estás mejor y dónde puedes mejorar, con una acción recomendada."
+    },
+    {
+     "t": 29,
+     "text": "En Audiencia objetivo ves quiénes reseñan a tu competencia y podrían ser tus próximos clientes."
+    },
+    {
+     "t": 35,
+     "text": "El mapa de calor ubica tu local y a tus competidores en la zona."
+    },
+    {
+     "t": 39,
+     "text": "En el panel del local ves cuántos clientes escanearon el QR, cuántos dejaron una reseña y cuántos la publicaron en Google."
+    },
+    {
+     "t": 47,
+     "text": "En Analítica verás qué productos se venden más, a partir de los tickets. Con Tabbi, esa información llega desde tus ventas."
+    },
+    {
+     "t": 55,
+     "text": "Y cada semana te llega por correo un reporte con lo que pasó en tu local."
+    },
+    {
+     "t": 60,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "reservas-bookloopy",
+   "slug": "reservas-con-bookloopy",
+   "section": "reservas",
+   "title": "Reservas con BookLoopy",
+   "description": "BookLoopy, el agente de voz que toma reservas por teléfono: desvío de llamadas, configuración del agente, plano de sala vinculado con Tabbi y reservas.",
+   "path": [
+    "Reservas",
+    "Reservas con BookLoopy"
+   ],
+   "file": "reservas-bookloopy",
+   "duration": 75,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 6,
+     "title": "Inicio"
+    },
+    {
+     "t": 15,
+     "title": "Desvío"
+    },
+    {
+     "t": 23,
+     "title": "El agente"
+    },
+    {
+     "t": 31,
+     "title": "Guion del agente"
+    },
+    {
+     "t": 38,
+     "title": "Plano de sala"
+    },
+    {
+     "t": 44,
+     "title": "Integración con Tabbi"
+    },
+    {
+     "t": 51,
+     "title": "Reservas"
+    },
+    {
+     "t": 59,
+     "title": "Clientes"
+    },
+    {
+     "t": 66,
+     "title": "Cierre"
+    }
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos BookLoopy, el agente que toma las reservas de tu local por teléfono, también fuera de horario."
+    },
+    {
+     "t": 6,
+     "text": "En Inicio ves cómo funciona tu línea: llamadas recibidas y atendidas, tiempo en llamadas y cuántas llegaron fuera de horario."
+    },
+    {
+     "t": 15,
+     "text": "Sigues usando tu número de siempre: desvías las llamadas a BookLoopy y, si nadie atiende tras unos tonos, contesta el agente."
+    },
+    {
+     "t": 23,
+     "text": "En Agente eliges el idioma, la voz, el tono y el trato, y los idiomas extra en los que puede seguir la llamada."
+    },
+    {
+     "t": 31,
+     "text": "También le das un nombre, un saludo e instrucciones, como tus especialidades o qué hacer con grupos grandes."
+    },
+    {
+     "t": 38,
+     "text": "En Plano de sala defines tus mesas y plantas, y qué mesas se pueden unir para grupos más grandes."
+    },
+    {
+     "t": 44,
+     "text": "Si usas Tabbi, en Integraciones lo vinculas con tu sucursal y BookLoopy toma el plano de mesas de Tabbi."
+    },
+    {
+     "t": 51,
+     "text": "En Reservas ves cada reserva por día, con su origen y su estado, y marcas si el cliente llegó o no se presentó."
+    },
+    {
+     "t": 59,
+     "text": "En Clientes quedan las personas que reservaron. El agente usa su nombre para saludar a quien vuelve a llamar."
+    },
+    {
+     "t": 66,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
   }
  ],
  "plan": [
@@ -2586,14 +3062,6 @@
   {
    "section": "panel-de-gestion",
    "title": "Agente de Gestión: indicadores en una conversación"
-  },
-  {
-   "section": "reservas",
-   "title": "Agente de Reservas"
-  },
-  {
-   "section": "marketing",
-   "title": "Agente de Marketing: puntos, descuentos y recompensas"
   },
   {
    "section": "ajustes",

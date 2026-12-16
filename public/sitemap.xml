@@ -8,6 +8,7 @@
 <url><loc>https://help.tabbi.tech/clientes</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/planos</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/informes</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://help.tabbi.tech/marketing</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/ajustes</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/pos</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/mesas</loc><lastmod>2026-12-15</lastmod></url>
@@ -17,6 +18,7 @@
 <url><loc>https://help.tabbi.tech/operaciones</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/pedidos-qr</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/delivery</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/reservas</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/primeros-pasos/primeros-pasos</loc><lastmod>2026-12-16</lastmod><video:video>
   <video:thumbnail_loc>https://help.tabbi.tech/v/primeros-pasos.jpg</video:thumbnail_loc>
   <video:title>Primeros pasos con Tabbi</video:title>
@@ -255,6 +257,46 @@
   <video:description>Cómo llegan los pedidos del punto de venta a las pantallas de cocina y barra. Video general: la pantalla de cocina está en desarrollo.</video:description>
   <video:content_loc>https://help.tabbi.tech/v/cocina-kds.mp4</video:content_loc>
   <video:duration>67</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/marketing/campanas-y-automatizaciones</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/marketing-campanas.jpg</video:thumbnail_loc>
+  <video:title>Campañas y automatizaciones</video:title>
+  <video:description>Cómo comunicarte con tus clientes desde FeedLoopy, integrado con Tabbi: clientes, campañas por correo y automatizaciones por correo o WhatsApp.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/marketing-campanas.mp4</video:content_loc>
+  <video:duration>64</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/marketing/club-de-fidelizacion-y-juegos</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/marketing-fidelizacion.jpg</video:thumbnail_loc>
+  <video:title>Club de fidelización y juegos</video:title>
+  <video:description>El club de fidelización de FeedLoopy: sellos o puntos por niveles, tarjeta en Apple Wallet y Google Wallet, avisos por cercanía, sorteos y juegos.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/marketing-fidelizacion.mp4</video:content_loc>
+  <video:duration>64</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/marketing/resenas-de-google</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/marketing-resenas.jpg</video:thumbnail_loc>
+  <video:title>Reseñas de Google</video:title>
+  <video:description>Cómo responder tus reseñas de Google con ayuda de IA, pedir valoraciones del personal y premiar a quien deja su reseña con FeedLoopy.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/marketing-resenas.mp4</video:content_loc>
+  <video:duration>55</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/marketing/ventas-e-inteligencia-de-mercado</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/marketing-inteligencia.jpg</video:thumbnail_loc>
+  <video:title>Ventas e inteligencia de mercado</video:title>
+  <video:description>Qué te muestra FeedLoopy sobre tu marca y tu competencia: dashboard de franquicias, benchmark, mapa de calor, flujo de clientes y reportes semanales.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/marketing-inteligencia.mp4</video:content_loc>
+  <video:duration>69</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/reservas/reservas-con-bookloopy</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/reservas-bookloopy.jpg</video:thumbnail_loc>
+  <video:title>Reservas con BookLoopy</video:title>
+  <video:description>BookLoopy, el agente de voz que toma reservas por teléfono: desvío de llamadas, configuración del agente, plano de sala vinculado con Tabbi y reservas.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/reservas-bookloopy.mp4</video:content_loc>
+  <video:duration>75</video:duration>
   <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
 </video:video></url>
 </urlset>
