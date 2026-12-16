@@ -1849,6 +1849,71 @@
      "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
     }
    ]
+  },
+  {
+   "id": "cocina-kds",
+   "slug": "pantalla-de-cocina",
+   "section": "cocina",
+   "title": "La pantalla de cocina (KDS)",
+   "description": "Cómo llegan los pedidos del punto de venta a las pantallas de cocina y barra. Video general: la pantalla de cocina está en desarrollo.",
+   "path": [
+    "Cocina (KDS)",
+    "La pantalla de cocina (KDS)"
+   ],
+   "file": "cocina-kds",
+   "duration": 67,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    6,
+    17,
+    24,
+    32,
+    37,
+    43,
+    51,
+    58
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos cómo funciona la cocina con Tabbi: los pedidos llegan solos a cada sector."
+    },
+    {
+     "t": 6,
+     "text": "Cuando se carga un pedido en el punto de venta, desde la caja, el mozo o un QR, Tabbi lo envía automáticamente a los sectores de preparación, como cocina o barra."
+    },
+    {
+     "t": 17,
+     "text": "Cada sector lo recibe en su propia pantalla, la pantalla de cocina o KDS, en lugar de una comanda en papel."
+    },
+    {
+     "t": 24,
+     "text": "Cada pedido llega como una comanda, con la mesa o el tipo de pedido, los productos y sus cantidades."
+    },
+    {
+     "t": 32,
+     "text": "Cocina y barra ven solo los productos que les tocan preparar, aunque vengan del mismo pedido."
+    },
+    {
+     "t": 37,
+     "text": "Las observaciones que se cargan en cada producto llegan junto a él, así hay menos margen de error."
+    },
+    {
+     "t": 43,
+     "text": "La idea es que cada comanda avance de pendiente a en preparación y a lista, para que el salón sepa cuándo servir."
+    },
+    {
+     "t": 51,
+     "text": "Esta pantalla todavía está en desarrollo. Cuando esté disponible, encontrarás aquí el video paso a paso."
+    },
+    {
+     "t": 58,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
   }
  ],
  "plan": [

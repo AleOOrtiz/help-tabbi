@@ -69,6 +69,10 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 - [Comprobantes y notas de crédito](https://help.tabbi.tech/actividad/comprobantes-y-notas-de-credito): Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con una nota de crédito.
 - [Historial e informes](https://help.tabbi.tech/actividad/informes): Historial de operaciones con filtros, Informe de Ventas, Informe de Caja y Cierres de Caja.
 
+## Cocina (KDS)
+
+- [La pantalla de cocina (KDS)](https://help.tabbi.tech/cocina/pantalla-de-cocina): Cómo llegan los pedidos del punto de venta a las pantallas de cocina y barra. Video general: la pantalla de cocina está en desarrollo.
+
 ## Agente de Operaciones
 
 - [El Agente de Operaciones](https://help.tabbi.tech/operaciones/operaciones): Qué hace el Agente de Operaciones en el POS para Android: estado de las mesas, consultas del turno y alertas con una acción sugerida.

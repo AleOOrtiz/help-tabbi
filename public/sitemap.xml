@@ -13,6 +13,7 @@
 <url><loc>https://help.tabbi.tech/mesas</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/vender</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/actividad</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/cocina</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/operaciones</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/pedidos-qr</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/delivery</loc><lastmod>2026-12-15</lastmod></url>
@@ -246,6 +247,14 @@
   <video:description>Cómo pide el cliente desde un QR con el Agente de Pedidos: catálogo, armado del pedido, confirmación y seguimiento.</video:description>
   <video:content_loc>https://help.tabbi.tech/v/agente-pedidos.mp4</video:content_loc>
   <video:duration>70</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/cocina/pantalla-de-cocina</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/cocina-kds.jpg</video:thumbnail_loc>
+  <video:title>La pantalla de cocina (KDS)</video:title>
+  <video:description>Cómo llegan los pedidos del punto de venta a las pantallas de cocina y barra. Video general: la pantalla de cocina está en desarrollo.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/cocina-kds.mp4</video:content_loc>
+  <video:duration>67</video:duration>
   <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
 </video:video></url>
 </urlset>
