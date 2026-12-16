@@ -9,6 +9,8 @@ const OUT = path.join(ROOT, 'public');
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 
 const site = read('data/site.json');
+// «Aprende según tu puesto» oculto por ahora; para mostrarlo, poner showRoles: true en el sitio.
+const SHOW_ROLES = site.showRoles === true;
 const db = read('data/videos.json');
 const legacy = fs.existsSync(path.join(ROOT, 'data/legacy.json')) ? read('data/legacy.json').redirects : {};
 const BASE = site.baseUrl.replace(/\/$/, '');
@@ -121,8 +123,8 @@ function nav(currentId = null) {
     return `<div class="tb-group"><p class="tb-label">${esc(g.title)}</p>${secs}</div>`;
   }).join('');
   return `<nav class="tb-nav" id="tb-nav" aria-label="Índice de la ayuda">
-  <p class="tb-label">Aprende según tu puesto</p>
-  <ul class="tb-roles">${roles}</ul>
+  ${SHOW_ROLES ? `<p class="tb-label">Aprende según tu puesto</p>
+  <ul class="tb-roles">${roles}</ul>` : ''}
   ${site.links.novedades ? `<a class="tb-external" href="${esc(site.links.novedades)}" target="_blank" rel="noopener">Novedades de ${esc(site.product)} ↗</a>` : ''}
   <p class="tb-label">Cursos</p>
   ${groups}
@@ -261,7 +263,7 @@ ${!vids.length && !planned.length ? '<p>Todavía no hay videos en esta sección.
 function rolePage(r) {
   const vids = r.videos.map((id) => byId.get(id));
   const canonical = `${BASE}/puesto/${r.id}`;
-  const h = head({ title: `Recorrido para ${r.title} · ${site.name}`, description: r.description, canonical, noindex: !vids.some(indexable) });
+  const h = head({ title: `Recorrido para ${r.title} · ${site.name}`, description: r.description, canonical, noindex: !SHOW_ROLES || !vids.some(indexable) });
   const main = `<header class="tb-hero"><p class="tb-path">Aprende según tu puesto</p><h1>${esc(r.title)}</h1><p>${esc(r.description)}</p></header>
 ${vids.length ? `<ol class="tb-route">${vids.map((v) => `<li>${card(v)}</li>`).join('')}</ol>` : '<p>Este recorrido todavía no tiene videos.</p>'}`;
   return shell(h, 'role:' + r.id, main);
@@ -276,9 +278,9 @@ function homePage() {
   const h = head({ title: `${site.name} · Videos para aprender a usar ${site.product}`, description: site.description, canonical, og: { image: BASE + '/logo.png' }, extra: jsonLd(ld) });
   const latest = [...db.videos].sort((a, b) => b.published.localeCompare(a.published)).slice(0, 6);
   const main = `<header class="tb-hero"><h1>${esc(site.tagline)}</h1><p>${esc(site.description)}</p></header>
-<h2>Aprende según tu puesto</h2>
+${SHOW_ROLES ? `<h2>Aprende según tu puesto</h2>
 <div class="tb-roles-grid">${db.roles.map((r) => `<a class="tb-role" href="/puesto/${r.id}"><strong>${esc(r.title)}</strong><span>${esc(r.description)}</span><small>${nVideos(r.videos.length)}</small></a>`).join('')}</div>
-<h2>Últimos videos</h2>
+` : ''}<h2>Últimos videos</h2>
 <div class="tb-grid">${latest.map(card).join('')}</div>
 ${db.groups.map((g) => `<h2>${esc(g.id === 'presentacion' ? 'Empieza aquí' : g.title)}</h2>
 <div class="tb-roles-grid">${g.sections.map((sid) => { const s = sections.get(sid); return `<a class="tb-role" href="/${sid}"><strong>${esc(s.title)}</strong><span>${esc(s.description)}</span><small>${nVideos(videosBySection.get(sid).length)}</small></a>`; }).join('')}</div>`).join('\n')}`;
@@ -299,7 +301,7 @@ function sitemap() {
     const vids = videosBySection.get(sid).filter(indexable);
     if (vids.length) urls.push(`<url><loc>${BASE}/${sid}</loc><lastmod>${latest(vids)}</lastmod></url>`);
   }
-  for (const r of db.roles) if (r.videos.some((id) => indexable(byId.get(id)))) urls.push(`<url><loc>${BASE}/puesto/${r.id}</loc></url>`);
+  if (SHOW_ROLES) for (const r of db.roles) if (r.videos.some((id) => indexable(byId.get(id)))) urls.push(`<url><loc>${BASE}/puesto/${r.id}</loc></url>`);
   for (const v of pub) {
     urls.push(`<url><loc>${BASE}${urlOf(v)}</loc><lastmod>${v.published}</lastmod><video:video>
   <video:thumbnail_loc>${esc(abs(media(v, 'jpg')))}</video:thumbnail_loc>
