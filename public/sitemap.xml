@@ -2,7 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url><loc>https://help.tabbi.tech/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/primeros-pasos</loc><lastmod>2026-12-16</lastmod></url>
-<url><loc>https://help.tabbi.tech/panel-de-gestion</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/panel-de-gestion</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://help.tabbi.tech/productos</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://help.tabbi.tech/inventario</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://help.tabbi.tech/clientes</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://help.tabbi.tech/planos</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://help.tabbi.tech/informes</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://help.tabbi.tech/ajustes</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/pos</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/mesas</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/vender</loc><lastmod>2026-12-15</lastmod></url>
@@ -152,5 +158,77 @@
   <video:content_loc>https://help.tabbi.tech/v/pos-ajustes.mp4</video:content_loc>
   <video:duration>41</video:duration>
   <video:publication_date>2026-12-15T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/panel-de-gestion/agente-gestion</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/panel-agente-gestion.jpg</video:thumbnail_loc>
+  <video:title>Consultar tus ventas con el Agente de Gestión</video:title>
+  <video:description>Cómo preguntarle al Agente de Gestión por tus ventas desde el Inicio del panel: sugerencias, respuestas, detalle y gráficos.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/panel-agente-gestion.mp4</video:content_loc>
+  <video:duration>62</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/productos/productos</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/panel-productos.jpg</video:thumbnail_loc>
+  <video:title>Productos y categorías</video:title>
+  <video:description>Cómo armar la carta en el panel: categorías, lista de productos, nuevo producto, precios, inventario y datos de impresión.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/panel-productos.mp4</video:content_loc>
+  <video:duration>64</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/productos/recetas</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/panel-recetas.jpg</video:thumbnail_loc>
+  <video:title>Recetas, ingredientes y modificadores</video:title>
+  <video:description>Ingredientes, recetas y grupos modificadores: qué lleva cada producto y qué opciones puede elegir el cliente.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/panel-recetas.mp4</video:content_loc>
+  <video:duration>51</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/inventario/stock</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/panel-stock.jpg</video:thumbnail_loc>
+  <video:title>Controlar el stock</video:title>
+  <video:description>Cómo ver el stock por depósito, registrar ajustes de ingreso o egreso y consultar los movimientos.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/panel-stock.mp4</video:content_loc>
+  <video:duration>52</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/informes/comprobantes</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/panel-comprobantes.jpg</video:thumbnail_loc>
+  <video:title>Comprobantes en el panel</video:title>
+  <video:description>Cómo buscar y filtrar los comprobantes emitidos en el panel de gestión y ver su detalle y totales.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/panel-comprobantes.mp4</video:content_loc>
+  <video:duration>48</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/ajustes/personal</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/panel-personal.jpg</video:thumbnail_loc>
+  <video:title>Personal y dispositivos</video:title>
+  <video:description>Usuarios, vendedores y dispositivos: quién entra a Tabbi, con qué perfil y desde qué equipo.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/panel-personal.mp4</video:content_loc>
+  <video:duration>53</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/clientes/clientes</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/panel-clientes.jpg</video:thumbnail_loc>
+  <video:title>Clientes</video:title>
+  <video:description>Cómo dar de alta un cliente con sus datos, contacto y condiciones de facturación.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/panel-clientes.mp4</video:content_loc>
+  <video:duration>39</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/planos/planos</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/panel-planos.jpg</video:thumbnail_loc>
+  <video:title>Configurar los planos del salón</video:title>
+  <video:description>Cómo configurar los planos del salón: sectores, mesas, artefactos y cómo se ven en el POS.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/panel-planos.mp4</video:content_loc>
+  <video:duration>62</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/ajustes/ajustes</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/panel-ajustes.jpg</video:thumbnail_loc>
+  <video:title>Ajustes del negocio</video:title>
+  <video:description>Los ajustes del negocio: empresa, sucursales, cajas, listas de precio, impresoras e integraciones.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/panel-ajustes.mp4</video:content_loc>
+  <video:duration>62</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
 </video:video></url>
 </urlset>

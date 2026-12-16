@@ -14,6 +14,33 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 ## Recorrido e Inicio
 
 - [Recorrido por el panel de gestión](https://help.tabbi.tech/panel-de-gestion/recorrido): Qué hay en cada sección del panel de gestión de Tabbi: el Agente de Gestión, la búsqueda rápida, comprobantes, productos, accesos, clientes, planos y ajustes.
+- [Consultar tus ventas con el Agente de Gestión](https://help.tabbi.tech/panel-de-gestion/agente-gestion): Cómo preguntarle al Agente de Gestión por tus ventas desde el Inicio del panel: sugerencias, respuestas, detalle y gráficos.
+
+## Productos y carta
+
+- [Productos y categorías](https://help.tabbi.tech/productos/productos): Cómo armar la carta en el panel: categorías, lista de productos, nuevo producto, precios, inventario y datos de impresión.
+- [Recetas, ingredientes y modificadores](https://help.tabbi.tech/productos/recetas): Ingredientes, recetas y grupos modificadores: qué lleva cada producto y qué opciones puede elegir el cliente.
+
+## Inventario
+
+- [Controlar el stock](https://help.tabbi.tech/inventario/stock): Cómo ver el stock por depósito, registrar ajustes de ingreso o egreso y consultar los movimientos.
+
+## Clientes
+
+- [Clientes](https://help.tabbi.tech/clientes/clientes): Cómo dar de alta un cliente con sus datos, contacto y condiciones de facturación.
+
+## Planos
+
+- [Configurar los planos del salón](https://help.tabbi.tech/planos/planos): Cómo configurar los planos del salón: sectores, mesas, artefactos y cómo se ven en el POS.
+
+## Informes
+
+- [Comprobantes en el panel](https://help.tabbi.tech/informes/comprobantes): Cómo buscar y filtrar los comprobantes emitidos en el panel de gestión y ver su detalle y totales.
+
+## Ajustes y accesos
+
+- [Personal y dispositivos](https://help.tabbi.tech/ajustes/personal): Usuarios, vendedores y dispositivos: quién entra a Tabbi, con qué perfil y desde qué equipo.
+- [Ajustes del negocio](https://help.tabbi.tech/ajustes/ajustes): Los ajustes del negocio: empresa, sucursales, cajas, listas de precio, impresoras e integraciones.
 
 ## Recorrido del POS
 

@@ -478,3 +478,283 @@ Ajustes del POS: tema, sonido de pedidos de delivery e impresoras de tickets y c
 [0:18] En Dispositivos, Impresoras, ves las impresoras de tickets y comandas, su estado y para qué se usan.
 [0:25] Con Agregar impresora sumas una nueva. Si una impresora no responde, empieza a revisar por acá.
 [0:32] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Consultar tus ventas con el Agente de Gestión
+
+Dirección: https://help.tabbi.tech/panel-de-gestion/agente-gestion
+Ruta en Tabbi: Recorrido e Inicio › Consultar tus ventas con el Agente de Gestión
+Duración: 1:02
+
+Cómo preguntarle al Agente de Gestión por tus ventas desde el Inicio del panel: sugerencias, respuestas, detalle y gráficos.
+
+## Capítulos
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+
+## Transcripción
+[0:00] Ahora vemos cómo consultar tus ventas con el Agente de Gestión, desde el Inicio del panel.
+[0:05] En Inicio te espera el Agente de Gestión. Debajo de la pregunta ves las ventas netas, los tickets y el ticket medio de hoy.
+[0:14] Puedes tocar una sugerencia, como Resumen general, o escribir tu propia pregunta.
+[0:19] El agente responde con los datos de tu negocio: ventas, tickets, cobros por medio de pago y qué sucursales tienen información.
+[0:28] En Ver detalle y gráficos tienes el gráfico y la tabla, comparados con el mismo día de la semana anterior.
+[0:34] También puedes preguntar con tus palabras. Por ejemplo: qué productos se vendieron más ayer.
+[0:40] Te dice qué se vendió más por importe y por unidades, y te sugiere seguir por sucursal, por canal o por devoluciones.
+[0:48] Como el agente puede equivocarse, verifica los números importantes en el panel.
+[0:53] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Productos y categorías
+
+Dirección: https://help.tabbi.tech/productos/productos
+Ruta en Tabbi: Productos y carta › Productos y categorías
+Duración: 1:04
+
+Cómo armar la carta en el panel: categorías, lista de productos, nuevo producto, precios, inventario y datos de impresión.
+
+## Capítulos
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+
+## Transcripción
+[0:00] Seguimos con Productos: así armas y mantienes la carta de tu local.
+[0:05] En Productos tienes seis pestañas: Categorías, Productos, Recetas, Ingredientes, Grupos modificadores y Stock.
+[0:14] En Categorías ordenas la carta. Cada categoría tiene su código, puede tener subcategorías y marcarse como favorita.
+[0:22] En Productos ves cada uno con su imagen, código y categoría. La estrella marca los favoritos.
+[0:29] Con Nuevo producto completas los datos generales: nombre, código, IVA, categoría, sucursales e imagen.
+[0:37] En Precios cargas el precio de cada lista y el costo. Sin precio de venta, el producto no se puede vender en mesa ni en take away.
+[0:45] En Inventario ves su stock en cada depósito.
+[0:49] Y al editar un producto defines también su sector de impresión, sus comentarios y sus alérgenos.
+[0:55] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Recetas, ingredientes y modificadores
+
+Dirección: https://help.tabbi.tech/productos/recetas
+Ruta en Tabbi: Productos y carta › Recetas, ingredientes y modificadores
+Duración: 0:51
+
+Ingredientes, recetas y grupos modificadores: qué lleva cada producto y qué opciones puede elegir el cliente.
+
+## Capítulos
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+
+## Transcripción
+[0:00] Ahora vemos ingredientes, recetas y grupos modificadores.
+[0:04] En Ingredientes das de alta la materia prima, con su unidad de compra y su precio de costo.
+[0:10] En Recetas armas la composición de tus productos.
+[0:14] Cada receta indica qué ingredientes lleva y en qué cantidad. Los productos con receta muestran su stock disponible según esa receta.
+[0:23] En la pestaña Composición del producto le asignas la receta, con Configurar receta.
+[0:29] En Grupos modificadores defines las opciones que el cliente puede elegir, como agregados o tipo de leche.
+[0:35] Y desde Composición asocias esos grupos al producto. En el POS aparecen al agregarlo al pedido.
+[0:42] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Controlar el stock
+
+Dirección: https://help.tabbi.tech/inventario/stock
+Ruta en Tabbi: Inventario › Controlar el stock
+Duración: 0:52
+
+Cómo ver el stock por depósito, registrar ajustes de ingreso o egreso y consultar los movimientos.
+
+## Capítulos
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+
+## Transcripción
+[0:00] Seguimos con el stock de tus productos e ingredientes.
+[0:03] En la pestaña Stock eliges si ves productos o ingredientes y de qué depósito. Con Solo sin stock filtras los faltantes.
+[0:12] Para cada uno ves la unidad, el stock actual y el mínimo.
+[0:16] Con el botón de ajuste registras un movimiento de ingreso o de egreso.
+[0:21] Eliges el motivo, como stock inicial, ingreso de mercadería o devolución del cliente.
+[0:27] Indicas la cantidad, sumas un comentario y confirmas el ajuste.
+[0:32] El stock se actualiza al instante.
+[0:35] Y en Movimientos ves el historial: ventas, notas de crédito y ajustes, con quién los hizo y cuándo.
+[0:42] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Comprobantes en el panel
+
+Dirección: https://help.tabbi.tech/informes/comprobantes
+Ruta en Tabbi: Informes › Comprobantes en el panel
+Duración: 0:48
+
+Cómo buscar y filtrar los comprobantes emitidos en el panel de gestión y ver su detalle y totales.
+
+## Capítulos
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+
+## Transcripción
+[0:00] Ahora vemos los comprobantes desde el panel de gestión.
+[0:03] En Comprobantes ves todos los comprobantes emitidos: fecha, número, cliente, medio de pago y total.
+[0:11] Con el filtro buscas por fechas, cliente, vendedor, letra, punto de venta, medio de pago, operación o tipo de comprobante.
+[0:21] También puedes buscar por texto: comprobantes, clientes, vendedores o notas.
+[0:27] Con el ícono del ojo abres el detalle: cliente, vendedor, productos y medios de pago.
+[0:33] Al final ves los totales: neto, impuestos, exento y total.
+[0:39] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Personal y dispositivos
+
+Dirección: https://help.tabbi.tech/ajustes/personal
+Ruta en Tabbi: Ajustes y accesos › Personal y dispositivos
+Duración: 0:53
+
+Usuarios, vendedores y dispositivos: quién entra a Tabbi, con qué perfil y desde qué equipo.
+
+## Capítulos
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+
+## Transcripción
+[0:00] Seguimos con Accesos: quién entra a Tabbi y desde qué dispositivo.
+[0:05] En Accesos tienes dos secciones: Personal y Dispositivos.
+[0:09] En Personal, pestaña Usuarios, ves a quienes inician sesión, con su permiso y su estado.
+[0:16] Con Crear usuario cargas el nombre, el correo, la contraseña y un PIN de acceso.
+[0:22] Y eliges su perfil: Admin, Operador, Cajero o Camarero.
+[0:27] En Vendedores das de alta a quienes venden en el POS, cada uno con su código de acceso.
+[0:32] En Dispositivos ves cada equipo con su número y su sucursal.
+[0:37] Con Configurar le asignas la sucursal, la caja y el depósito, y en Lista de precios, qué lista usa.
+[0:44] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Clientes
+
+Dirección: https://help.tabbi.tech/clientes/clientes
+Ruta en Tabbi: Clientes › Clientes
+Duración: 0:39
+
+Cómo dar de alta un cliente con sus datos, contacto y condiciones de facturación.
+
+## Capítulos
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+
+## Transcripción
+[0:00] Ahora vemos cómo dar de alta a tus clientes.
+[0:03] En Cliente ves la lista con su identificación, correo y teléfono.
+[0:08] Con Nuevo cliente cargas el nombre, el tipo y número de identificación y la categoría impositiva.
+[0:14] En Contacto, el correo, el teléfono, la dirección y la provincia.
+[0:20] Y en Facturación, el vendedor, la lista de precios y un descuento o recargo para ese cliente.
+[0:26] Al crearlo, ya puedes encontrarlo con el buscador.
+[0:30] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Configurar los planos del salón
+
+Dirección: https://help.tabbi.tech/planos/planos
+Ruta en Tabbi: Planos › Configurar los planos del salón
+Duración: 1:02
+
+Cómo configurar los planos del salón: sectores, mesas, artefactos y cómo se ven en el POS.
+
+## Capítulos
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+
+## Transcripción
+[0:00] Seguimos con Planos: el mapa del salón que ve tu equipo en el POS.
+[0:05] En Planos ves cada sucursal con su cantidad de planos. Con el lápiz entras a configurarlos.
+[0:11] Arriba eliges el plano y puedes crear uno nuevo, renombrarlo o eliminarlo.
+[0:17] Cada plano es un sector del local: Planta alta, Planta baja, Playa deck, Terraza o Entrada.
+[0:24] Abajo eliges las mesas para agregar: redondas, cuadradas o en rombo, pequeñas o grandes.
+[0:31] Al tocar una mesa defines su número y su capacidad, y puedes duplicarla, rotarla o eliminarla.
+[0:38] En Artefactos tienes otros elementos del salón, como círculos, sillas o rectángulos.
+[0:44] Cuando terminas, tocas Guardar cambios.
+[0:48] Y el salón del POS muestra las mesas tal como las ubicaste.
+[0:52] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.
+
+---
+
+# Ajustes del negocio
+
+Dirección: https://help.tabbi.tech/ajustes/ajustes
+Ruta en Tabbi: Ajustes y accesos › Ajustes del negocio
+Duración: 1:02
+
+Los ajustes del negocio: empresa, sucursales, cajas, listas de precio, impresoras e integraciones.
+
+## Capítulos
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+- NaN:NaN undefined
+
+## Transcripción
+[0:00] Ahora vemos Ajustes: los datos de tu negocio y sus integraciones.
+[0:05] En Ajustes tienes una pestaña para cada parte del negocio: empresa, sucursales, puntos de venta, cajas, depósitos, tarjetas, listas de precio y más.
+[0:16] En Empresa cargas el logo, el nombre de fantasía, la razón social y los datos fiscales.
+[0:23] En Sucursales das de alta cada local con su dirección.
+[0:27] En Cajas defines las cajas de cada local, como la caja de día y la de noche.
+[0:32] En Listas de precio creas listas distintas, por ejemplo una para la noche, y ves cuántos dispositivos usan cada una.
+[0:40] En Impresoras configuras las impresoras y sus sectores.
+[0:44] Y en Integraciones vinculas Tabbi con Suite Zeus, Mercado Pago, PedidosYa, Uber Eats, Rappi y otros servicios.
+[0:52] Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple.

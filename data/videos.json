@@ -1149,6 +1149,571 @@
      "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
     }
    ]
+  },
+  {
+   "id": "panel-agente-gestion",
+   "slug": "agente-gestion",
+   "section": "panel-de-gestion",
+   "title": "Consultar tus ventas con el Agente de Gestión",
+   "description": "Cómo preguntarle al Agente de Gestión por tus ventas desde el Inicio del panel: sugerencias, respuestas, detalle y gráficos.",
+   "path": [
+    "Recorrido e Inicio",
+    "Consultar tus ventas con el Agente de Gestión"
+   ],
+   "file": "panel-agente-gestion",
+   "duration": 62,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    5,
+    14,
+    19,
+    28,
+    34,
+    40,
+    48,
+    53
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos cómo consultar tus ventas con el Agente de Gestión, desde el Inicio del panel."
+    },
+    {
+     "t": 5,
+     "text": "En Inicio te espera el Agente de Gestión. Debajo de la pregunta ves las ventas netas, los tickets y el ticket medio de hoy."
+    },
+    {
+     "t": 14,
+     "text": "Puedes tocar una sugerencia, como Resumen general, o escribir tu propia pregunta."
+    },
+    {
+     "t": 19,
+     "text": "El agente responde con los datos de tu negocio: ventas, tickets, cobros por medio de pago y qué sucursales tienen información."
+    },
+    {
+     "t": 28,
+     "text": "En Ver detalle y gráficos tienes el gráfico y la tabla, comparados con el mismo día de la semana anterior."
+    },
+    {
+     "t": 34,
+     "text": "También puedes preguntar con tus palabras. Por ejemplo: qué productos se vendieron más ayer."
+    },
+    {
+     "t": 40,
+     "text": "Te dice qué se vendió más por importe y por unidades, y te sugiere seguir por sucursal, por canal o por devoluciones."
+    },
+    {
+     "t": 48,
+     "text": "Como el agente puede equivocarse, verifica los números importantes en el panel."
+    },
+    {
+     "t": 53,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "panel-productos",
+   "slug": "productos",
+   "section": "productos",
+   "title": "Productos y categorías",
+   "description": "Cómo armar la carta en el panel: categorías, lista de productos, nuevo producto, precios, inventario y datos de impresión.",
+   "path": [
+    "Productos y carta",
+    "Productos y categorías"
+   ],
+   "file": "panel-productos",
+   "duration": 64,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    5,
+    14,
+    22,
+    29,
+    37,
+    45,
+    49,
+    55
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Seguimos con Productos: así armas y mantienes la carta de tu local."
+    },
+    {
+     "t": 5,
+     "text": "En Productos tienes seis pestañas: Categorías, Productos, Recetas, Ingredientes, Grupos modificadores y Stock."
+    },
+    {
+     "t": 14,
+     "text": "En Categorías ordenas la carta. Cada categoría tiene su código, puede tener subcategorías y marcarse como favorita."
+    },
+    {
+     "t": 22,
+     "text": "En Productos ves cada uno con su imagen, código y categoría. La estrella marca los favoritos."
+    },
+    {
+     "t": 29,
+     "text": "Con Nuevo producto completas los datos generales: nombre, código, IVA, categoría, sucursales e imagen."
+    },
+    {
+     "t": 37,
+     "text": "En Precios cargas el precio de cada lista y el costo. Sin precio de venta, el producto no se puede vender en mesa ni en take away."
+    },
+    {
+     "t": 45,
+     "text": "En Inventario ves su stock en cada depósito."
+    },
+    {
+     "t": 49,
+     "text": "Y al editar un producto defines también su sector de impresión, sus comentarios y sus alérgenos."
+    },
+    {
+     "t": 55,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "panel-recetas",
+   "slug": "recetas",
+   "section": "productos",
+   "title": "Recetas, ingredientes y modificadores",
+   "description": "Ingredientes, recetas y grupos modificadores: qué lleva cada producto y qué opciones puede elegir el cliente.",
+   "path": [
+    "Productos y carta",
+    "Recetas, ingredientes y modificadores"
+   ],
+   "file": "panel-recetas",
+   "duration": 51,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    4,
+    10,
+    14,
+    23,
+    29,
+    35,
+    42
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos ingredientes, recetas y grupos modificadores."
+    },
+    {
+     "t": 4,
+     "text": "En Ingredientes das de alta la materia prima, con su unidad de compra y su precio de costo."
+    },
+    {
+     "t": 10,
+     "text": "En Recetas armas la composición de tus productos."
+    },
+    {
+     "t": 14,
+     "text": "Cada receta indica qué ingredientes lleva y en qué cantidad. Los productos con receta muestran su stock disponible según esa receta."
+    },
+    {
+     "t": 23,
+     "text": "En la pestaña Composición del producto le asignas la receta, con Configurar receta."
+    },
+    {
+     "t": 29,
+     "text": "En Grupos modificadores defines las opciones que el cliente puede elegir, como agregados o tipo de leche."
+    },
+    {
+     "t": 35,
+     "text": "Y desde Composición asocias esos grupos al producto. En el POS aparecen al agregarlo al pedido."
+    },
+    {
+     "t": 42,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "panel-stock",
+   "slug": "stock",
+   "section": "inventario",
+   "title": "Controlar el stock",
+   "description": "Cómo ver el stock por depósito, registrar ajustes de ingreso o egreso y consultar los movimientos.",
+   "path": [
+    "Inventario",
+    "Controlar el stock"
+   ],
+   "file": "panel-stock",
+   "duration": 52,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    3,
+    12,
+    16,
+    21,
+    27,
+    32,
+    35,
+    42
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Seguimos con el stock de tus productos e ingredientes."
+    },
+    {
+     "t": 3,
+     "text": "En la pestaña Stock eliges si ves productos o ingredientes y de qué depósito. Con Solo sin stock filtras los faltantes."
+    },
+    {
+     "t": 12,
+     "text": "Para cada uno ves la unidad, el stock actual y el mínimo."
+    },
+    {
+     "t": 16,
+     "text": "Con el botón de ajuste registras un movimiento de ingreso o de egreso."
+    },
+    {
+     "t": 21,
+     "text": "Eliges el motivo, como stock inicial, ingreso de mercadería o devolución del cliente."
+    },
+    {
+     "t": 27,
+     "text": "Indicas la cantidad, sumas un comentario y confirmas el ajuste."
+    },
+    {
+     "t": 32,
+     "text": "El stock se actualiza al instante."
+    },
+    {
+     "t": 35,
+     "text": "Y en Movimientos ves el historial: ventas, notas de crédito y ajustes, con quién los hizo y cuándo."
+    },
+    {
+     "t": 42,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "panel-comprobantes",
+   "slug": "comprobantes",
+   "section": "informes",
+   "title": "Comprobantes en el panel",
+   "description": "Cómo buscar y filtrar los comprobantes emitidos en el panel de gestión y ver su detalle y totales.",
+   "path": [
+    "Informes",
+    "Comprobantes en el panel"
+   ],
+   "file": "panel-comprobantes",
+   "duration": 48,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    3,
+    11,
+    21,
+    27,
+    33,
+    39
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos los comprobantes desde el panel de gestión."
+    },
+    {
+     "t": 3,
+     "text": "En Comprobantes ves todos los comprobantes emitidos: fecha, número, cliente, medio de pago y total."
+    },
+    {
+     "t": 11,
+     "text": "Con el filtro buscas por fechas, cliente, vendedor, letra, punto de venta, medio de pago, operación o tipo de comprobante."
+    },
+    {
+     "t": 21,
+     "text": "También puedes buscar por texto: comprobantes, clientes, vendedores o notas."
+    },
+    {
+     "t": 27,
+     "text": "Con el ícono del ojo abres el detalle: cliente, vendedor, productos y medios de pago."
+    },
+    {
+     "t": 33,
+     "text": "Al final ves los totales: neto, impuestos, exento y total."
+    },
+    {
+     "t": 39,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "panel-personal",
+   "slug": "personal",
+   "section": "ajustes",
+   "title": "Personal y dispositivos",
+   "description": "Usuarios, vendedores y dispositivos: quién entra a Tabbi, con qué perfil y desde qué equipo.",
+   "path": [
+    "Ajustes y accesos",
+    "Personal y dispositivos"
+   ],
+   "file": "panel-personal",
+   "duration": 53,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    5,
+    9,
+    16,
+    22,
+    27,
+    32,
+    37,
+    44
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Seguimos con Accesos: quién entra a Tabbi y desde qué dispositivo."
+    },
+    {
+     "t": 5,
+     "text": "En Accesos tienes dos secciones: Personal y Dispositivos."
+    },
+    {
+     "t": 9,
+     "text": "En Personal, pestaña Usuarios, ves a quienes inician sesión, con su permiso y su estado."
+    },
+    {
+     "t": 16,
+     "text": "Con Crear usuario cargas el nombre, el correo, la contraseña y un PIN de acceso."
+    },
+    {
+     "t": 22,
+     "text": "Y eliges su perfil: Admin, Operador, Cajero o Camarero."
+    },
+    {
+     "t": 27,
+     "text": "En Vendedores das de alta a quienes venden en el POS, cada uno con su código de acceso."
+    },
+    {
+     "t": 32,
+     "text": "En Dispositivos ves cada equipo con su número y su sucursal."
+    },
+    {
+     "t": 37,
+     "text": "Con Configurar le asignas la sucursal, la caja y el depósito, y en Lista de precios, qué lista usa."
+    },
+    {
+     "t": 44,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "panel-clientes",
+   "slug": "clientes",
+   "section": "clientes",
+   "title": "Clientes",
+   "description": "Cómo dar de alta un cliente con sus datos, contacto y condiciones de facturación.",
+   "path": [
+    "Clientes",
+    "Clientes"
+   ],
+   "file": "panel-clientes",
+   "duration": 39,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    3,
+    8,
+    14,
+    20,
+    26,
+    30
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos cómo dar de alta a tus clientes."
+    },
+    {
+     "t": 3,
+     "text": "En Cliente ves la lista con su identificación, correo y teléfono."
+    },
+    {
+     "t": 8,
+     "text": "Con Nuevo cliente cargas el nombre, el tipo y número de identificación y la categoría impositiva."
+    },
+    {
+     "t": 14,
+     "text": "En Contacto, el correo, el teléfono, la dirección y la provincia."
+    },
+    {
+     "t": 20,
+     "text": "Y en Facturación, el vendedor, la lista de precios y un descuento o recargo para ese cliente."
+    },
+    {
+     "t": 26,
+     "text": "Al crearlo, ya puedes encontrarlo con el buscador."
+    },
+    {
+     "t": 30,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "panel-planos",
+   "slug": "planos",
+   "section": "planos",
+   "title": "Configurar los planos del salón",
+   "description": "Cómo configurar los planos del salón: sectores, mesas, artefactos y cómo se ven en el POS.",
+   "path": [
+    "Planos",
+    "Configurar los planos del salón"
+   ],
+   "file": "panel-planos",
+   "duration": 62,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    5,
+    11,
+    17,
+    24,
+    31,
+    38,
+    44,
+    48,
+    52
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Seguimos con Planos: el mapa del salón que ve tu equipo en el POS."
+    },
+    {
+     "t": 5,
+     "text": "En Planos ves cada sucursal con su cantidad de planos. Con el lápiz entras a configurarlos."
+    },
+    {
+     "t": 11,
+     "text": "Arriba eliges el plano y puedes crear uno nuevo, renombrarlo o eliminarlo."
+    },
+    {
+     "t": 17,
+     "text": "Cada plano es un sector del local: Planta alta, Planta baja, Playa deck, Terraza o Entrada."
+    },
+    {
+     "t": 24,
+     "text": "Abajo eliges las mesas para agregar: redondas, cuadradas o en rombo, pequeñas o grandes."
+    },
+    {
+     "t": 31,
+     "text": "Al tocar una mesa defines su número y su capacidad, y puedes duplicarla, rotarla o eliminarla."
+    },
+    {
+     "t": 38,
+     "text": "En Artefactos tienes otros elementos del salón, como círculos, sillas o rectángulos."
+    },
+    {
+     "t": 44,
+     "text": "Cuando terminas, tocas Guardar cambios."
+    },
+    {
+     "t": 48,
+     "text": "Y el salón del POS muestra las mesas tal como las ubicaste."
+    },
+    {
+     "t": 52,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "panel-ajustes",
+   "slug": "ajustes",
+   "section": "ajustes",
+   "title": "Ajustes del negocio",
+   "description": "Los ajustes del negocio: empresa, sucursales, cajas, listas de precio, impresoras e integraciones.",
+   "path": [
+    "Ajustes y accesos",
+    "Ajustes del negocio"
+   ],
+   "file": "panel-ajustes",
+   "duration": 62,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    5,
+    16,
+    23,
+    27,
+    32,
+    40,
+    44,
+    52
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos Ajustes: los datos de tu negocio y sus integraciones."
+    },
+    {
+     "t": 5,
+     "text": "En Ajustes tienes una pestaña para cada parte del negocio: empresa, sucursales, puntos de venta, cajas, depósitos, tarjetas, listas de precio y más."
+    },
+    {
+     "t": 16,
+     "text": "En Empresa cargas el logo, el nombre de fantasía, la razón social y los datos fiscales."
+    },
+    {
+     "t": 23,
+     "text": "En Sucursales das de alta cada local con su dirección."
+    },
+    {
+     "t": 27,
+     "text": "En Cajas defines las cajas de cada local, como la caja de día y la de noche."
+    },
+    {
+     "t": 32,
+     "text": "En Listas de precio creas listas distintas, por ejemplo una para la noche, y ves cuántos dispositivos usan cada una."
+    },
+    {
+     "t": 40,
+     "text": "En Impresoras configuras las impresoras y sus sectores."
+    },
+    {
+     "t": 44,
+     "text": "Y en Integraciones vinculas Tabbi con Suite Zeus, Mercado Pago, PedidosYa, Uber Eats, Rappi y otros servicios."
+    },
+    {
+     "t": 52,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
   }
  ],
  "plan": [
