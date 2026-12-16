@@ -201,16 +201,46 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    6,
-    16,
-    24,
-    28,
-    33,
-    37,
-    42,
-    45,
-    53
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 6,
+     "title": "Panel de gestión · Inicio"
+    },
+    {
+     "t": 16,
+     "title": "Productos"
+    },
+    {
+     "t": 24,
+     "title": "Accesos · Personal"
+    },
+    {
+     "t": 28,
+     "title": "POS · Inicio"
+    },
+    {
+     "t": 33,
+     "title": "Abrir la caja"
+    },
+    {
+     "t": 37,
+     "title": "Salón, take away y delivery"
+    },
+    {
+     "t": 42,
+     "title": "Cobrar"
+    },
+    {
+     "t": 45,
+     "title": "Cerrar la caja"
+    },
+    {
+     "t": 53,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -361,12 +391,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    6,
-    16,
-    24,
-    35,
-    42
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 6,
+     "title": "Inicio · Estado operativo"
+    },
+    {
+     "t": 16,
+     "title": "Acciones rápidas"
+    },
+    {
+     "t": 24,
+     "title": "Menú"
+    },
+    {
+     "t": 35,
+     "title": "Conexión"
+    },
+    {
+     "t": 42,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -411,12 +459,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    10,
-    16,
-    18,
-    25
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Caja sin abrir"
+    },
+    {
+     "t": 10,
+     "title": "Fondo inicial y moneda"
+    },
+    {
+     "t": 16,
+     "title": "Vendedor"
+    },
+    {
+     "t": 18,
+     "title": "Turno abierto"
+    },
+    {
+     "t": 25,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -461,13 +527,34 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    13,
-    21,
-    28,
-    32,
-    38
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Salón · Sectores y vistas"
+    },
+    {
+     "t": 13,
+     "title": "Estado de las mesas"
+    },
+    {
+     "t": 21,
+     "title": "Mesa 45 · Resumen"
+    },
+    {
+     "t": 28,
+     "title": "Productos"
+    },
+    {
+     "t": 32,
+     "title": "Enviar comanda"
+    },
+    {
+     "t": 38,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -516,12 +603,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    6,
-    14,
-    20,
-    28,
-    35
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 6,
+     "title": "Editar producto"
+    },
+    {
+     "t": 14,
+     "title": "Comentarios rápidos"
+    },
+    {
+     "t": 20,
+     "title": "Modificadores"
+    },
+    {
+     "t": 28,
+     "title": "Resumen del pedido"
+    },
+    {
+     "t": 35,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -566,11 +671,26 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    7,
-    12,
-    20,
-    28
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 7,
+     "title": "Mesa en uso"
+    },
+    {
+     "t": 12,
+     "title": "Trasladar mesa"
+    },
+    {
+     "t": 20,
+     "title": "Mesa 55"
+    },
+    {
+     "t": 28,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -611,13 +731,34 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    7,
-    12,
-    23,
-    35,
-    39,
-    46
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 7,
+     "title": "Resumen y total"
+    },
+    {
+     "t": 12,
+     "title": "Finalizar operación"
+    },
+    {
+     "t": 23,
+     "title": "Medios de pago"
+    },
+    {
+     "t": 35,
+     "title": "Finalizar comprobante"
+    },
+    {
+     "t": 39,
+     "title": "Actividad · Comprobantes"
+    },
+    {
+     "t": 46,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -666,12 +807,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    6,
-    14,
-    19,
-    25,
-    31
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 6,
+     "title": "Productos a facturar"
+    },
+    {
+     "t": 14,
+     "title": "Pago y comprobante"
+    },
+    {
+     "t": 19,
+     "title": "Cobro parcial"
+    },
+    {
+     "t": 25,
+     "title": "Lo que falta"
+    },
+    {
+     "t": 31,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -716,12 +875,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    6,
-    10,
-    16,
-    22,
-    28
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 6,
+     "title": "Descuento y recargo"
+    },
+    {
+     "t": 10,
+     "title": "Tipo de ajuste"
+    },
+    {
+     "t": 16,
+     "title": "10 % de descuento"
+    },
+    {
+     "t": 22,
+     "title": "Autorización"
+    },
+    {
+     "t": 28,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -766,12 +943,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    7,
-    12,
-    19,
-    25,
-    31
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 7,
+     "title": "Takeaway · Ventas en curso"
+    },
+    {
+     "t": 12,
+     "title": "Nueva operación"
+    },
+    {
+     "t": 19,
+     "title": "Productos y total"
+    },
+    {
+     "t": 25,
+     "title": "Facturar"
+    },
+    {
+     "t": 31,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -816,12 +1011,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    16,
-    24,
-    32,
-    37
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Delivery · Tablero"
+    },
+    {
+     "t": 16,
+     "title": "Pedidos"
+    },
+    {
+     "t": 24,
+     "title": "Detalle del pedido"
+    },
+    {
+     "t": 32,
+     "title": "Avanzar estado"
+    },
+    {
+     "t": 37,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -866,12 +1079,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    8,
-    14,
-    21,
-    25,
-    32
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 8,
+     "title": "Caja"
+    },
+    {
+     "t": 14,
+     "title": "Tipo y concepto"
+    },
+    {
+     "t": 21,
+     "title": "Importe y comentario"
+    },
+    {
+     "t": 25,
+     "title": "Movimientos recientes"
+    },
+    {
+     "t": 32,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -916,12 +1147,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    6,
-    8,
-    15,
-    22,
-    29
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 6,
+     "title": "Cerrar turno"
+    },
+    {
+     "t": 8,
+     "title": "Arqueo del turno"
+    },
+    {
+     "t": 15,
+     "title": "Revisar y confirmar"
+    },
+    {
+     "t": 22,
+     "title": "Informe de Caja"
+    },
+    {
+     "t": 29,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -966,12 +1215,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    6,
-    13,
-    20,
-    28,
-    36
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 6,
+     "title": "Cerrar turno · Cerrar día"
+    },
+    {
+     "t": 13,
+     "title": "Arqueo"
+    },
+    {
+     "t": 20,
+     "title": "Revisar y confirmar"
+    },
+    {
+     "t": 28,
+     "title": "Actividad · Cierres de Caja"
+    },
+    {
+     "t": 36,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1016,12 +1283,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    7,
-    16,
-    20,
-    25,
-    31
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 7,
+     "title": "Comprobantes"
+    },
+    {
+     "t": 16,
+     "title": "Detalle del comprobante"
+    },
+    {
+     "t": 20,
+     "title": "Generar nota de crédito"
+    },
+    {
+     "t": 25,
+     "title": "Nota de crédito"
+    },
+    {
+     "t": 31,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1066,12 +1351,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    16,
-    24,
-    30,
-    35
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Historial y filtros"
+    },
+    {
+     "t": 16,
+     "title": "Informe de Ventas"
+    },
+    {
+     "t": 24,
+     "title": "Informe de Caja"
+    },
+    {
+     "t": 30,
+     "title": "Cierres de Caja"
+    },
+    {
+     "t": 35,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1116,12 +1419,30 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    4,
-    11,
-    18,
-    25,
-    32
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 4,
+     "title": "Preferencias"
+    },
+    {
+     "t": 11,
+     "title": "Sonido de pedidos"
+    },
+    {
+     "t": 18,
+     "title": "Impresoras"
+    },
+    {
+     "t": 25,
+     "title": "Agregar impresora"
+    },
+    {
+     "t": 32,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1166,15 +1487,42 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    14,
-    19,
-    28,
-    34,
-    40,
-    48,
-    53
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Inicio · Agente de Gestión"
+    },
+    {
+     "t": 14,
+     "title": "Sugerencias"
+    },
+    {
+     "t": 19,
+     "title": "Resumen general"
+    },
+    {
+     "t": 28,
+     "title": "Detalle y gráficos"
+    },
+    {
+     "t": 34,
+     "title": "Tu pregunta"
+    },
+    {
+     "t": 40,
+     "title": "Respuesta del agente"
+    },
+    {
+     "t": 48,
+     "title": "Verifica los datos"
+    },
+    {
+     "t": 53,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1231,15 +1579,42 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    14,
-    22,
-    29,
-    37,
-    45,
-    49,
-    55
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Productos"
+    },
+    {
+     "t": 14,
+     "title": "Categorías"
+    },
+    {
+     "t": 22,
+     "title": "Lista de productos"
+    },
+    {
+     "t": 29,
+     "title": "Nuevo producto"
+    },
+    {
+     "t": 37,
+     "title": "Precios"
+    },
+    {
+     "t": 45,
+     "title": "Inventario"
+    },
+    {
+     "t": 49,
+     "title": "Editar producto"
+    },
+    {
+     "t": 55,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1296,14 +1671,38 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    4,
-    10,
-    14,
-    23,
-    29,
-    35,
-    42
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 4,
+     "title": "Ingredientes"
+    },
+    {
+     "t": 10,
+     "title": "Recetas"
+    },
+    {
+     "t": 14,
+     "title": "Receta"
+    },
+    {
+     "t": 23,
+     "title": "Composición"
+    },
+    {
+     "t": 29,
+     "title": "Grupos modificadores"
+    },
+    {
+     "t": 35,
+     "title": "Asociar grupos"
+    },
+    {
+     "t": 42,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1356,15 +1755,42 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    3,
-    12,
-    16,
-    21,
-    27,
-    32,
-    35,
-    42
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 3,
+     "title": "Stock"
+    },
+    {
+     "t": 12,
+     "title": "Stock actual"
+    },
+    {
+     "t": 16,
+     "title": "Ajustar stock"
+    },
+    {
+     "t": 21,
+     "title": "Motivo"
+    },
+    {
+     "t": 27,
+     "title": "Confirmar ajuste"
+    },
+    {
+     "t": 32,
+     "title": "Stock actualizado"
+    },
+    {
+     "t": 35,
+     "title": "Movimientos"
+    },
+    {
+     "t": 42,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1421,13 +1847,34 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    3,
-    11,
-    21,
-    27,
-    33,
-    39
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 3,
+     "title": "Comprobantes"
+    },
+    {
+     "t": 11,
+     "title": "Filtros"
+    },
+    {
+     "t": 21,
+     "title": "Buscar"
+    },
+    {
+     "t": 27,
+     "title": "Detalle del comprobante"
+    },
+    {
+     "t": 33,
+     "title": "Totales"
+    },
+    {
+     "t": 39,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1476,15 +1923,42 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    9,
-    16,
-    22,
-    27,
-    32,
-    37,
-    44
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Accesos"
+    },
+    {
+     "t": 9,
+     "title": "Usuarios"
+    },
+    {
+     "t": 16,
+     "title": "Crear usuario"
+    },
+    {
+     "t": 22,
+     "title": "Perfil"
+    },
+    {
+     "t": 27,
+     "title": "Vendedores"
+    },
+    {
+     "t": 32,
+     "title": "Dispositivos"
+    },
+    {
+     "t": 37,
+     "title": "Configurar dispositivo"
+    },
+    {
+     "t": 44,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1541,13 +2015,34 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    3,
-    8,
-    14,
-    20,
-    26,
-    30
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 3,
+     "title": "Clientes"
+    },
+    {
+     "t": 8,
+     "title": "Nuevo cliente · Datos"
+    },
+    {
+     "t": 14,
+     "title": "Contacto"
+    },
+    {
+     "t": 20,
+     "title": "Facturación"
+    },
+    {
+     "t": 26,
+     "title": "Cliente creado"
+    },
+    {
+     "t": 30,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1596,16 +2091,46 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    11,
-    17,
-    24,
-    31,
-    38,
-    44,
-    48,
-    52
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Planos"
+    },
+    {
+     "t": 11,
+     "title": "Configurar planos"
+    },
+    {
+     "t": 17,
+     "title": "Sectores"
+    },
+    {
+     "t": 24,
+     "title": "Mesas"
+    },
+    {
+     "t": 31,
+     "title": "Detalle de la mesa"
+    },
+    {
+     "t": 38,
+     "title": "Artefactos"
+    },
+    {
+     "t": 44,
+     "title": "Guardar cambios"
+    },
+    {
+     "t": 48,
+     "title": "Salón en el POS"
+    },
+    {
+     "t": 52,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1666,15 +2191,42 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    16,
-    23,
-    27,
-    32,
-    40,
-    44,
-    52
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Ajustes"
+    },
+    {
+     "t": 16,
+     "title": "Empresa"
+    },
+    {
+     "t": 23,
+     "title": "Sucursales"
+    },
+    {
+     "t": 27,
+     "title": "Cajas"
+    },
+    {
+     "t": 32,
+     "title": "Listas de precio"
+    },
+    {
+     "t": 40,
+     "title": "Impresoras"
+    },
+    {
+     "t": 44,
+     "title": "Integraciones"
+    },
+    {
+     "t": 52,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1731,15 +2283,42 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    15,
-    22,
-    30,
-    33,
-    39,
-    50,
-    59
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Abrir el agente"
+    },
+    {
+     "t": 15,
+     "title": "Sugerencias"
+    },
+    {
+     "t": 22,
+     "title": "Estado de las mesas"
+    },
+    {
+     "t": 30,
+     "title": "Detalle"
+    },
+    {
+     "t": 33,
+     "title": "Más preguntas"
+    },
+    {
+     "t": 39,
+     "title": "Qué consulta"
+    },
+    {
+     "t": 50,
+     "title": "Alertas"
+    },
+    {
+     "t": 59,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1796,16 +2375,46 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    5,
-    13,
-    21,
-    24,
-    29,
-    37,
-    46,
-    54,
-    60
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 5,
+     "title": "Pedidos en línea"
+    },
+    {
+     "t": 13,
+     "title": "Catálogo"
+    },
+    {
+     "t": 21,
+     "title": "Agregar"
+    },
+    {
+     "t": 24,
+     "title": "Tu pedido"
+    },
+    {
+     "t": 29,
+     "title": "Nombre y modalidad"
+    },
+    {
+     "t": 37,
+     "title": "Confirmar"
+    },
+    {
+     "t": 46,
+     "title": "Seguimiento"
+    },
+    {
+     "t": 54,
+     "title": "Activación"
+    },
+    {
+     "t": 60,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {
@@ -1866,15 +2475,42 @@
    "screens": [],
    "example": false,
    "chapters": [
-    0,
-    6,
-    17,
-    24,
-    32,
-    37,
-    43,
-    51,
-    58
+    {
+     "t": 0,
+     "title": "Presentación"
+    },
+    {
+     "t": 6,
+     "title": "Envío automático"
+    },
+    {
+     "t": 17,
+     "title": "Pantallas KDS"
+    },
+    {
+     "t": 24,
+     "title": "La comanda"
+    },
+    {
+     "t": 32,
+     "title": "Por sector"
+    },
+    {
+     "t": 37,
+     "title": "Observaciones"
+    },
+    {
+     "t": 43,
+     "title": "Estados"
+    },
+    {
+     "t": 51,
+     "title": "Próximamente"
+    },
+    {
+     "t": 58,
+     "title": "Cierre"
+    }
    ],
    "transcript": [
     {

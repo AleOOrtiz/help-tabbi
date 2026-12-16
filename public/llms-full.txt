@@ -7,16 +7,16 @@ Duración: 1:02
 Qué es Tabbi y por dónde empezar: el panel de gestión en la web y el POS en el local, del primer cobro al cierre de caja.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:06 Panel de gestión · Inicio
+- 0:16 Productos
+- 0:24 Accesos · Personal
+- 0:28 POS · Inicio
+- 0:33 Abrir la caja
+- 0:37 Salón, take away y delivery
+- 0:42 Cobrar
+- 0:45 Cerrar la caja
+- 0:53 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. En este video te muestro qué es Tabbi y por dónde empezar.
@@ -72,12 +72,12 @@ Duración: 0:52
 Qué muestra el POS de Tabbi: el estado del local en Inicio, las acciones rápidas, el menú y el indicador de conexión.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:06 Inicio · Estado operativo
+- 0:16 Acciones rápidas
+- 0:24 Menú
+- 0:35 Conexión
+- 0:42 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Ahora vamos al POS: la pantalla con la que atiendes el local todos los días.
@@ -98,12 +98,12 @@ Duración: 0:35
 Cómo abrir la caja del POS: fondo inicial, moneda y vendedor que abre el turno.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Caja sin abrir
+- 0:10 Fondo inicial y moneda
+- 0:16 Vendedor
+- 0:18 Turno abierto
+- 0:25 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Antes de vender, abre la caja. Te muestro cómo.
@@ -124,13 +124,13 @@ Duración: 0:47
 Cómo elegir el sector del salón, leer el estado de las mesas, abrir una mesa, cargar el pedido y enviar la comanda.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Salón · Sectores y vistas
+- 0:13 Estado de las mesas
+- 0:21 Mesa 45 · Resumen
+- 0:28 Productos
+- 0:32 Enviar comanda
+- 0:38 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Vamos a abrir una mesa y tomar el primer pedido.
@@ -152,12 +152,12 @@ Duración: 0:44
 Cómo editar un producto del pedido: cantidad, precio, comentarios para la cocina y modificadores obligatorios u opcionales.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:06 Editar producto
+- 0:14 Comentarios rápidos
+- 0:20 Modificadores
+- 0:28 Resumen del pedido
+- 0:35 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Te muestro cómo dejar cada producto como lo pidió el cliente.
@@ -178,11 +178,11 @@ Duración: 0:38
 Cómo pasar una mesa en uso a otra mesa del salón, con sus productos y su comprobante.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:07 Mesa en uso
+- 0:12 Trasladar mesa
+- 0:20 Mesa 55
+- 0:28 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Si los clientes se cambian de lugar, puedes llevar su mesa a otra sin perder nada.
@@ -202,13 +202,13 @@ Duración: 0:55
 Cómo cobrar una venta en el POS: Finalizar operación, medios de pago (efectivo en varias monedas, tarjeta o cuenta corriente) y el comprobante en Actividad.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:07 Resumen y total
+- 0:12 Finalizar operación
+- 0:23 Medios de pago
+- 0:35 Finalizar comprobante
+- 0:39 Actividad · Comprobantes
+- 0:46 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Te muestro cómo cobrar una venta en el POS, desde Facturar hasta el comprobante.
@@ -230,12 +230,12 @@ Duración: 0:40
 Cómo dividir la cuenta por productos: cobrar una parte, dejar el resto pendiente y cobrarlo después.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:06 Productos a facturar
+- 0:14 Pago y comprobante
+- 0:19 Cobro parcial
+- 0:25 Lo que falta
+- 0:31 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Cuando cada uno paga lo suyo, puedes cobrar la cuenta por partes.
@@ -256,12 +256,12 @@ Duración: 0:37
 Cómo aplicar un descuento o recargo por monto o porcentaje al cobrar, con autorización por código.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:06 Descuento y recargo
+- 0:10 Tipo de ajuste
+- 0:16 10 % de descuento
+- 0:22 Autorización
+- 0:28 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Te muestro cómo aplicar un descuento o un recargo al cobrar.
@@ -282,12 +282,12 @@ Duración: 0:40
 Cómo hacer una venta rápida en mostrador o para llevar desde Takeaway, sin abrir una mesa.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:07 Takeaway · Ventas en curso
+- 0:12 Nueva operación
+- 0:19 Productos y total
+- 0:25 Facturar
+- 0:31 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Para un café para llevar o una venta en mostrador, no hace falta abrir una mesa.
@@ -308,12 +308,12 @@ Duración: 0:47
 El tablero de delivery por estados, el detalle de cada pedido y cómo avanzar su estado.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Delivery · Tablero
+- 0:16 Pedidos
+- 0:24 Detalle del pedido
+- 0:32 Avanzar estado
+- 0:37 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Te muestro dónde llegan los pedidos de delivery.
@@ -334,12 +334,12 @@ Duración: 0:42
 Cómo registrar ingresos y egresos de efectivo en la caja con concepto, importe y comentario.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:08 Caja
+- 0:14 Tipo y concepto
+- 0:21 Importe y comentario
+- 0:25 Movimientos recientes
+- 0:32 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Cuando entra o sale efectivo de la caja sin ser una venta, regístralo como movimiento de fondo.
@@ -360,12 +360,12 @@ Duración: 0:38
 Cómo cerrar el turno de un cajero con su arqueo, sin cerrar el día, y revisarlo en el Informe de Caja.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:06 Cerrar turno
+- 0:08 Arqueo del turno
+- 0:15 Revisar y confirmar
+- 0:22 Informe de Caja
+- 0:29 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Cuando cambia el cajero, cierra su turno sin cerrar el día.
@@ -386,12 +386,12 @@ Duración: 0:45
 La diferencia entre cerrar turno y cerrar día, cómo cargar el arqueo, confirmar el cierre y revisarlo en Cierres de Caja.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:06 Cerrar turno · Cerrar día
+- 0:13 Arqueo
+- 0:20 Revisar y confirmar
+- 0:28 Actividad · Cierres de Caja
+- 0:36 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Al terminar, cierra la caja. Te explico las dos opciones.
@@ -412,12 +412,12 @@ Duración: 0:40
 Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con una nota de crédito.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:07 Comprobantes
+- 0:16 Detalle del comprobante
+- 0:20 Generar nota de crédito
+- 0:25 Nota de crédito
+- 0:31 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Vamos a buscar una venta y, si hace falta, anularla con una nota de crédito.
@@ -438,12 +438,12 @@ Duración: 0:45
 Historial de operaciones con filtros, Informe de Ventas, Informe de Caja y Cierres de Caja.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Historial y filtros
+- 0:16 Informe de Ventas
+- 0:24 Informe de Caja
+- 0:30 Cierres de Caja
+- 0:35 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. En Actividad tienes todo lo que pasó en el local.
@@ -464,12 +464,12 @@ Duración: 0:41
 Ajustes del POS: tema, sonido de pedidos de delivery e impresoras de tickets y comandas.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:04 Preferencias
+- 0:11 Sonido de pedidos
+- 0:18 Impresoras
+- 0:25 Agregar impresora
+- 0:32 Cierre
 
 ## Transcripción
 [0:00] Hola, soy Lucía. Te muestro qué puedes configurar desde el POS.
@@ -490,15 +490,15 @@ Duración: 1:02
 Cómo preguntarle al Agente de Gestión por tus ventas desde el Inicio del panel: sugerencias, respuestas, detalle y gráficos.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Inicio · Agente de Gestión
+- 0:14 Sugerencias
+- 0:19 Resumen general
+- 0:28 Detalle y gráficos
+- 0:34 Tu pregunta
+- 0:40 Respuesta del agente
+- 0:48 Verifica los datos
+- 0:53 Cierre
 
 ## Transcripción
 [0:00] Ahora vemos cómo consultar tus ventas con el Agente de Gestión, desde el Inicio del panel.
@@ -522,15 +522,15 @@ Duración: 1:04
 Cómo armar la carta en el panel: categorías, lista de productos, nuevo producto, precios, inventario y datos de impresión.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Productos
+- 0:14 Categorías
+- 0:22 Lista de productos
+- 0:29 Nuevo producto
+- 0:37 Precios
+- 0:45 Inventario
+- 0:49 Editar producto
+- 0:55 Cierre
 
 ## Transcripción
 [0:00] Seguimos con Productos: así armas y mantienes la carta de tu local.
@@ -554,14 +554,14 @@ Duración: 0:51
 Ingredientes, recetas y grupos modificadores: qué lleva cada producto y qué opciones puede elegir el cliente.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:04 Ingredientes
+- 0:10 Recetas
+- 0:14 Receta
+- 0:23 Composición
+- 0:29 Grupos modificadores
+- 0:35 Asociar grupos
+- 0:42 Cierre
 
 ## Transcripción
 [0:00] Ahora vemos ingredientes, recetas y grupos modificadores.
@@ -584,15 +584,15 @@ Duración: 0:52
 Cómo ver el stock por depósito, registrar ajustes de ingreso o egreso y consultar los movimientos.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:03 Stock
+- 0:12 Stock actual
+- 0:16 Ajustar stock
+- 0:21 Motivo
+- 0:27 Confirmar ajuste
+- 0:32 Stock actualizado
+- 0:35 Movimientos
+- 0:42 Cierre
 
 ## Transcripción
 [0:00] Seguimos con el stock de tus productos e ingredientes.
@@ -616,13 +616,13 @@ Duración: 0:48
 Cómo buscar y filtrar los comprobantes emitidos en el panel de gestión y ver su detalle y totales.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:03 Comprobantes
+- 0:11 Filtros
+- 0:21 Buscar
+- 0:27 Detalle del comprobante
+- 0:33 Totales
+- 0:39 Cierre
 
 ## Transcripción
 [0:00] Ahora vemos los comprobantes desde el panel de gestión.
@@ -644,15 +644,15 @@ Duración: 0:53
 Usuarios, vendedores y dispositivos: quién entra a Tabbi, con qué perfil y desde qué equipo.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Accesos
+- 0:09 Usuarios
+- 0:16 Crear usuario
+- 0:22 Perfil
+- 0:27 Vendedores
+- 0:32 Dispositivos
+- 0:37 Configurar dispositivo
+- 0:44 Cierre
 
 ## Transcripción
 [0:00] Seguimos con Accesos: quién entra a Tabbi y desde qué dispositivo.
@@ -676,13 +676,13 @@ Duración: 0:39
 Cómo dar de alta un cliente con sus datos, contacto y condiciones de facturación.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:03 Clientes
+- 0:08 Nuevo cliente · Datos
+- 0:14 Contacto
+- 0:20 Facturación
+- 0:26 Cliente creado
+- 0:30 Cierre
 
 ## Transcripción
 [0:00] Ahora vemos cómo dar de alta a tus clientes.
@@ -704,16 +704,16 @@ Duración: 1:02
 Cómo configurar los planos del salón: sectores, mesas, artefactos y cómo se ven en el POS.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Planos
+- 0:11 Configurar planos
+- 0:17 Sectores
+- 0:24 Mesas
+- 0:31 Detalle de la mesa
+- 0:38 Artefactos
+- 0:44 Guardar cambios
+- 0:48 Salón en el POS
+- 0:52 Cierre
 
 ## Transcripción
 [0:00] Seguimos con Planos: el mapa del salón que ve tu equipo en el POS.
@@ -738,15 +738,15 @@ Duración: 1:02
 Los ajustes del negocio: empresa, sucursales, cajas, listas de precio, impresoras e integraciones.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Ajustes
+- 0:16 Empresa
+- 0:23 Sucursales
+- 0:27 Cajas
+- 0:32 Listas de precio
+- 0:40 Impresoras
+- 0:44 Integraciones
+- 0:52 Cierre
 
 ## Transcripción
 [0:00] Ahora vemos Ajustes: los datos de tu negocio y sus integraciones.
@@ -770,15 +770,15 @@ Duración: 1:08
 Qué hace el Agente de Operaciones en el POS para Android: estado de las mesas, consultas del turno y alertas con una acción sugerida.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Abrir el agente
+- 0:15 Sugerencias
+- 0:22 Estado de las mesas
+- 0:30 Detalle
+- 0:33 Más preguntas
+- 0:39 Qué consulta
+- 0:50 Alertas
+- 0:59 Cierre
 
 ## Transcripción
 [0:00] Ahora vemos el Agente de Operaciones: te cuenta cómo está el local durante el turno.
@@ -802,16 +802,16 @@ Duración: 1:10
 Cómo pide el cliente desde un QR con el Agente de Pedidos: catálogo, armado del pedido, confirmación y seguimiento.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:05 Pedidos en línea
+- 0:13 Catálogo
+- 0:21 Agregar
+- 0:24 Tu pedido
+- 0:29 Nombre y modalidad
+- 0:37 Confirmar
+- 0:46 Seguimiento
+- 0:54 Activación
+- 1:00 Cierre
 
 ## Transcripción
 [0:00] Ahora vemos el Agente de Pedidos: tus clientes piden solos desde un QR.
@@ -836,15 +836,15 @@ Duración: 1:07
 Cómo llegan los pedidos del punto de venta a las pantallas de cocina y barra. Video general: la pantalla de cocina está en desarrollo.
 
 ## Capítulos
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
-- NaN:NaN undefined
+- 0:00 Presentación
+- 0:06 Envío automático
+- 0:17 Pantallas KDS
+- 0:24 La comanda
+- 0:32 Por sector
+- 0:37 Observaciones
+- 0:43 Estados
+- 0:51 Próximamente
+- 0:58 Cierre
 
 ## Transcripción
 [0:00] Ahora vemos cómo funciona la cocina con Tabbi: los pedidos llegan solos a cada sector.
