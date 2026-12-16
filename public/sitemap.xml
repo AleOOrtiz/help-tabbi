@@ -13,6 +13,8 @@
 <url><loc>https://help.tabbi.tech/mesas</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/vender</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/actividad</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://help.tabbi.tech/operaciones</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://help.tabbi.tech/pedidos-qr</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://help.tabbi.tech/delivery</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://help.tabbi.tech/primeros-pasos/primeros-pasos</loc><lastmod>2026-12-16</lastmod><video:video>
   <video:thumbnail_loc>https://help.tabbi.tech/v/primeros-pasos.jpg</video:thumbnail_loc>
@@ -228,6 +230,22 @@
   <video:description>Los ajustes del negocio: empresa, sucursales, cajas, listas de precio, impresoras e integraciones.</video:description>
   <video:content_loc>https://help.tabbi.tech/v/panel-ajustes.mp4</video:content_loc>
   <video:duration>62</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/operaciones/operaciones</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/agente-operaciones.jpg</video:thumbnail_loc>
+  <video:title>El Agente de Operaciones</video:title>
+  <video:description>Qué hace el Agente de Operaciones en el POS para Android: estado de las mesas, consultas del turno y alertas con una acción sugerida.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/agente-operaciones.mp4</video:content_loc>
+  <video:duration>68</video:duration>
+  <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
+</video:video></url>
+<url><loc>https://help.tabbi.tech/pedidos-qr/pedidos</loc><lastmod>2026-12-16</lastmod><video:video>
+  <video:thumbnail_loc>https://help.tabbi.tech/v/agente-pedidos.jpg</video:thumbnail_loc>
+  <video:title>El Agente de Pedidos</video:title>
+  <video:description>Cómo pide el cliente desde un QR con el Agente de Pedidos: catálogo, armado del pedido, confirmación y seguimiento.</video:description>
+  <video:content_loc>https://help.tabbi.tech/v/agente-pedidos.mp4</video:content_loc>
+  <video:duration>70</video:duration>
   <video:publication_date>2026-12-16T09:00:00-03:00</video:publication_date>
 </video:video></url>
 </urlset>

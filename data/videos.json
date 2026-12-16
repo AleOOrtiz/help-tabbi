@@ -1714,6 +1714,141 @@
      "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
     }
    ]
+  },
+  {
+   "id": "agente-operaciones",
+   "slug": "operaciones",
+   "section": "operaciones",
+   "title": "El Agente de Operaciones",
+   "description": "Qué hace el Agente de Operaciones en el POS para Android: estado de las mesas, consultas del turno y alertas con una acción sugerida.",
+   "path": [
+    "Agente de Operaciones",
+    "El Agente de Operaciones"
+   ],
+   "file": "agente-operaciones",
+   "duration": 68,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    5,
+    15,
+    22,
+    30,
+    33,
+    39,
+    50,
+    59
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos el Agente de Operaciones: te cuenta cómo está el local durante el turno."
+    },
+    {
+     "t": 5,
+     "text": "En el POS para Android lo abres desde tu avatar, en el menú lateral. Trabaja sobre la sucursal del dispositivo, sin que tengas que elegirla."
+    },
+    {
+     "t": 15,
+     "text": "Escribes tu consulta o tocas una sugerencia: ver el estado de las mesas, si hay algo que revisar o si falta stock."
+    },
+    {
+     "t": 22,
+     "text": "Por ejemplo, te dice cuántas mesas están libres, en uso o pendientes de pago, y cuáles esperan la cuenta."
+    },
+    {
+     "t": 30,
+     "text": "También te muestra el detalle de cada mesa en una tabla."
+    },
+    {
+     "t": 33,
+     "text": "Puedes seguir con otras preguntas, como qué mesa lleva más tiempo abierta o cuáles están por cobrar."
+    },
+    {
+     "t": 39,
+     "text": "Además consulta pedidos de delivery y take away, el stock, las ventas por producto, las cajas abiertas y qué terminales e impresoras están conectadas."
+    },
+    {
+     "t": 50,
+     "text": "Sus alertas sugieren una acción, como llevar la cuenta. El agente no modifica nada: la decisión siempre la toma una persona."
+    },
+    {
+     "t": 59,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
+  },
+  {
+   "id": "agente-pedidos",
+   "slug": "pedidos",
+   "section": "pedidos-qr",
+   "title": "El Agente de Pedidos",
+   "description": "Cómo pide el cliente desde un QR con el Agente de Pedidos: catálogo, armado del pedido, confirmación y seguimiento.",
+   "path": [
+    "Pedidos por QR",
+    "El Agente de Pedidos"
+   ],
+   "file": "agente-pedidos",
+   "duration": 70,
+   "published": "2026-12-16",
+   "screens": [],
+   "example": false,
+   "chapters": [
+    0,
+    5,
+    13,
+    21,
+    24,
+    29,
+    37,
+    46,
+    54,
+    60
+   ],
+   "transcript": [
+    {
+     "t": 0,
+     "text": "Ahora vemos el Agente de Pedidos: tus clientes piden solos desde un QR."
+    },
+    {
+     "t": 5,
+     "text": "El cliente escanea el QR del local o de la mesa, y el agente se abre en el navegador del celular, sin instalar nada."
+    },
+    {
+     "t": 13,
+     "text": "Conversa con el agente. Por ejemplo, pide algo dulce y recibe opciones del catálogo, con foto y precio."
+    },
+    {
+     "t": 21,
+     "text": "Con Agregar suma productos a su pedido."
+    },
+    {
+     "t": 24,
+     "text": "El agente le muestra el pedido con el total y le pregunta si quiere agregar algo más."
+    },
+    {
+     "t": 29,
+     "text": "Para confirmar, el cliente dice su nombre y si es para consumir en el local o para llevar. Con el QR de mesa no hace falta."
+    },
+    {
+     "t": 37,
+     "text": "Antes de enviarlo, el agente le muestra el resumen y le pide confirmación. El pedido confirmado llega al tablero de pedidos de la caja."
+    },
+    {
+     "t": 46,
+     "text": "Si el cliente pregunta cómo va su pedido, el agente consulta el estado en Tabbi. El cobro y la factura se hacen en la caja."
+    },
+    {
+     "t": 54,
+     "text": "Para usarlo, el equipo de Tabbi habilita el agente en tu sucursal y se generan los QR para imprimir."
+    },
+    {
+     "t": 60,
+     "text": "Eso es todo por ahora. Si te queda alguna duda, busca el tema en la ayuda. Tabbi. Tu negocio, más simple."
+    }
+   ]
   }
  ],
  "plan": [

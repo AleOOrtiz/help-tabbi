@@ -69,6 +69,14 @@ Cada video dura dos minutos o menos y tiene página propia con transcripción co
 - [Comprobantes y notas de crédito](https://help.tabbi.tech/actividad/comprobantes-y-notas-de-credito): Cómo buscar comprobantes en Actividad, ver su detalle y anular una venta con una nota de crédito.
 - [Historial e informes](https://help.tabbi.tech/actividad/informes): Historial de operaciones con filtros, Informe de Ventas, Informe de Caja y Cierres de Caja.
 
+## Agente de Operaciones
+
+- [El Agente de Operaciones](https://help.tabbi.tech/operaciones/operaciones): Qué hace el Agente de Operaciones en el POS para Android: estado de las mesas, consultas del turno y alertas con una acción sugerida.
+
+## Pedidos por QR
+
+- [El Agente de Pedidos](https://help.tabbi.tech/pedidos-qr/pedidos): Cómo pide el cliente desde un QR con el Agente de Pedidos: catálogo, armado del pedido, confirmación y seguimiento.
+
 ## Delivery y takeaway
 
 - [Pedidos de delivery](https://help.tabbi.tech/delivery/pedidos-delivery): El tablero de delivery por estados, el detalle de cada pedido y cómo avanzar su estado.
