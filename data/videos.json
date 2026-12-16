@@ -76,13 +76,6 @@
     "delivery",
     "reservas"
    ]
-  },
-  {
-   "id": "familia",
-   "title": "Otros productos",
-   "sections": [
-    "zeus-erp"
-   ]
   }
  ],
  "sections": [
@@ -175,13 +168,6 @@
    "id": "reservas",
    "title": "Reservas",
    "description": "El Agente de Reservas: solicitudes, disponibilidad y confirmaciones."
-  },
-  {
-   "id": "zeus-erp",
-   "title": "Zeus ERP",
-   "kind": "product",
-   "logo": "",
-   "description": "La suite de gestión de Infosis (ERP, CRM, WMS, BI y promociones) que se integra con Tabbi en el plan para cadenas."
   }
  ],
  "videos": [
@@ -2620,10 +2606,6 @@
   {
    "section": "ajustes",
    "title": "Gestión multisucursal"
-  },
-  {
-   "section": "zeus-erp",
-   "title": "Qué se sincroniza entre Tabbi y Zeus"
   },
   {
    "section": "panel-de-gestion",
