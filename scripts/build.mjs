@@ -136,7 +136,6 @@ function nav(currentId = null) {
 function footer() {
   return `<footer class="tb-foot">
   <p>${esc(site.product)} · ${site.links.ayudaEscrita ? `<a href="${esc(site.links.ayudaEscrita)}">Ayuda escrita</a> · ` : ''}<a href="${esc(site.links.soporte)}">Mesa de ayuda</a> · <a href="${esc(site.links.sitioProducto)}">${esc(site.links.sitioProducto.replace(/^https?:\/\//, ''))}</a></p>
-  <p class="tb-ai">Los presentadores de estos videos están generados con IA.</p>
 </footer>
 <div class="tb-modal" id="tb-modal" hidden><div class="tb-modal-box" role="dialog" aria-modal="true" aria-labelledby="tb-modal-title"><button class="tb-iconbtn tb-close" aria-label="Cerrar">✕</button><div id="tb-modal-body"></div></div></div>
 <script src="/assets/app.js" defer></script>
