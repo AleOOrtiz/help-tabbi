@@ -203,7 +203,7 @@ time { font-variant-numeric: tabular-nums; color: var(--accent); font-size: .85r
   color-scheme: dark;
   --font-title: 'Dongle', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --title-scale: 1.4;                /* aprobado 16-12-2026: 40 % sobre la escala del manual, porque Dongle se ve chica */
-  --h1-size: 96px;                    /* título principal: pedido el 16-12-2026, más grande que el resto */
+  --h1-size: 72px;                    /* título principal: pedido el 16-12-2026, más grande que el resto */
   --accent-text: #F28B0B;             /* naranja como texto: solo en oscuro */
   --tint: color-mix(in srgb, #F28B0B 22%, transparent);
   --r-sm: 4px; --r-md: 8px; --r-lg: 12px; --r-xl: 16px; --r-full: 9999px;
@@ -310,7 +310,7 @@ time, .tb-nav small.tb-done, .tb-small[aria-pressed="true"] { color: var(--accen
 
 /* 10. Celular */
 @media (max-width: 900px) {
-  :root { --top-h: 127px; --h1-size: 60px; }
+  :root { --top-h: 127px; --h1-size: 48px; }
   h2 { font-size: calc(24px * var(--title-scale)) !important; }
   .tb-role strong, .tb-card-title { font-size: 18px; }
   .tb-card-path, small, .tb-path { font-size: 11px; }
