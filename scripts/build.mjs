@@ -131,7 +131,6 @@ function nav(currentId = null) {
   ${SHOW_ROLES ? `<p class="tb-label">Aprende según tu puesto</p>
   <ul class="tb-roles">${roles}</ul>` : ''}
   ${site.links.novedades ? `<a class="tb-external" href="${esc(site.links.novedades)}" target="_blank" rel="noopener">Novedades de ${esc(site.product)} ↗</a>` : ''}
-  <p class="tb-label">Cursos</p>
   ${groups}
 </nav>`;
 }
@@ -268,7 +267,7 @@ function sectionPage(s) {
     hasPart: vids.filter(indexable).map((v) => ({ '@type': 'VideoObject', name: v.title, url: BASE + urlOf(v) })),
   };
   const h = head({ title: `${s.title} · ${site.name}`, description: s.description, canonical, noindex: !vids.some(indexable), extra: jsonLd(ld) });
-  const main = `<header class="tb-hero"><p class="tb-path">${s.kind === 'product' ? 'Otros productos' : 'Cursos'}</p><h1>${esc(s.title)}</h1><p>${esc(s.description)}</p>${vids.length ? `<div class="tb-progress" data-prog-sec="${s.id}"><span class="tb-bar"><i></i></span><small></small></div>` : ''}</header>
+  const main = `<header class="tb-hero"><h1>${esc(s.title)}</h1><p>${esc(s.description)}</p>${vids.length ? `<div class="tb-progress" data-prog-sec="${s.id}"><span class="tb-bar"><i></i></span><small></small></div>` : ''}</header>
 <div class="tb-grid">${vids.map(card).join('')}</div>
 ${planned.length ? `<h2>Próximamente</h2><ul class="tb-plan">${planned.map((p) => `<li>${esc(p.title)}</li>`).join('')}</ul>` : ''}
 ${!vids.length && !planned.length ? '<p>Todavía no hay videos en esta sección.</p>' : ''}`;
