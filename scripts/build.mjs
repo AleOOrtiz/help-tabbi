@@ -88,7 +88,9 @@ ${og.image ? `<meta property="og:image" content="${esc(og.image)}">` : ''}
 ${og.video ? `<meta property="og:video" content="${esc(og.video)}"><meta property="og:video:type" content="video/mp4">` : ''}
 <meta name="twitter:card" content="${og.image ? 'summary_large_image' : 'summary'}">
 <meta name="theme-color" content="${site.brand.accent}">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
 <style>:root{--accent:${site.brand.accent};--accent-ink:${site.brand.accentInk};--font:${site.brand.font}}</style>

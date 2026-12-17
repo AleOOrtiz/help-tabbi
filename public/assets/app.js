@@ -287,3 +287,45 @@
     });
   });
 })();
+
+// Ayuda Tabbi: evita palabras solas en la última línea.
+// Une las últimas palabras de cada texto con espacios que no se cortan, en todos los navegadores.
+(function () {
+  'use strict';
+  const NB = '\u00A0';
+  const SEL = 'h1, h2, .tb-hero p, .tb-desc, .tb-role strong, .tb-role span, .tb-role small, .tb-card-title, .tb-card-path, .tb-transcript p, .tb-chapters a, .tb-plan li, .tb-nav li a, .tb-nav li > span, .tb-progress small';
+  const MIN = 10;  // largo mínimo de la última línea, en caracteres
+  const MAX = 24;  // tope del bloque unido, para no desbordar columnas angostas
+
+  const join = (text) => {
+    const end = text.match(/\s*$/)[0];
+    const words = text.slice(0, text.length - end.length).split(/ +/);
+    if (words.length < 3) return text;
+    let tail = words.pop();
+    if (tail.includes(NB)) return text;                       // ya procesado
+    let joined = false;
+    while (words.length > 1 && (!joined || tail.length < MIN)) {
+      const next = words[words.length - 1] + NB + tail;
+      if (next.length > MAX) break;
+      tail = next; words.pop(); joined = true;
+    }
+    return joined ? words.join(' ') + ' ' + tail + end : text;
+  };
+
+  const fix = () => document.querySelectorAll(SEL).forEach((el) => {
+    const nodes = Array.from(el.childNodes).filter((n) => n.nodeType === 3 && n.data.trim());
+    const node = nodes[nodes.length - 1];
+    if (!node) return;
+    const out = join(node.data);
+    if (out !== node.data) node.data = out;
+  });
+
+  fix();
+  // app.js reescribe el progreso ("0 de 5 vistos…"): se vuelve a aplicar cuando cambia.
+  let queued = false;
+  new MutationObserver(() => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => { queued = false; fix(); });
+  }).observe(document.body, { childList: true, subtree: true });
+})();
