@@ -153,7 +153,7 @@
       const msgEl = $('#tb-sh-m'), tEl = $('#tb-sh-t');
       const url = () => (tEl.checked ? `${canonical}?t=${t}` : canonical);
       let last = canonical;
-      msgEl.value = `Mira este video de la ayuda de Tabbi: ${article.dataset.title}\n${canonical}`;
+      msgEl.value = `Mirá este video de la ayuda de Tabbi: ${article.dataset.title}\n${canonical}`;
       tEl.addEventListener('change', () => { const u = url(); msgEl.value = msgEl.value.includes(last) ? msgEl.value.replace(last, u) : `${msgEl.value.trim()}\n${u}`; last = u; });
       $$('[data-net]', mbody).forEach((b) => b.addEventListener('click', () => {
         const u = url(), m = msgEl.value.includes(u) ? msgEl.value : `${msgEl.value.trim()}\n${u}`;
@@ -199,7 +199,7 @@
       if (!msg) return;
       const ok = await post({ t: 'report', title: article.dataset.title, tipo: $('#tb-tipo').value, min: ($('#tb-min').value.trim() || mmss(video.currentTime || 0)).slice(0, 8), msg });
       form.hidden = true; $('#tb-c').value = '';
-      toast(ok ? 'Gracias, lo vamos a revisar' : 'No se pudo enviar. Prueba más tarde.');
+      toast(ok ? 'Gracias, lo vamos a revisar' : 'No se pudo enviar. Probá más tarde.');
       if (ok) loadAdminFb();
     });
 
@@ -245,7 +245,7 @@
     box.innerHTML = hits.length ? hits.map(({ v, line }) => {
       const href = line && line.t ? `${v.url}?t=${line.t}` : v.url;
       return `<a href="${href}" role="option"><strong>${highlight(v.title, terms)}</strong><small>${escHtml(v.path)} · ${mmss(v.duration)}</small>${line ? `<small>${mmss(line.t)} · ${highlight(line.text, terms)}</small>` : ''}</a>`;
-    }).join('') : '<div class="tb-empty">Sin resultados. Prueba con otra palabra.</div>';
+    }).join('') : '<div class="tb-empty">Sin resultados. Probá con otra palabra.</div>';
     box.hidden = false;
   }
   if (q) {

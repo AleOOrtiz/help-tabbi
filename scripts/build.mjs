@@ -104,7 +104,7 @@ function topbar() {
   <button class="tb-iconbtn tb-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="tb-nav">☰</button>
   <a class="tb-brand" href="/"><img class="tb-logo-l" src="${site.brand.logo}" alt="${esc(site.product)}" width="104" height="39"><img class="tb-logo-d" src="${site.brand.logoDark}" alt="${esc(site.product)}" width="104" height="39"><span>Ayuda</span></a>
   <form class="tb-search" role="search" action="/" method="get">
-    <input type="search" name="q" id="tb-q" placeholder="Busca un tema o algo que se dice en un video" autocomplete="off" aria-label="Buscar en la ayuda">
+    <input type="search" name="q" id="tb-q" placeholder="Buscá un tema o algo que se dice en un video" autocomplete="off" aria-label="Buscar en la ayuda">
     <div class="tb-results" id="tb-results" role="listbox" hidden></div>
   </form>
   <button class="tb-iconbtn" id="tb-theme" aria-label="Cambiar entre modo claro y oscuro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
@@ -243,7 +243,7 @@ function videoPage(v) {
     <select id="tb-tipo"><option>No se entiende</option><option>Falta información</option><option>Está desactualizado</option><option>No coincide con mi pantalla</option><option>Otro</option></select>
     <label for="tb-min">¿En qué minuto?</label>
     <input id="tb-min" inputmode="numeric" pattern="\\d{1,2}:\\d{2}" placeholder="0:00" maxlength="5">
-    <label for="tb-c">Cuéntanos un poco más</label>
+    <label for="tb-c">Contanos un poco más</label>
     <textarea id="tb-c" maxlength="1000" rows="3"></textarea>
     <button class="tb-btn tb-primary" type="submit">Enviar</button>
   </form>
@@ -296,14 +296,14 @@ ${SHOW_ROLES ? `<h2>Aprende según tu puesto</h2>
 <div class="tb-roles-grid">${db.roles.map((r) => `<a class="tb-role" href="/puesto/${r.id}"><strong>${esc(r.title)}</strong><span>${esc(r.description)}</span><small>${nVideos(r.videos.length)}</small></a>`).join('')}</div>
 ` : ''}<h2>Últimos videos</h2>
 <div class="tb-grid">${latest.map(card).join('')}</div>
-${db.groups.map((g) => `<h2>${esc(g.id === 'presentacion' ? 'Empieza aquí' : g.title)}</h2>
+${db.groups.map((g) => `<h2>${esc(g.id === 'presentacion' ? 'Empezá por acá' : g.title)}</h2>
 <div class="tb-roles-grid">${g.sections.map((sid) => { const s = sections.get(sid); return `<a class="tb-role" href="/${sid}"><strong>${esc(s.title)}</strong><span>${esc(s.description)}</span><small data-prog-card="${sid}">${nVideos(videosBySection.get(sid).length)}</small></a>`; }).join('')}</div>`).join('\n')}`;
   return shell(h, null, main);
 }
 
 function notFound() {
   const h = head({ title: `Página no encontrada · ${site.name}`, description: site.description, canonical: BASE + '/404', noindex: true });
-  return shell(h, null, `<header class="tb-hero"><h1>No encontramos esta página</h1><p>Puede que el video haya cambiado de lugar. Usa el buscador o vuelve al <a href="/">inicio</a>.</p></header>`);
+  return shell(h, null, `<header class="tb-hero"><h1>No encontramos esta página</h1><p>Puede que el video haya cambiado de lugar. Usá el buscador o volvé al <a href="/">inicio</a>.</p></header>`);
 }
 
 // ---------- archivos para buscadores y agentes ----------
