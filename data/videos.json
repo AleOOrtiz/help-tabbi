@@ -3028,117 +3028,12 @@
    "title": "Cobrar con pago combinado y QR"
   },
   {
-   "section": "cocina",
-   "title": "Comandas y pantalla de cocina (KDS)"
-  },
-  {
-   "section": "actividad",
-   "title": "Abrir un turno de caja"
-  },
-  {
    "section": "actividad",
    "title": "Vender y canjear gift cards"
   },
   {
    "section": "informes",
    "title": "Informe de ventas"
-  },
-  {
-   "section": "productos",
-   "title": "Crear un producto con su receta"
-  },
-  {
-   "section": "inventario",
-   "title": "Stock en tiempo real y alertas de faltantes"
-  },
-  {
-   "section": "pedidos-qr",
-   "title": "Agente de Pedidos: pedidos por QR"
-  },
-  {
-   "section": "operaciones",
-   "title": "Agente de Operaciones: consultas y alertas"
-  },
-  {
-   "section": "panel-de-gestion",
-   "title": "Agente de Gestión: indicadores en una conversación"
-  },
-  {
-   "section": "ajustes",
-   "title": "Usuarios y permisos"
-  },
-  {
-   "section": "delivery",
-   "title": "Conectar una integración de delivery"
-  },
-  {
-   "section": "ajustes",
-   "title": "Gestión multisucursal"
-  },
-  {
-   "section": "panel-de-gestion",
-   "title": "Inicio: preguntarle al Agente de Gestión por ventas y cierres de caja",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "panel-de-gestion",
-   "title": "Comprobantes: buscar y filtrar",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "productos",
-   "title": "Categorías del catálogo",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "productos",
-   "title": "Ingredientes y recetas",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "productos",
-   "title": "Grupos modificadores",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "inventario",
-   "title": "Stock desde el catálogo",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "ajustes",
-   "title": "Accesos: usuarios, permisos y vendedores",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "clientes",
-   "title": "Crear y editar un cliente",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "planos",
-   "title": "Editar el plano de una sucursal",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "ajustes",
-   "title": "Empresa: identidad, contacto y datos fiscales",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "ajustes",
-   "title": "Sucursales, puntos de venta, cajas y depósitos",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "ajustes",
-   "title": "Tarjetas, listas de precio y cotización de moneda",
-   "source": "panel de testing 10/12"
-  },
-  {
-   "section": "ajustes",
-   "title": "Pantalla secundaria e impresoras",
-   "source": "panel de testing 10/12"
   }
  ]
 }
