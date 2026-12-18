@@ -30,6 +30,14 @@
     {
       "source": "/api/abbi/:path*",
       "destination": "/api/abbi?path=:path*"
+    },
+    {
+      "source": "/wp-json/tabbi-kb/v1/pages",
+      "destination": "/api/kb"
+    },
+    {
+      "source": "/administracion/wp-json/tabbi-kb/v1/pages",
+      "destination": "/api/kb"
     }
   ]
 }
