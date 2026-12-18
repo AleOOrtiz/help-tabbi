@@ -391,6 +391,30 @@ write('search.json', JSON.stringify(db.videos.map((v) => ({
   lines: v.transcript,
 }))));
 
+// Datos para Abbi, el agente de tabbi.tech: los consume api/abbi.js (fuera de public, no se publica como archivo).
+{
+  const abs = (u) => (/^https?:/.test(u) ? u : BASE + u);
+  const groupOf = (sid) => db.groups.find((g) => g.sections.includes(sid));
+  const out = {
+    generated: new Date().toISOString(),
+    site: { name: site.name, url: BASE, support: site.links.soporte || null },
+    sections: db.sections.filter((s) => videosBySection.get(s.id)?.length).map((s) => ({
+      id: s.id, title: s.title, group: groupOf(s.id)?.title || null, description: s.description || '',
+      url: `${BASE}/${s.id}`, videos: videosBySection.get(s.id).map((v) => v.id),
+    })),
+    videos: ordered.map((v) => ({
+      id: v.id, title: v.title, description: v.description,
+      section: { id: v.section, title: sections.get(v.section).title }, group: groupOf(v.section)?.title || null,
+      url: BASE + urlOf(v), video: abs(media(v, 'mp4')), poster: abs(media(v, 'jpg')), subtitles: abs(media(v, 'vtt')),
+      duration: v.duration, published: v.published,
+      chapters: v.chapters.map((c) => ({ t: c.t, title: c.title, url: `${BASE}${urlOf(v)}?t=${Math.floor(c.t)}` })),
+      transcript: v.transcript.map((l) => ({ t: l.t, text: l.text })),
+    })),
+  };
+  fs.mkdirSync(path.join(process.cwd(), 'api/_data'), { recursive: true });
+  fs.writeFileSync(path.join(process.cwd(), 'api/_data/abbi.json'), JSON.stringify(out));
+}
+
 write('sitemap.xml', sitemap());
 write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /go/\n\nSitemap: ${BASE}/sitemap.xml\n`);
 write('llms.txt', llms());

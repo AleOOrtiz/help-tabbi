@@ -25,5 +25,11 @@
       ]
     }
   ],
-  "redirects": []
+  "redirects": [],
+  "rewrites": [
+    {
+      "source": "/api/abbi/:path*",
+      "destination": "/api/abbi?path=:path*"
+    }
+  ]
 }
