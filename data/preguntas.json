@@ -1,0 +1,216 @@
+{
+ "_nota": "Preguntas con las que la gente busca cada video. Las usa la búsqueda de Abbi (api/kb.js y api/abbi.js). Cada pregunta tiene que estar respondida en el video.",
+ "primeros-pasos": [
+  "¿Qué es Tabbi?",
+  "¿Por dónde empiezo con Tabbi?",
+  "¿Qué diferencia hay entre el panel de gestión y el POS?",
+  "¿Cómo es un día de trabajo con Tabbi, de la apertura al cierre de caja?"
+ ],
+ "panel-recorrido": [
+  "¿Qué hay en el panel de gestión?",
+  "¿Para qué sirve cada menú del panel?",
+  "¿Cómo busco rápido una pantalla en el panel?",
+  "¿Dónde está el Agente de Gestión?"
+ ],
+ "pos-recorrido": [
+  "¿Qué hay en el POS?",
+  "¿Cómo se usa el POS de Tabbi?",
+  "¿Para qué sirve cada sección del POS?",
+  "¿Puedo seguir trabajando si se corta internet?"
+ ],
+ "pos-abrir-caja": [
+  "¿Cómo abro la caja?",
+  "¿Cómo abro un turno de caja?",
+  "¿Cómo cargo el fondo inicial de la caja?",
+  "¿Qué hago antes de empezar a vender?"
+ ],
+ "pos-abrir-mesa": [
+  "¿Cómo abro una mesa?",
+  "¿Cómo tomo un pedido en una mesa?",
+  "¿Cómo mando una comanda a la cocina?",
+  "¿Qué significan los colores de las mesas en el salón?"
+ ],
+ "pos-comentarios-modificadores": [
+  "¿Cómo agrego un comentario a un producto del pedido?",
+  "¿Cómo cambio la cantidad o el precio de un producto del pedido?",
+  "¿Cómo elijo un modificador al cargar un producto?",
+  "¿Cómo mando una aclaración a la cocina?"
+ ],
+ "pos-trasladar-mesa": [
+  "¿Cómo cambio a los clientes de mesa?",
+  "¿Cómo paso una mesa a otra?",
+  "¿Cómo traslado una mesa sin perder el pedido?"
+ ],
+ "pos-cobrar": [
+  "¿Cómo cobro una venta?",
+  "¿Cómo facturo en el POS?",
+  "¿Cómo emito un comprobante o una factura?",
+  "¿Cómo cobro con efectivo, tarjeta o cuenta corriente?",
+  "¿Cómo cobro en dólares, reales o euros?"
+ ],
+ "pos-cobro-parcial": [
+  "¿Cómo divido la cuenta?",
+  "¿Cómo cobro una parte de la cuenta?",
+  "¿Cómo cobro por separado a cada comensal?",
+  "¿Cómo dejo una parte de la cuenta pendiente?"
+ ],
+ "pos-descuentos": [
+  "¿Cómo hago un descuento?",
+  "¿Cómo aplico un recargo?",
+  "¿Cómo hago un descuento por monto o por porcentaje?",
+  "¿Quién autoriza un descuento?"
+ ],
+ "pos-venta-mostrador": [
+  "¿Cómo hago una venta en mostrador?",
+  "¿Cómo cargo un pedido para llevar?",
+  "¿Cómo vendo sin abrir una mesa?",
+  "¿Cómo funciona el take away?"
+ ],
+ "pos-delivery": [
+  "¿Dónde veo los pedidos de delivery?",
+  "¿Cómo cambio el estado de un pedido de delivery?",
+  "¿Cómo busco un pedido de delivery?"
+ ],
+ "pos-movimientos": [
+  "¿Cómo registro un retiro de efectivo?",
+  "¿Cómo registro un ingreso de dinero en la caja?",
+  "¿Cómo saco plata de la caja?",
+  "¿Cómo registro un pago a un proveedor desde la caja?"
+ ],
+ "pos-cerrar-turno": [
+  "¿Cómo cierro un turno de caja?",
+  "¿Cómo hago el cambio de cajero?",
+  "¿Cómo cierro el turno sin cerrar el día?"
+ ],
+ "pos-cerrar-caja": [
+  "¿Cómo cierro la caja?",
+  "¿Cómo cierro el día?",
+  "¿Cómo hago el arqueo de caja?",
+  "¿Qué diferencia hay entre cerrar el turno y cerrar el día?"
+ ],
+ "pos-comprobantes": [
+  "¿Cómo busco una venta?",
+  "¿Cómo anulo una venta?",
+  "¿Cómo hago una nota de crédito?",
+  "¿Dónde veo los comprobantes en el POS?"
+ ],
+ "pos-informes": [
+  "¿Dónde veo el historial de ventas en el POS?",
+  "¿Cómo veo un informe de ventas?",
+  "¿Cómo veo el informe de caja por turno?",
+  "¿Dónde veo los cierres de caja anteriores?"
+ ],
+ "pos-ajustes": [
+  "¿Cómo cambio el tema claro u oscuro del POS?",
+  "¿Cómo configuro el sonido de los pedidos de delivery?",
+  "¿Cómo agrego una impresora en el POS?",
+  "¿Qué hago si una impresora no responde?"
+ ],
+ "panel-agente-gestion": [
+  "¿Cómo consulto mis ventas?",
+  "¿Cuánto vendí esta semana?",
+  "¿Cómo le pregunto al Agente de Gestión?",
+  "¿Cómo veo un gráfico de ventas o medios de pago?"
+ ],
+ "panel-productos": [
+  "¿Cómo creo un producto?",
+  "¿Cómo armo la carta?",
+  "¿Cómo creo una categoría?",
+  "¿Cómo cambio el precio de un producto?",
+  "¿Cómo edito un producto?"
+ ],
+ "panel-recetas": [
+  "¿Cómo cargo la receta de un producto?",
+  "¿Cómo creo ingredientes?",
+  "¿Cómo creo modificadores o grupos de opciones?",
+  "¿Cómo se descuenta el stock de los ingredientes?"
+ ],
+ "panel-stock": [
+  "¿Cómo veo el stock de los productos?",
+  "¿Cómo cargo stock?",
+  "¿Cómo ajusto el stock?",
+  "¿Cómo registro una entrega del proveedor?",
+  "¿Dónde veo los movimientos de stock?"
+ ],
+ "panel-comprobantes": [
+  "¿Dónde veo los comprobantes en el panel de gestión?",
+  "¿Cómo filtro las facturas por fecha, cliente o medio de pago?",
+  "¿Cómo veo el detalle de una factura?",
+  "¿Dónde veo los totales con impuestos?"
+ ],
+ "panel-personal": [
+  "¿Cómo creo un usuario?",
+  "¿Cómo doy de alta a un empleado?",
+  "¿Cómo elijo el perfil o los permisos de un usuario?",
+  "¿Cómo creo un vendedor o un camarero?",
+  "¿Cómo configuro un dispositivo?"
+ ],
+ "panel-clientes": [
+  "¿Cómo creo un cliente?",
+  "¿Cómo cargo los datos impositivos de un cliente?",
+  "¿Cómo le asigno una lista de precios o un descuento a un cliente?"
+ ],
+ "panel-planos": [
+  "¿Cómo creo una mesa?",
+  "¿Cómo agrego mesas al salón?",
+  "¿Cómo armo el plano del salón?",
+  "¿Cómo creo un sector o planta del local?",
+  "¿Cómo cambio el número o la capacidad de una mesa?"
+ ],
+ "panel-ajustes": [
+  "¿Cómo cargo los datos de mi empresa?",
+  "¿Cómo creo una sucursal?",
+  "¿Cómo creo una caja?",
+  "¿Cómo creo una lista de precios?",
+  "¿Cómo conecto Mercado Pago, PedidosYa, Rappi o Uber Eats?",
+  "¿Cómo configuro las impresoras?"
+ ],
+ "agente-operaciones": [
+  "¿Qué hace el Agente de Operaciones?",
+  "¿Cómo veo el estado de las mesas con el agente?",
+  "¿Qué alertas da el Agente de Operaciones?"
+ ],
+ "agente-pedidos": [
+  "¿Cómo pide un cliente desde el QR de la mesa?",
+  "¿Qué hace el Agente de Pedidos?",
+  "¿Cómo activo los pedidos por QR?",
+  "¿Cómo imprimo los QR de las mesas?"
+ ],
+ "cocina-kds": [
+  "¿Cómo llegan los pedidos a la cocina?",
+  "¿Qué es el KDS o pantalla de cocina?",
+  "¿Cómo se separan los pedidos entre cocina y barra?"
+ ],
+ "marketing-campanas": [
+  "¿Cómo mando una campaña a mis clientes?",
+  "¿Cómo envío un correo o un WhatsApp a los clientes?",
+  "¿Cómo creo una automatización para clientes que no vuelven?",
+  "¿Dónde veo cuántos correos se abrieron?"
+ ],
+ "marketing-fidelizacion": [
+  "¿Cómo armo un programa de fidelización?",
+  "¿Cómo funcionan los sellos o puntos?",
+  "¿Cómo hago un sorteo?",
+  "¿Cómo creo una ruleta o raspadita de premios?",
+  "¿Cómo guardan los clientes la tarjeta en el Wallet?"
+ ],
+ "marketing-resenas": [
+  "¿Cómo respondo las reseñas de Google?",
+  "¿Cómo consigo más reseñas en Google?",
+  "¿Cómo genero una respuesta con IA para una reseña?",
+  "¿Cómo pido que valoren al empleado que atendió?"
+ ],
+ "marketing-inteligencia": [
+  "¿Cómo me comparo con mi competencia?",
+  "¿Cómo veo todos los locales de mi marca o franquicias?",
+  "¿Qué reportes semanales recibo?",
+  "¿Dónde veo el flujo de clientes que dejan reseñas?"
+ ],
+ "reservas-bookloopy": [
+  "¿Cómo tomo reservas por teléfono?",
+  "¿Cómo funciona el agente de reservas?",
+  "¿Cómo desvío las llamadas al agente?",
+  "¿Cómo conecto las reservas con el plano de mesas de Tabbi?",
+  "¿Dónde veo las reservas del día?"
+ ]
+}

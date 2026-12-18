@@ -15,19 +15,19 @@ const PAGES = DATA.videos.map((v, i) => {
     'Capítulos: ' + v.chapters.map((c) => `${mmss(c.t)} ${c.title}`).join(' · '),
     'Transcripción: ' + v.transcript.map((l) => l.text).join(' '),
   ].join('\n\n');
-  const desc = [v.description, `Video: ${v.url} (${mmss(v.duration)})`, 'Capítulos: ' + v.chapters.map((c) => `${mmss(c.t)} ${c.title}`).join(' · ')].join('\n\n');
+  const desc = [v.description, ...(v.questions.length ? ['Responde: ' + v.questions.join(' ')] : []), `Video: ${v.url} (${mmss(v.duration)})`, 'Capítulos: ' + v.chapters.map((c) => `${mmss(c.t)} ${c.title}`).join(' · ')].join('\n\n');
   return {
     id: i + 1, slug: v.id, title: v.title,
     link: v.url, url: v.url,
     excerpt: v.description,
-    content: `<p>${esc(v.description)}</p><p><a href="${v.url}">Ver el video (${mmss(v.duration)})</a></p>`
+    content: `<p>${esc(v.description)}</p>${v.questions.length ? `<h3>Preguntas que responde</h3><ul>${v.questions.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}<p><a href="${v.url}">Ver el video (${mmss(v.duration)})</a></p>`
       + `<h3>Capítulos</h3><ul>${v.chapters.map((c) => `<li><a href="${c.url}">${mmss(c.t)}</a> ${esc(c.title)}</li>`).join('')}</ul>`,
     content_text: desc,
     transcripts: [{ video_index: 1, video_url: v.url, transcript_text: v.transcript.map((l) => l.text).join(' ') }],
     date: v.published + 'T12:00:00', modified: v.published + 'T12:00:00',
     category: v.section.title, section: v.section.id, group: v.group,
     video: v.video, poster: v.poster, duration: v.duration,
-    _search: norm(v.title + ' ' + v.section.title + ' ' + text),
+    _search: norm(v.title + ' ' + v.section.title + ' ' + v.questions.join(' ') + ' ' + text),
   };
 });
 const out = ({ _search, ...p }) => p;

@@ -395,6 +395,7 @@ write('search.json', JSON.stringify(db.videos.map((v) => ({
 {
   const abs = (u) => (/^https?:/.test(u) ? u : BASE + u);
   const groupOf = (sid) => db.groups.find((g) => g.sections.includes(sid));
+  const preguntas = fs.existsSync('data/preguntas.json') ? read('data/preguntas.json') : {};
   const out = {
     generated: new Date().toISOString(),
     site: { name: site.name, url: BASE, support: site.links.soporte || null },
@@ -406,7 +407,7 @@ write('search.json', JSON.stringify(db.videos.map((v) => ({
       id: v.id, title: v.title, description: v.description,
       section: { id: v.section, title: sections.get(v.section).title }, group: groupOf(v.section)?.title || null,
       url: BASE + urlOf(v), video: abs(media(v, 'mp4')), poster: abs(media(v, 'jpg')), subtitles: abs(media(v, 'vtt')),
-      duration: v.duration, published: v.published,
+      duration: v.duration, published: v.published, questions: preguntas[v.id] || [],
       chapters: v.chapters.map((c) => ({ t: c.t, title: c.title, url: `${BASE}${urlOf(v)}?t=${Math.floor(c.t)}` })),
       transcript: v.transcript.map((l) => ({ t: l.t, text: l.text })),
     })),

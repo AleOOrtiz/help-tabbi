@@ -17,7 +17,7 @@ const has = (text, w) => { const t = ' ' + text + ' '; return t.includes(' ' + w
 
 const INDEX = DATA.videos.map((v) => ({
   v,
-  title: norm(v.title), section: norm(v.section.title + ' ' + (v.group || '')), desc: norm(v.description),
+  title: norm(v.title + ' ' + (v.questions || []).join(' ')), section: norm(v.section.title + ' ' + (v.group || '')), desc: norm(v.description),
   chapters: v.chapters.map((c) => ({ c, n: norm(c.title) })),
   lines: v.transcript.map((l) => ({ l, n: norm(l.text) })),
 }));
